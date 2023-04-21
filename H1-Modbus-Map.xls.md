@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
-[H1 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11297561/H1.modbus.map.xlsx)
+[H1 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11299244/H1.modbus.map.xlsx)
 
 Changes log:
 
@@ -10,3 +10,4 @@ Changes log:
 21/04/2023: added LAN addresses for Solar Enery Total ... Input Energy Today<br>
 21/04/2023: added Inverter model and firmware versions address 10000/30000 - 10023 / 30023<br>
 21/04/2023: added holding register addresses 32000 - 32023 as alias for 11069 - 11092<br>
+21/04/2023: added BMS and battery version addresses 10019/30019 to 10027/30027
