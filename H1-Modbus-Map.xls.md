@@ -1,5 +1,8 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
+[H1 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11293541/H1.modbus.map.xlsx)
+
+Changes log:
 
 20/04/2023: updated 'Bat Volt' and 'Bat Current' to 'BatVolt' and 'BatCurrent' to match current running code.
 21/04/2023: corrected addresses for InvTemp and AmbTemp
