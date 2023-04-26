@@ -6,15 +6,10 @@ You need a USB to SATA adapter and a PC to prep the SATA drive. Plug the drive i
 
 You need to remove any existing partitions and create a disk with a single exFat primary partition. You can use any tools to do this. I used Command Prompt (Admin) and ran diskpart, cleaned the disk, create the primary partition and formatted this.
 
-## Download HAOS disk image
+## Install the HAOS disk image on your SATA drive
 Instructions for setting up Home Assistant on a generic x86-64 computer are [here](https://www.home-assistant.io/installation/generic-x86-64).
 
-## Write the disk image
-I found Balena Etcher did not work so you may want to just skip this bit and use the URL provided by the HA web site to download the latest HAOS image to your computer.
-
-Now use 7Zip to decompress the image.
-
-I then installed [win32diskimager](https://sourceforge.net/projects/win32diskimager/) and used this to write and verify the SATA drive.
+I found Balena Etcher did not work so you may want to just skip this bit and use the URL provided by the HA web site to download the latest HAOS image to your computer. I used 7Zip to decompress the image and installed [win32diskimager](https://sourceforge.net/projects/win32diskimager/) and used this to write and verify the SATA drive instead.
 
 ## Configure the PC
 You need to ensure the following are configured in the PC BIOS:
