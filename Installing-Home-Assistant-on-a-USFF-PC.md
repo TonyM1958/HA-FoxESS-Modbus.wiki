@@ -9,13 +9,12 @@ You need to remove any existing partitions and create a disk with a single exFat
 ## Download HAOS disk image
 Instructions for setting up Home Assistant on a generic x86-64 computer are [here](https://www.home-assistant.io/installation/generic-x86-64).
 
+## Write the disk image
 I found Balena Etcher did not work so you may want to just skip this bit and use the URL provided by the HA web site to download the latest HAOS image to your computer.
 
 Now use 7Zip to decompress the image.
 
-## Write the disk image
-
-I installed and used [win32diskimager](https://sourceforge.net/projects/win32diskimager/) to write and verify the drive.
+I then installed [win32diskimager](https://sourceforge.net/projects/win32diskimager/) and used this to write and verify the SATA drive.
 
 ## Configure the PC
 You need to ensure the following are configured in the PC BIOS:
