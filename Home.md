@@ -28,4 +28,4 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 ## Dashboard
 
-<img src="https://user-images.githubusercontent.com/63789168/235317634-2c11f1e0-baae-4b79-ade8-27f11dc9ee3f.png" width="1511" height="700">
+<img src="https://user-images.githubusercontent.com/63789168/235317634-2c11f1e0-baae-4b79-ade8-27f11dc9ee3f.png" width="800" height="400">
