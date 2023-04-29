@@ -21,6 +21,10 @@ In addition to Force Charge from Grid, it is possible to set a time window with 
 This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumu state of charge when the batteries are being force charged. Normally, this is set to 100% so that, when you force charge, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer.
 
 ## Charge Current
-This setting can also be changed via the inverter front panel. By default, this will be set to allow the inverter to deliver it's maximum power output when charging the batteries.
+By default, the battery charge current will be set to allow the inverter to deliver it's maximum power output when charging the batteries. For example, with a 6kW inverter and 4 x HV2600 with a nominal battery voltage of 52v, the overall battery voltage is 208v and the charge current is around 28A (208v x 28A = 5.8kW). With around 8.3 kWh usable battery capacity, the charge time at 5.8kW is around 90 minutes.
 
-Another way to limit charging of the batteries is to limit the current (and hence power) that the inverter is allowed to use when charging the batteries. There are concerns that charging the batteries at maximum current may lead to cell imbalance and reduction in battery capacity and performance. Limiting the battery current when PV power is plentiful (e.g. summer) means the batteries get a longer more gentle charge (referred to as trickle charging).
+The maximum charge current can be changed via the inverter front panel. Reducing this setting limits the current (and hence power) that the inverter is allowed to use when charging the batteries. There are concerns that charging the batteries at maximum current may lead to cell imbalance, higher temperatures and reduction in battery capacity and performance. Limiting the battery current when PV power is plentiful (e.g. summer) means the batteries get a longer more gentle charge (referred to as trickle charging).
+
+The downside to doing this is a longer charge time. Taking the example above and limiting the charge current to 13A, the charge power is 2.7kW. With 8.3 kWh usable capacity, the charge time increases to around 3 hours.
+
+Limiting the power used for charging can also enhance the amount of power available for export, although this could also lead to clipping if the inverter also has an export limit set.
