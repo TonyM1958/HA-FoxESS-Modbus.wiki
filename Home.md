@@ -24,8 +24,8 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 ## Inverter and Batteries
 
-<img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" width="400" height="600">
+<img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" width="200" height="300">
 
 ## Dashboard
 
-<img src="https://user-images.githubusercontent.com/63789168/235317634-2c11f1e0-baae-4b79-ade8-27f11dc9ee3f.png" width="800" height="400">
+<img src="https://user-images.githubusercontent.com/63789168/235318836-1d64c3c3-6980-49c2-9ff9-9b1421aad9a2.jpg">
