@@ -22,10 +22,19 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 <img src="https://user-images.githubusercontent.com/63789168/235317315-aa3e323b-e928-4ee1-a780-9e7dec56f431.jpg" width="400">
 
-## Inverter and Batteries
+## Installation
 
 <img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" width="300">
+
+<img src="https://user-images.githubusercontent.com/63789168/235322875-1768143e-de95-42e3-bec1-687c6c6ea891.jpg" width="300">
+
+<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" width="300">
+
+<img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="200">
+
+
 
 ## Dashboard
 
 <img src="https://user-images.githubusercontent.com/63789168/235318836-1d64c3c3-6980-49c2-9ff9-9b1421aad9a2.jpg" width="900">
+
