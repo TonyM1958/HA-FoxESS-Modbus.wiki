@@ -7,13 +7,13 @@ In this mode, the inverter prioritises power allocation as follows:
 2. Battery Charging
 3. Export
 
-The inverter determines the house load using the CT clamp or meter that measures the incoming grid supply. It's primary goal is to keep the supply current at or around 0A by sending enough power into the house to stop it drawing current from the grid. It does this using power generated from PV or by drawing power from the batteries.
+The inverter determines the house load using the CT clamp or meter that measures the incoming grid supply current. The primary goal is to keep the supply current at or around 0A by pushing enough power into the house to stop the current draw from the grid. It does this using power generated from PV or by, at night, for example, by drawing power from the batteries.
 
-If the house load is being supplied from PV and there is power remaining, the inverter will use any excess PV power to charge the batteries for use later.
+If the house load is being supplied from PV and there is power remaining, the inverter will use excess PV power to charge the batteries so it can deliver the house load later.
 
-Once the batteries are full, the inverter will supply excess PV power into the house. As this exceeds the house load requirement, power will flow back out into the grid as export. The inverter monitors the power being exported via the CT clamp or meter on the incoming supply.
+When the batteries are full, the inverter will send excess PV power into the house. As this exceeds the house load requirement, power flows back out into the grid as export. The inverter monitors the power being exported via the CT clamp or meter on the incoming supply.
 
-If there is an export limit set and this is achieved, or if the inverter reaches it maxiumum output, it will back off the power being generated from PV. This is known as clipping.
+If there is an export limit set and this is achieved, or if the inverter reaches it maxiumum output, and the batteries are full, it will back off the power being generated from PV (known as clipping).
 
 ## Feed In First
 
