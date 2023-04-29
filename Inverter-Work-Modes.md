@@ -23,9 +23,13 @@ In this mode, the inverter prioritises power allocation as follows:
 2. Export 
 3. Battery Charging 
 
-It may be a surprise that the house load is met in feed in first mode, but the house load is a shunt across the grid supply, so the inverter cannot export excess PV power without first meeting the house load requirement. Where there is no PV power e.g. at night, the inverter will supply the house load from the batteries.
+It may be a surprise that the house load is met first in feed in first mode, but the load is a shunted across the grid supply, so the inverter cannot export without first delivering the house load. Where there is no PV power e.g. at night, the inverter will supply the house load from the batteries.
+
+Once the house load is met, excess PV power will be exported.
 
 If there is an export limit set on the inverter, and there is still excess PV power, the inverter will use the excess to charge the batteries. Once the batteries are fully charged, the inverter will clip the PV power to match the house load and export limit.
+
+_** it has been reported that when the inverter is operating in this mode at the export limit and the PV power drops (due to clouds, for example), the inverter discharges the batteries to maintain export power. This has not (yet) been verified as reliable and repeatable (so far as I know)._
 
 ## Backup
 
