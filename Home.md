@@ -18,13 +18,13 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 ## East and West Panels
 
-<img src="https://user-images.githubusercontent.com/63789168/235317308-edfe374f-f2fc-441a-9ca5-d8f8459f283d.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/63789168/235317308-edfe374f-f2fc-441a-9ca5-d8f8459f283d.jpg" width="480">
 
-<img src="https://user-images.githubusercontent.com/63789168/235317315-aa3e323b-e928-4ee1-a780-9e7dec56f431.jpg" width="400">
+<img src="https://user-images.githubusercontent.com/63789168/235317315-aa3e323b-e928-4ee1-a780-9e7dec56f431.jpg" width="480">
 
 ## Inverter and Batteries
 
-<img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" width="240">
 
 ## Dashboard
 
