@@ -1,0 +1,40 @@
+Fox inverters can be set to one of three work modes. These are:
+
+## Self Use
+In this mode, the inverter prioritises power allocation as follows:
+
+1. House Load
+2. Battery Charging
+3. Export
+
+The inverter determines the house load using the CT clamp or meter that measures the incoming grid supply. It's primary goal is to keep the supply current at or around 0A by sending enough power into the house to stop it drawing current from the grid. It does this using power generated from PV or by drawing power from the batteries.
+
+If the house load is being supplied from PV and there is power remaining, the inverter will use any excess PV power to charge the batteries for use later.
+
+Once the batteries are full, the inverter will supply excess PV power into the house. As this exceeds the house load requirement, power will flow back out into the grid as export. The inverter monitors the power being exported via the CT clamp or meter on the incoming supply.
+
+If there is an export limit set and this is achieved, or if the inverter reaches it maxiumum output, it will back off the power being generated from PV. This is known as clipping.
+
+## Feed In First
+
+In this mode, the inverter prioritises power allocation as follows:
+
+1. House Load
+2. Export 
+3. Battery Charging 
+
+It may be a surprise that the house load is met in feed in first mode, but the house load is a shunt across the grid supply, so the inverter cannot export excess PV power without first meeting the house load requirement. Where there is no PV power e.g. at night, the inverter will supply the house load from the batteries.
+
+If there is an export limit set on the inverter, and there is still excess PV power, the inverter will use the excess to charge the batteries. Once the batteries are fully charged, the inverter will clip the PV power to match the house load and export limit.
+
+## Backup
+
+In this mode, the inverter prioritises power allocation as follows:
+
+1. Battery Charging
+2. House Load
+3. Export
+
+The main goal of this mode is to keep the batteries charged so they can be used as EPS in the event of a grid supply failure. PV power generated is first used to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be used to supply the house load and where the power available exceeds the house load, power will be exported.
+
+As with other modes, if the batteries are charged (or charge limited), the house load is met and the export limit is met, then the inverter will clip the PV power.
