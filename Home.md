@@ -26,13 +26,13 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 <img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" width="300">
 
-<img src="https://user-images.githubusercontent.com/63789168/235322875-1768143e-de95-42e3-bec1-687c6c6ea891.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/63789168/235322875-1768143e-de95-42e3-bec1-687c6c6ea891.jpg" width="330">
 
-<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/63789168/235323703-c420985d-b89f-4a5f-b24d-7bb9dc73448d.png" width="220">
 
-<img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" width="170">
 
-
+<img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="100">
 
 ## Dashboard
 
