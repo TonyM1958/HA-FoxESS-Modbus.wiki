@@ -1,0 +1,26 @@
+There are a number of parameters that control the state of charge of the batteries attached to the inverter. These are:
+
+## State of Charge (SoC)
+This is a representation of the amount of charge held by the batteries, expressed as the % of battery energy divided by battery capacity. The BMS monitors the batteries and, internally, maintains an estimate of the maximum battery capacity in order to calculate. When connected via RS485, you can read the amount of energy the BMS thinks is stored in the batteries, using the sensor called 'bms_kwh_remaining'. In a lot of cases, you find that the maximum amount of energy that the BMS can store in the batteries is around 90% of the specified capacity due to variations in the amount of charge across different cells.
+
+For example, with 4 x HV2600, the specified battery capacity is 2.56kWh, giving a theoretical capacity of 10.24 kWh. In practice, when the battery State of Charge given is 100%, you will find the bms_kwh_remaining tells you you have around 9.22 kwh.
+
+## Minimum State of Change (Min Soc)
+Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Normally, this set to 10%. Note that for 4 x HV2600 with a nominal capacity of 10.24 kWh, 90% usable and 10% minimum state of charge, the effective usable capacity is 80% or 8.34 kWh.
+
+## Minimum State of Charge On Grid (Min Soc On Grid)
+This is a secondary setting for the minimum state of charge that is used when grid power is present. For the most part, this is the parameter that determines when the batteries will stop being used. Normally, this is also set to 10% but it can be set higher in order to reserve battery energy when a grid outage (also known as a load shedding event) is expected. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If the grid supply was lost, the batteries could used (via an EPS switch) to supply power until the battery state of charge dropped to 10%.
+
+## Force Charge from Grid
+This is a setting the causes the inverter to charge the batteries from the grid. It has an associated time window e.g. Force Charge 02.00 - 04.55. During this window, the inverter will not supply the house load, but will instead draw power from the grid to charge the batteries. Once the battery is charged, the inverter will maintain the level of charge and will not revert to supplying the house load from the battery until the window closes. This is useful if, for example, you wish to charge an EV, as charging the EV during the charge window will ensure it charges from the grid and does not discharge the batteries.
+
+## Force Charge
+In addition to Force Charge from Grid, it is possible to set a time window with just force charge. During this window, the inverter will not discharge the batteries and the house load will be met from the grid. This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge or discharge the batteries, such as during summer when charging can be done during the day from PV.
+
+## Maximum State of Charge (Max Soc)
+This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumu state of charge when the batteries are being force charged. Normally, this is set to 100% so that, when you force charge, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer.
+
+## Charge Current
+This setting can also be changed via the inverter front panel. By default, this will be set to allow the inverter to deliver it's maximum power output when charging the batteries.
+
+Another way to limit charging of the batteries is to limit the current (and hence power) that the inverter is allowed to use when charging the batteries. There are concerns that charging the batteries at maximum current may lead to cell imbalance and reduction in battery capacity and performance. Limiting the battery current when PV power is plentiful (e.g. summer) means the batteries get a longer more gentle charge (referred to as trickle charging).
