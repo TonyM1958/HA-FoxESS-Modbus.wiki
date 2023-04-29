@@ -2,17 +2,17 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 ## My setup
 
-* 16 x JA405 solar panels, arranged 8 East facing, 8 West facing, maximum output 6.4 kWp
+* 16 x JA Solar 54S31 405w solar panels, arranged 8 East facing, 8 West facing, maximum output 6.4 kWp
 
-* Fox H1-6.0-E inverter
+* Fox H1-6.0-E hybrid inverter
 
 * 6 x HV2600 batteries, nominal capacity 15.36 kWh
 
 * iBoost solar diverter for hot water
 
-* HA host running on a Dell 7010 USFF PC
+* HA host running generic x86_64 on a Dell 7010 USFF PC, core i5, 8GB RAM, 128GB SSD
 
-* RS485 to USB connection for the inverter
+* RS485 to USB connection for the inverter (RUNCCI-YUN)
 
 * Modbus integration code from this site, based on the original code by Stealthchesnut.
 
