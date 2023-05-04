@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
-[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11399965/H1.H3.modbus.map.xlsx)
+[H1 H3 modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11401965/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
@@ -18,4 +18,5 @@ Changes log:
 30/04/2023: added input registers for inverter date/time, max charge & discharge current and export limit settings
 
 04/05/2023: added column to identify registers that are only available via RS485, not available via LAN on H1<br>
+04/05/2023: updated Inverter State Code and Fault codes for H1<br>
 
