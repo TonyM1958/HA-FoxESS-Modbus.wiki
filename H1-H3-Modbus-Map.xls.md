@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
-[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11361995/H1.H3.modbus.map.xlsx)
+[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11399965/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
@@ -12,8 +12,10 @@ Changes log:
 21/04/2023: added holding register addresses 32000 - 32023 as alias for 11069 - 11092<br>
 21/04/2023: added BMS and battery version addresses 10019/30019 to 10027/30027<br>
 22/04/2023: updated string lengths for model and serial number, sorted by holding register number<br>
-<br>
 23/04/2023: first draft addition of H3 tab to spread sheet and sync between H1 and H3, work in progress<br>
 24/04/2023: updated H3 sensors, clean up temperature sensor names<br>
-<br>
+
 30/04/2023: added input registers for inverter date/time, max charge & discharge current and export limit settings
+
+04/05/2023: added column to identify registers that are only available via RS485, not available via LAN on H1<br>
+
