@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
-[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11408608/H1.H3.modbus.map.xlsx)
+[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11408662/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
