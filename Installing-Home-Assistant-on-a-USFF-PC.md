@@ -1,7 +1,7 @@
 ## Hardware
 I use a Dell Optiplex 7010 USFF PC as my HA host. This has a core i5 processor, 8GB of RAM and a 128GB SSD 2.5 inch SATA drive. Running with 30 days of history, it looks like this using system monitor:
 
-![image](https://user-images.githubusercontent.com/63789168/236686286-ca3e47c7-dfce-4b16-bc3f-a25a658c2925.png)
+![image](https://user-images.githubusercontent.com/63789168/236686415-80ff36d9-2478-49bd-a4d5-8ec859cd8883.png)
 
 You can pick these up on [ebay](www.ebay.co.uk) for around £50. Find one you like and see if you can make an offer.
 
