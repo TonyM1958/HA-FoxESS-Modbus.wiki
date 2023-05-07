@@ -1,5 +1,9 @@
 ## Hardware
-I use a Dell Optiplex 7010 USFF PC as my HA host. This has a core i5 processor, 8GB of RAM and a 128GB SSD 2.5 inch SATA drive. You can pick these up on [ebay](www.ebay.co.uk) for around £50. Find one you like and see if you can make an offer.
+I use a Dell Optiplex 7010 USFF PC as my HA host. This has a core i5 processor, 8GB of RAM and a 128GB SSD 2.5 inch SATA drive. Running with 30 days of history, it looks like this using system monitor:
+
+![image](https://user-images.githubusercontent.com/63789168/236686286-ca3e47c7-dfce-4b16-bc3f-a25a658c2925.png)
+
+You can pick these up on [ebay](www.ebay.co.uk) for around £50. Find one you like and see if you can make an offer.
 
 ## Prepare the SATA drive
 You need a USB to SATA adapter and a PC to prep the SATA drive. Plug the drive in and check it is recognised by Windows. Right click on Start and bring up Disk Management and you will be able to see the drive and any partitions.
