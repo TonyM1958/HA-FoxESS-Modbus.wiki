@@ -17,5 +17,4 @@ Data sheets and manuals for system components
 [Fox ESS HV2600 Battery Manual.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365129/Fox.HV2600.Battery.Manual.pdf)
 
 ## Other
-Found on AWS:<br>
-[Fox Cloud API Protocol.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11421237/Fox.Cloud.API.Protocol.pdf)
+Found on AWS: [Fox Cloud API Protocol.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11421237/Fox.Cloud.API.Protocol.pdf)
