@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
-[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11415198/H1.H3.modbus.map.xlsx)
+[H1 H3 modbus map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11421284/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
@@ -20,5 +20,6 @@ Changes log:
 04/05/2023: added column to identify registers that are only available via RS485, not available via LAN on H1<br>
 04/05/2023: updated Inverter State Code and Fault codes for H1<br>
 05/05/2023: confirmed Inverter State Code at 31027<br>
-07/05/2023: holding 31025/31026 are the same as input 11041/11042: BMS Max Charge/Discharge Current, added to H1 and H3
+07/05/2023: holding 31025/31026 are the same as input 11041/11042: BMS Max Charge/Discharge Current, added to H1 and H3<br>
+08/05/2023: added Code tab with info on values for Work Mode, Inverter State and Fault Codes
 
