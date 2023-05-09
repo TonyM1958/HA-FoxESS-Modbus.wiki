@@ -22,6 +22,8 @@ This setting causes the inverter to charge the batteries from the grid during th
 ## Force Charge
 In addition to Force Charge from Grid, it is possible to set a time window for force charge only. During the time window, the inverter will not discharge the batteries and the house load will be met from the grid. This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV.
 
+_Note: the enable force charge setting does not exist. The inverter simply has the start and end time settings. Enable force charge is implied when both the start and end times are non-zero._
+
 ## Maximum State of Charge (Max Soc)
 This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumu state of charge when the batteries are being force charged. Normally, this is set to 100% so that, when you force charge, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer.
 
