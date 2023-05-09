@@ -4,9 +4,9 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 * 16 x JA Solar 54S31 405w solar panels, arranged 8 East facing, 8 West facing, maximum output 6.4 kWp
 
-* Fox H1-6.0-E hybrid inverter
+* Fox H1-6.0-E hybrid inverter, 6 kW
 
-* 6 x HV2600 batteries, nominal capacity 15.36 kWh
+* 6 x HV2600 batteries, nominal capacity 15.36 kWh, working capacity 13.8 kWh
 
 * iBoost solar diverter for hot water
 
