@@ -52,7 +52,7 @@ With an RS485 connection to the inverter modbus, you can see BMS sensors that mo
         {{ imbalance }}
 ```
 
-WHen there are significant charge or discharge currents through the batteries, the cell imbalance can peak in the region of 2% to 3% for a short time, but then generally settles to around 0.2%.
+When there are significant charge or discharge currents through the batteries, the cell imbalance can peak in the region of 2% to 3% for a short time, but then generally settles to around 0.2%.
 
 ## Battery Problem Diagnosis
 If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter.
