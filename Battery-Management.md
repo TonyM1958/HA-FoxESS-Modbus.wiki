@@ -62,10 +62,10 @@ Fox ESS specifies a test as part of the installation of the batteries: measuring
 If you need to delve deeper into battery performance and capacity, you can split the stack apart and check / charge specific batteries:
 
 + To help track your batteries, number the packs starting from the BMS, 1 to 4 going top to bottom and then 5 to 8 going bottom to top, depending how many you have.
-+ You can now measure the voltage presented by each battery, record it and track it against the level of charge. A fully charged HV2600 battery should present a voltage of 53.1v to 53.4 volts.
++ You can now measure the voltage presented by each battery, record it and track it against the level of charge. A fully charged HV2600 battery is expected to present a voltage between 53.1v and 53.4 volts.
 + If you find batteries with a significantly lower voltage, you can manually balance the batteries by separating them from the rest of the stack and connecting them to the BMS (minimum of 2 batteries), setting the DIP switch correctly (n-2) and charging / checking until they show the same voltage as the others.
-+ Once the batteries all measure the same, rebuild the stack and charge / discharge them together.
++ Once the batteries all measure the same voltage, you can rebuild the stack and charge / discharge them together.
 
-Each time you make a change, it may take a while for the BMS SoC to reflect the change as it works out the capacity of the attached batteries. Monitoring the battery charge current can help you work out what is going on.
+Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
 
-After you rebuild the stack, you can also monitor cell imbalance if you are connected to the inverter RS485 modbus (see above).
+After you rebuild the stack, you can monitor cell imbalance if you are connected to the inverter RS485 modbus (see above).
