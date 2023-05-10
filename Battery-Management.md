@@ -35,3 +35,28 @@ The maximum charge current can be changed via the inverter front panel. Reducing
 The downside to doing this is a longer charge time. Taking the example above and limiting the charge current to 13A, the charge power is 2.7kW. With 8.3 kWh usable capacity, the charge time increases to around 3 hours.
 
 Limiting the power used for charging can also enhance the amount of power available for export, although this could also lead to clipping if the inverter also has an export limit set.
+
+## Cell Imbalance
+With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Each cell is approx. 3.32v and there are 16 cells in series per battery (16 x 3.32 = 53.1v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
+
+```
+    # calculate cell imbalance as % using the difference between min and max cell voltage
+    - name: "Battery Cell Imbalance"
+      unique_id: foxess_inv1_battery_cell_imbalance
+      unit_of_measurement: "%"
+      state: >
+        {% set cell_high = states('sensor.bms_cell_mv_high') | float(default=-1) %}
+        {% set cell_low = states('sensor.bms_cell_mv_low') | float(default=-1) %}
+        {% set imbalance = ((cell_high - cell_low) | abs) / (cell_high + cell_low) * 200 %}
+        {% set imbalance = 'Unavailable' if cell_high <= -1 or cell_low <= -1 else imbalance | round(2) %}
+        {{ imbalance }}
+```
+
+WHen there are significant charge or discharge currents through the batteries, the cell imbalance can peak in the region of 2% to 3% for a short time, but then generally settles to around 0.2%.
+
+## Battery Problem Diagnosis
+If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter.
+
+Fox ESS specifies a test as part of the installation of the batteries: measuring the overall battery voltage prior to system switch on. The expected range of the battery voltage is 52v x n +/- 10v. For example, if you have 4 x HV2600, this means a battery voltage of 52v x 4 +/- 10v, giving a typical voltage of 208v with a range between 198v and 218v. If you have 6 x HV2600, the typical battery voltage is 312v with a range of 302v to 322v.
+
+To help track your batteries, number the packs starting from the BMS, 1 to 4 going top to bottom and then 5 to 8 going bottom to top, depending how many you have. You can now measure the voltage presented by each battery, record it and track it against the level of charge. A charged HV2600 battery presents a voltage of around 53.1v to 53.4 volts. If you find batteries with a lower voltage, you can manually balance the batteries by separating them from the rest of the stack and connecting them to the BMS (minimum of 2 batteries) and charging them until they show the same voltage as the others.
