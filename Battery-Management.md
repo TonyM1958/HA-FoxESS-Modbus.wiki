@@ -37,7 +37,7 @@ The downside to doing this is a longer charge time. Taking the example above and
 Limiting the power used for charging can also enhance the amount of power available for export, although this could also lead to clipping if the inverter also has an export limit set.
 
 ## Cell Imbalance
-With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Each cell is approx. 3.32v and there are 16 cells in series per battery (16 x 3.32 = 53.1v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
+With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Each cell is approx. 3.3v and there are 16 cells in series per battery (16 x 3.3 = 53v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
 
 ```
     # calculate cell imbalance as % using the difference between min and max cell voltage
@@ -63,9 +63,7 @@ If you need to delve deeper into battery performance and capacity, you can split
 
 + To help track your batteries, number the packs starting from the BMS, 1 to 4 going top to bottom and then 5 to 8 going bottom to top, depending how many you have.
 + You can now switch off, break the stack apart and measure the voltage presented by each battery, record it and track it against the level of charge. A fully charged HV2600 battery is expected to present a voltage between 53.1v and 53.4 volts.
-+ If you find batteries with a significantly lower voltage, you can manually balance the batteries by separating them from the rest of the stack and connecting them to the BMS (minimum of 2 batteries), setting the DIP switch correctly (n-2) and charging / checking until they show the same voltage as the others.
++ If you find batteries with a significantly lower voltage, you can manually balance the batteries by connecting them to the BMS (minimum of 2 batteries), setting the DIP switch correctly (n-2) and charging / checking until they show the same voltage as the others.
 + Once the batteries all measure the same voltage, you can rebuild the stack and charge / discharge them together.
 
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
-
-After you rebuild the stack, you can monitor cell imbalance if you are connected to the inverter RS485 modbus (see above).
