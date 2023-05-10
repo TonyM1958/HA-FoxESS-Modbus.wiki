@@ -62,7 +62,7 @@ Fox ESS specifies a test as part of the installation of the batteries: measuring
 If you need to delve deeper into battery performance and capacity, you can split the stack apart and check / charge specific batteries:
 
 + To help track your batteries, number the packs starting from the BMS, 1 to 4 going top to bottom and then 5 to 8 going bottom to top, depending how many you have.
-+ You can now measure the voltage presented by each battery, record it and track it against the level of charge. A fully charged HV2600 battery is expected to present a voltage between 53.1v and 53.4 volts.
++ You can now switch off, break the stack apart and measure the voltage presented by each battery, record it and track it against the level of charge. A fully charged HV2600 battery is expected to present a voltage between 53.1v and 53.4 volts.
 + If you find batteries with a significantly lower voltage, you can manually balance the batteries by separating them from the rest of the stack and connecting them to the BMS (minimum of 2 batteries), setting the DIP switch correctly (n-2) and charging / checking until they show the same voltage as the others.
 + Once the batteries all measure the same voltage, you can rebuild the stack and charge / discharge them together.
 
