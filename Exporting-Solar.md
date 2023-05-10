@@ -1,10 +1,12 @@
-Things you need:
+## Things you need:
 1. Size of your solar array and your inverter in kw
 2. MCS certificate for your installation
 3. Letter from your DNO showing the approval for export
 4. Export MPAN for your smart meter
 
 Typically, the size of your solar array will be larger than the size of your inverter. The size of the inverter determines the maximum amount of power you can generate to power your house and/or export and therefore get paid for. You need this to work-out your pay back / value for money.
+
+## Certification and Approvals
 
 To be paid for export, your installation needs to be [MCS](https://mcscertified.com/) certified. Your installer should have provided an MCS certificate as part of their handover pack. This will detail your Total Installed Capacity (TIC), Declared Net Capacity (DNC) and your estimated annual generation.
 
@@ -18,6 +20,8 @@ Your inverter will also need to be on the ENA [type test register](https://www.e
 
 If you have G98 approval but your solar array / inverter is larger than 3.68 kW, an export limit may have been set on your inverter by your installer. Once you hit this limit, the inverter will back-off the power it generates from your solar array regardless of the size.
 
+## Getting Setup
+
 Once you have the relevant documents, you can apply to an energy supply company for an export tariff under the Smart Export Guarantee scheme (SEG). If you don’t already have an export MPAN, they will apply to your DNO for one to be allocated. This is different from your import / supply MPAN that appears on your bills. It allows your energy company to get smart meter readings for export from [Smart DCC](https://www.smartdcc.co.uk/). This process should only take a week or so, but recently, people applying for export have been reporting longer delays. You can’t be paid for export until you receive this.
 
-Once everything is setup, your energy supplier will pay you for each kWh you export, normally by crediting your energy account.
+When everything is setup, your energy supplier will pay you for each kWh you export, normally by crediting your energy account.
