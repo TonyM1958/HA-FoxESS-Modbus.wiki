@@ -57,6 +57,15 @@ WHen there are significant charge or discharge currents through the batteries, t
 ## Battery Problem Diagnosis
 If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter.
 
-Fox ESS specifies a test as part of the installation of the batteries: measuring the overall battery voltage prior to system switch on. The expected range of the battery voltage is 52v x n +/- 10v. For example, if you have 4 x HV2600, this means a battery voltage of 52v x 4 +/- 10v, giving a typical voltage of 208v with a range between 198v and 218v. If you have 6 x HV2600, the typical battery voltage is 312v with a range of 302v to 322v.
+Fox ESS specifies a test as part of the installation of the batteries: measuring the overall battery voltage prior to system switch on. The expected range of the battery voltage is 52v x n +/- 10v. For example, if you have 4 x HV2600, this means a typical battery voltage of 208v with a range between 198v and 218v. If you have 6 x HV2600, the typical battery voltage is 312v with a range of 302v to 322v.
 
-To help track your batteries, number the packs starting from the BMS, 1 to 4 going top to bottom and then 5 to 8 going bottom to top, depending how many you have. You can now measure the voltage presented by each battery, record it and track it against the level of charge. A charged HV2600 battery presents a voltage of around 53.1v to 53.4 volts. If you find batteries with a lower voltage, you can manually balance the batteries by separating them from the rest of the stack and connecting them to the BMS (minimum of 2 batteries) and charging them until they show the same voltage as the others.
+If you need to delve deeper into battery performance and capacity, you can split the stack apart and check / charge specific batteries:
+
++ To help track your batteries, number the packs starting from the BMS, 1 to 4 going top to bottom and then 5 to 8 going bottom to top, depending how many you have.
++ You can now measure the voltage presented by each battery, record it and track it against the level of charge. A fully charged HV2600 battery should present a voltage of 53.1v to 53.4 volts.
++ If you find batteries with a significantly lower voltage, you can manually balance the batteries by separating them from the rest of the stack and connecting them to the BMS (minimum of 2 batteries), setting the DIP switch correctly (n-2) and charging / checking until they show the same voltage as the others.
++ Once the batteries all measure the same, rebuild the stack and charge / discharge them together.
+
+Each time you make a change, it may take a while for the BMS SoC to reflect the change as it works out the capacity of the attached batteries. Monitoring the battery charge current can help you work out what is going on.
+
+After you rebuild the stack, you can also monitor cell imbalance if you are connected to the inverter RS485 modbus (see above).
