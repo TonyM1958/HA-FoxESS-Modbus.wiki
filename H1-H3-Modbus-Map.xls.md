@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings:
 
-[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11456556/H1.H3.modbus.map.xlsx)
+[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11466345/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
@@ -23,5 +23,6 @@ Changes log:
 07/05/2023: holding 31025/31026 are the same as input 11041/11042: BMS Max Charge/Discharge Current, added to H1 and H3<br>
 08/05/2023: added Code tab with info on values for Work Mode, Inverter State and Fault Codes<br>
 10/05/2023: updated 11013 = RPower In, 11019 = EPS RPower In<br>
-11/05/2023: started updating with info from PDF - Work In Progress, some partial changes.
+11/05/2023: started updating with info from PDF - Work In Progress, some partial changes.<br>
+12/05/2023: updated with addresses from PDF and fault code bit field mapping
 
