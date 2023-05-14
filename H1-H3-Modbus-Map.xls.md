@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
-[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11471876/H1.H3.modbus.map.xlsx)
+[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11472184/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
@@ -22,5 +22,5 @@ Changes log:
 11/05/2023: started updating with info from PDF - Work In Progress, some partial changes.<br>
 12/05/2023: updated with addresses from PDF and fault code bit field mapping<br>
 13/05/2023: updated after test code with new input registers run to validate against H1<br>
-14/05/2023: tidy up names and coded sensors
+14/05/2023: tidy up names and coded sensors, added decoded sensor names
 
