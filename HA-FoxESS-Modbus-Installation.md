@@ -1,4 +1,4 @@
-You will need to install a number of files into Home Assistant to run the modbus integration. This page describes how to do this.
+You will need to install and edit a number of files in Home Assistant to run the modbus integration. This page describes how to do this.
 
 ## Install Studio Code Server Add-on
 
