@@ -42,7 +42,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 
 * Open tempate_configuration.yaml
-* Copy the integration settings into your HA configuration.yaml file in CONFIG
+* Copy the integration settings to your HA configuration.yaml file in CONFIG
 * If you have a single phase inverter, use modbusH1.yaml for the modbus integration for single phase inverters (already selected in the template)
 * If you have a 3 phase inverter, comment out the line containing modbusH1.yaml and uncomment the line containing modbusH3.yaml
 * Save your updated configuration.yaml file (ctl-S saves the file, but Studio Code Server also autosaves)
@@ -59,7 +59,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 
 * Open template_secrets.yaml
-* Copy the settings into your HA secrets.yaml file in CONFIG (create the file secrets.yaml if it does not exist)
+* Copy the settings to your HA secrets.yaml file in CONFIG (create the file secrets.yaml if it does not exist)
 * The USB adapter port is configured by default, but you can update the settings if they are different in your case
 * If connected via LAN, update setting fox_inv1_ip_address with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your secrets.yaml file
