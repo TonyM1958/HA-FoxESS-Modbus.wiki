@@ -68,7 +68,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 * Open template.yaml
 * Find the sensor 'Install Date' and update the date in quotes to your installation date. This value is used when calculating the remaining battery life.
-* Find the sesnor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This calculates your default battery capacity - change the first number to the number of batteries you have installed and the second number to the capacity of eacb battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
+* Find the sensor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This calculates your default battery capacity - change the first number to the number of batteries you have installed and the second number to the capacity of each battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
 * Save your template.yaml file
 
 
