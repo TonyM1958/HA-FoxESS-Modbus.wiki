@@ -31,13 +31,14 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/bc184efe-80ac-4c82-83ae-7c277e078f5c)
 
-## Configure the integration
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa965f87-cbed-4987-aa72-c8782c9f328e)
+## Configure the integration
 
 * Open Studio Code Server to see the folder structure under CONFIG
 * Expand custom_components, HA-FoxESS-Modbus to see the files (shown above)
 * The folder contains files with template text for updating the files configuration.yaml and secrets.yaml in your CONFIG folder
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa965f87-cbed-4987-aa72-c8782c9f328e)
 
 * Open tempate_configuration.yaml
 * Copy the integration settings into your HA configuration.yaml file in CONFIG
@@ -81,6 +82,7 @@ Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 * Go to Settings, Developer Tools and check your configuration is valid (if not, correct the problem) and then Restart HA
 * Go to Settings / Devices & Services / Entities and check the entities that are now available
 * Click on Status to view any entities that are not available. Some sensors may not be supported by your inverter / connection type
+
 
 ## Build your dashboard
 * You can now add any required entities to your dashboard(s)
