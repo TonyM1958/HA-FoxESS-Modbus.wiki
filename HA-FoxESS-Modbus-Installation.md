@@ -40,6 +40,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa965f87-cbed-4987-aa72-c8782c9f328e)
 
+
 * Open tempate_configuration.yaml
 * Copy the integration settings into your HA configuration.yaml file in CONFIG
 * If you have a single phase inverter, use modbusH1.yaml for the modbus integration for single phase inverters (already selected in the template)
@@ -56,6 +57,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/44819f94-f314-42b6-9b7c-1a1b0a667dc7)
 
+
 * Open template_secrets.yaml
 * Copy the settings into your HA secrets.yaml file in CONFIG (create the file secrets.yaml if it does not exist)
 * The USB adapter port is configured by default, but you can update the settings if they are different in your case
@@ -69,6 +71,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 * Find the sesnor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This calculates your default battery capacity - change the first number to the number of batteries you have installed and the second number to the capacity of eacb battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
 * Save your template.yaml file
 
+
 Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 
 * Go to Settings, Add-ons and find MariaDB in the Add-On Store.
@@ -79,12 +82,14 @@ Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/af0efe40-0d4e-4ea7-878a-023571b9a037)
 
+
 * Go to Settings, Developer Tools and check your configuration is valid (if not, correct the problem) and then Restart HA
 * Go to Settings / Devices & Services / Entities and check the entities that are now available
 * Click on Status to view any entities that are not available. Some sensors may not be supported by your inverter / connection type
 
 
 ## Build your dashboard
+
 * You can now add any required entities to your dashboard(s)
 * Some hints on setting up dash boards are provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
 
