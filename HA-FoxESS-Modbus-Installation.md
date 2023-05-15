@@ -22,7 +22,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 * Open Studio Code Server
 * By default, it opens in your Home Assistant CONFIG folder and displays the file and folder structure
 * Click the 3 bars in the top left corner, select Terminal and click New Terminal
-* Copy and paste the following command into the terminal window:
+* Copy and paste this command into the terminal window:
 
 <code>wget -q -O - https://github.com/TonyM1958/HA-FoxESS-Modbus/archive/master.tar.gz | tar -xz --strip=1 --wildcards '*.yaml' -k</code>
 * Press the Enter key to run the command
