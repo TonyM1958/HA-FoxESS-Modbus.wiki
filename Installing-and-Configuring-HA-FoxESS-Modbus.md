@@ -22,7 +22,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 * Open Studio Code Server
 * By default, it opens in your Home Assistant CONFIG folder and displays the file and folder structure
 * Click the 3 bars in the top left corner, select Terminal and click New Terminal
-* Copy and paste this command into the terminal window:
+* Copy and paste this command into the new terminal window:
 
 <code>wget -q -O - https://github.com/TonyM1958/HA-FoxESS-Modbus/archive/master.tar.gz | tar -xz --strip=1 --wildcards '*.yaml' -k</code>
 * Press the Enter key to run the command
@@ -36,48 +36,48 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 * Open Studio Code Server to see the folder structure under CONFIG
 * Expand custom_components, HA-FoxESS-Modbus to see the files
-* HA-FoxESS-Modbus contains templates for updating your configuration.yaml and secrets.yaml in your CONFIG folder
+* HA-FoxESS-Modbus contains templates for updating configuration.yaml and secrets.yaml in your CONFIG folder
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa965f87-cbed-4987-aa72-c8782c9f328e)
 
 
-* Open tempate_configuration.yaml
-* Copy the integration settings to your HA configuration.yaml file in CONFIG
-* If you have a single phase inverter, use modbusH1.yaml for the modbus integration for single phase inverters (already selected in the template)
-* If you have a 3 phase inverter, comment out the line containing modbusH1.yaml and uncomment the line containing modbusH3.yaml
-* Save your updated configuration.yaml file (ctl-S saves the file, but Studio Code Server also autosaves)
+* Open 'template_configuration.yaml'
+* Copy the integration settings to your HA 'configuration.yaml' file in CONFIG
+* If you have a single phase inverter, use 'modbusH1.yaml' for the modbus integration for single phase inverters (already selected in the template)
+* If you have a 3 phase inverter, comment out the line containing 'modbusH1.yaml' and uncomment the line containing 'modbusH3.yaml'
+* Save your updated 'configuration.yaml' file (ctl-S saves the file, but Studio Code Server also autosaves)
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/76f86a0f-eca0-4d25-b8a4-fda97c040d2d)
 
-* Open modbusH1.yaml or modbusH3.yaml (depending on which one you selected) and configure the settings for your connection type
+* Open 'modbusH1.yaml' or 'modbusH3.yaml' (depending on which one you selected) and configure the settings for your connection type
 * Use the USB settings with a USB adapter (configured by default, shown above)
-* If you are using a LAN connection, comment out the USB Connection settings (adding # to the start of each line) and uncomment the LAN Connection settings (remove #) for 'type', 'host' and 'port'
+* If you are using a LAN connection, comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
 * If you are connecting directly to the inverter LAN port, also uncomment the line starting 'delay'.
-* Save your modbusHx.yaml file
+* Save your modbus file
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/44819f94-f314-42b6-9b7c-1a1b0a667dc7)
 
 
-* Open template_secrets.yaml
-* Copy the settings to your HA secrets.yaml file in CONFIG (create the file secrets.yaml if it does not exist)
-* The USB adapter port is configured by default, but you can update the settings if they are different in your case
-* If connected via LAN, update setting fox_inv1_ip_address with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
-* Save your secrets.yaml file
+* Open 'template_secrets.yaml'
+* Copy the settings to your HA 'secrets.yaml' file in CONFIG (create the file if it does not exist)
+* The USB adapter port and slave address are configured already but you can update the settings if they are different in your case
+* If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
+* Save your 'secrets.yaml' file
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1b061360-387d-4f90-bd95-8bd434ab4f59)
 
-* Open template.yaml
+* Open 'template.yaml'
 * Find the sensor 'Install Date' and update the date in quotes to your installation date. This value is used when calculating the remaining battery life.
 * Find the sensor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This calculates your default battery capacity - change the first number to the number of batteries you have installed and the second number to the capacity of each battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
-* Save your template.yaml file
+* Save your 'template.yaml'file
 
 
 Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 
 * Go to Settings, Add-ons and find MariaDB in the Add-On Store.
 * Install and configure the add-on, making a note of your db password.
-* Open secrets.yaml and update _mariadb_url_, replacing _\<your password\>_ with your db password
-* Open recorder.yaml and uncomment the line starting _db_url_ 
+* Open 'secrets.yaml' and update _mariadb_url_, by replacing _\<your password\>_ with your db password
+* Open 'recorder.yaml' and uncomment the line starting _db_url_ 
 * save your files
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/af0efe40-0d4e-4ea7-878a-023571b9a037)
