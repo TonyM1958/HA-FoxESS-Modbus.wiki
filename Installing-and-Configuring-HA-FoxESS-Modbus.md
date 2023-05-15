@@ -87,13 +87,14 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 * Go to Settings, Developer Tools and click CHECK CONFIGURATION to make sure your configuration is valid (if not, correct the problem)
 * Click RESTART, Restart Home Asssistant, RESTART and wait for Home Assistant to reconnect and finish starting
 * Go to Settings, Devices & Services, Entities and check the entities that are now available
-* Click on Status to sort and view any entities that are not available. Some statistical sensors will not be available until a minimum set data is available (ignore these) but some may also not be supported by your inverter / connection type so you may want to check this
+* Click on Status to sort and view any entities that are not available. Some statistical sensors will not be available until a number of data points are available (ignore these) but some may also not be supported by your inverter / connection type so you may want to check which ones are available / not available
 * You can also review the file home-assistant.log in CONFIG to check for any error messages
 
 
 ## Build your dashboard
 
-* You can now add entities into your dashboard(s)
+* You can now add entities into your dashboard(s) so you can monitor your inverter in real time
+* By default, power sensors are updated every 10 seconds, voltage and current every minute and other sensors every 5 minutes. You can change these settings in your 'secrets.yaml' file if required, although faster scanning may cause problems if you are using a W610 adapter
 * Some hints on setting up dash boards are provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
 
 
