@@ -94,9 +94,10 @@ Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 * You can now add entities into your dashboard(s)
 * Some hints on setting up dash boards are provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
 
+
 ## Alternative Integration
 
-If you want to use the original Stealthchesnut integration, use this command to download and install the files:
+If you want to use the original Stealthchesnut integration, you can use this command to download and install the files:
 
 <code>wget -q -O - https://github.com/Stealthchesnut/HA-FoxESS-Modbus/archive/master.tar.gz | tar -xz --strip=1 --wildcards '*.yaml' -k</code>
 
