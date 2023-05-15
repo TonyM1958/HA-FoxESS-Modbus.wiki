@@ -45,7 +45,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 * Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
 * If you have a single phase inverter, you will be using 'modbusH1.yaml' for the integration (already selected in the template)
-* If you have a 3 phase inverter, comment out the line containing 'modbusH1.yaml' and uncomment the line containing 'modbusH3.yaml'
+* If you have a 3 phase inverter, comment out the line containing 'modbusH1.yaml' and uncomment the line containing 'modbusH3.yaml' you will be using for the integration
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/76f86a0f-eca0-4d25-b8a4-fda97c040d2d)
