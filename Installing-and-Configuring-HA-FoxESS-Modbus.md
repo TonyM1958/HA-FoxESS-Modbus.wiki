@@ -36,7 +36,7 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 * Open Studio Code Server to see the folder structure under CONFIG
 * Expand custom_components, HA-FoxESS-Modbus to see the files
-* The folder contains files with template text for updating the files configuration.yaml and secrets.yaml in your CONFIG folder
+* HA-FoxESS-Modbus contains templates for updating your configuration.yaml and secrets.yaml in your CONFIG folder
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa965f87-cbed-4987-aa72-c8782c9f328e)
 
