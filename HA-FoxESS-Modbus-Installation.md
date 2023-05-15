@@ -83,9 +83,10 @@ Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/af0efe40-0d4e-4ea7-878a-023571b9a037)
 
 
-* Go to Settings, Developer Tools and check your configuration is valid (if not, correct the problem) and then Restart HA
+* Go to Settings, Developer Tools and click CHECK CONFIGURATION to make sure your configuration is valid (if not, correct the problem)
+* Click RESTART, Restart Home Asssistant, RESTART and wait for Home Assistant to reconnect and finish starting
 * Go to Settings / Devices & Services / Entities and check the entities that are now available
-* Click on Status to view any entities that are not available. Some sensors may not be supported by your inverter / connection type
+* Click on Status to sort and view any entities that are not available. Some sensors will not start until data is available but some may also not be supported by your inverter / connection type so you may want to check this.
 
 
 ## Build your dashboard
