@@ -87,7 +87,7 @@ Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 * Click RESTART, Restart Home Asssistant, RESTART and wait for Home Assistant to reconnect and finish starting
 * Go to Settings, Devices & Services, Entities and check the entities that are now available
 * Click on Status to sort and view any entities that are not available. Some statistical sensors will not be available until a minimum set data is available (ignore these) but some may also not be supported by your inverter / connection type so you may want to check this
-* You can also review the file homeassistant.log in CONFIG to check for any error messages
+* You can also review the file home-assistant.log in CONFIG to check for any error messages
 
 
 ## Build your dashboard
