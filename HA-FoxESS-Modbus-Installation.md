@@ -91,7 +91,7 @@ Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
 
 ## Build your dashboard
 
-* You can now add any required entities to your dashboard(s)
+* You can now add entities into your dashboard(s)
 * Some hints on setting up dash boards are provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
 
 
