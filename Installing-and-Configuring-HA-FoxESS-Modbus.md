@@ -42,46 +42,47 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 
 * Open 'template_configuration.yaml'
-* Copy the integration settings to your HA 'configuration.yaml' file in CONFIG
-* If you have a single phase inverter, use 'modbusH1.yaml' for the modbus integration for single phase inverters (already selected in the template)
+* Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
+* Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
+* If you have a single phase inverter, you will be using 'modbusH1.yaml' for the integration (already selected in the template)
 * If you have a 3 phase inverter, comment out the line containing 'modbusH1.yaml' and uncomment the line containing 'modbusH3.yaml'
-* Save your updated 'configuration.yaml' file (ctl-S saves the file, but Studio Code Server also autosaves)
+* Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/76f86a0f-eca0-4d25-b8a4-fda97c040d2d)
 
-* Open 'modbusH1.yaml' or 'modbusH3.yaml' (depending on which one you selected) and configure the settings for your connection type
+* Open 'modbusH1.yaml' or 'modbusH3.yaml' (depending on which one you selected above) and configure the settings for your connection type
 * Use the USB settings with a USB adapter (configured by default, shown above)
 * If you are using a LAN connection, comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
-* If you are connecting directly to the inverter LAN port, also uncomment the line starting 'delay'.
-* Save your modbus file
+* If you are connecting directly to the inverter LAN port, also uncomment the line starting 'delay: 1'.
+* Save your file
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/44819f94-f314-42b6-9b7c-1a1b0a667dc7)
 
 
-* Open 'template_secrets.yaml'
-* Copy the settings to your HA 'secrets.yaml' file in CONFIG (create the file if it does not exist)
+* Open 'template_secrets.yaml' and copy the lines with settings to the clipboard (ctl-c)
+* Open your 'secrets.yaml' file in CONFIG (create the file if it does not exist) and paste the lines from the clipboard (ctl-v)
 * The USB adapter port and slave address are configured already but you can update the settings if they are different in your case
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
-* Save your 'secrets.yaml' file
+* Save your file
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1b061360-387d-4f90-bd95-8bd434ab4f59)
 
 * Open 'template.yaml'
-* Find the sensor 'Install Date' and update the date in quotes to your installation date. This value is used when calculating the remaining battery life.
-* Find the sensor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This calculates your default battery capacity - change the first number to the number of batteries you have installed and the second number to the capacity of each battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
-* Save your 'template.yaml'file
+* Find the sensor 'Install Date' and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used with how old your batteries are
+* Find the sensor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This works out your default battery capacity, based on 90% of your specified capacity. Change the first number to the number of batteries you have installed and the second number to the capacity of each battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
+* Save your file
 
 
-Optionally, if you want to configure recorder to use MariaDB instead of SQLite:
+Optionally, you may want to configure recorder to use MariaDB instead of SQLite, as this is supposed to work better as your history database size grows over time. To do this:
 
 * Go to Settings, Add-ons and find MariaDB in the Add-On Store.
-* Install and configure the add-on, making a note of your db password.
-* Open 'secrets.yaml' and update _mariadb_url_, by replacing _\<your password\>_ with your db password
+* Install and configure the add-on, creating a password for the database user. Copy your db password to the clipboard
+* Open 'secrets.yaml' and update _mariadb_url_, by pasting your db password where it says _\<your password\>_
 * Open 'recorder.yaml' and uncomment the line starting _db_url_ 
 * save your files
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/af0efe40-0d4e-4ea7-878a-023571b9a037)
 
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/af0efe40-0d4e-4ea7-878a-023571b9a037)
 
 * Go to Settings, Developer Tools and click CHECK CONFIGURATION to make sure your configuration is valid (if not, correct the problem)
 * Click RESTART, Restart Home Asssistant, RESTART and wait for Home Assistant to reconnect and finish starting
