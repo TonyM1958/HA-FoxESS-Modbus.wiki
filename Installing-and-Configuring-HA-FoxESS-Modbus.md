@@ -78,7 +78,7 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 * Go to Settings, Add-ons and find MariaDB in the Add-On Store.
 * Install and configure the add-on, creating a password for the database user. Copy your db password to the clipboard
 * Open 'secrets.yaml' and update _mariadb_url_, by pasting your db password where it says _\<your password\>_
-* Open 'recorder.yaml' and uncomment the line starting _db_url_ 
+* Open 'recorder.yaml' and uncomment the line starting _db_url_ so that recorder will use Mariadb instead of SQLite
 * save your files
 
 
