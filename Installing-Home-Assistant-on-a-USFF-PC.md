@@ -23,4 +23,8 @@ You need to ensure the following are configured in the PC BIOS:
 
 Connect the SATA disk to the PC and power on. It should boot HAOS and display the MAC address and IP address it gets from DHCP on the screen. You should configure a DHCP reserved address so your HA host keeps the same address. You should now be able to connect to [Home Assistant](http://homeassistant.local:8123) from your PC browser and finish configuring Home Assistant.
 
+## Installing HA-FoxESS-Modbus
+
+Information on how to install and configue the integration to connect to your inverter to Home Assistant are provided in [Installing and Configuring HA-FoxESS-Modbus](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Installing-and-Configuring-HA-FoxESS-Modbus)
+
 
