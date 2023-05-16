@@ -1,9 +1,24 @@
-There are a number of parameters that control the state of charge of the batteries attached to the inverter. These are:
+This page provides notes on batteries, parameters that control charge and discharge and maintenance.
+
+## Battery Capacity
+Each battery has a data sheet capacity. These are:
+
+* HV2600 = 2.56 kWh
+* HV2500 = 2.45 kWh
+* ECS2900 = 2.88kWh
+* ECS4100 = 4.03 kWh
+
+To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh.
+
+The BMS manages batteries to ensure are not damaged by over charging or over discharging. As a result of this, in typical use, the maximum energy in a battery will be around 90% of it's data sheet capacity and the minimum energy will be around 10% (see min SoC below) and the useable energy will be around 80%. With 4 x HV2600, this means a maxiumum energy of 9.22 kWh and a useable energy of 8.2 kWh.
+
+Note: from now on, when referring to battery capacity, I mean the maximum energy that can be stored, typically 90% of the data sheet capacity.
 
 ## State of Charge (SoC)
-This is a representation of the amount of charge held by the batteries, expressed as the % of battery energy divided by battery capacity. The BMS monitors the batteries and, internally, maintains an estimate of the maximum battery capacity in order to calculate. When connected via RS485, you can read the amount of energy the BMS thinks is stored in the batteries, using the sensor called 'bms_kwh_remaining'. In a lot of cases, you find that the maximum amount of energy that the BMS can store in the batteries is around 90% of the specified capacity due to variations in the amount of charge across different cells.
+The BMS presents the amount of energy held in the batteries, calculated as the % of battery energy divided by the battery capacity. The BMS monitors the batteries and maintains an estimate of the maximum and current energy stored. As this calculation depends on both values, the BMS periodically updates it's view of the current and maximum capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
-For example, with 4 x HV2600, the individual battery capacity is 2.56kWh, giving a theoretical capacity of 10.24 kWh. In practice, when the battery State of Charge given is 100%, you will find the bms_kwh_remaining tells you you have around 9.22 kwh.
+## BMS kWh Remaining
+When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading is less prone to recalibration (although can still be affected by temperature swings) and so can provide a better view of the energy contained in the battery. It also allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
 
 ## Minimum State of Change (Min Soc)
 Normally set to 10%.
@@ -25,7 +40,9 @@ In addition to Force Charge from Grid, it is possible to set a time window for f
 _Note: the enable force charge setting does not actually exist in the inverter hardware. The inverter settings simply have the start and end time. Force charge is disabled when both the start and end times are zero._
 
 ## Maximum State of Charge (Max Soc)
-This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumu state of charge when the batteries are being force charged. Normally, this is set to 100% so that, when you force charge, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer.
+This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumum state of charge when the batteries are being force charged. Normally, this is set to 100% so that, when you force charge, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer.
+
+_Note: lowering this value from 100% allows the batteries to discharge down to Max SoC, even when force charge is enabled. In order to hold the batteries at Max Soc over a time period, set force charge from grid._
 
 ## Charge Current
 By default, the battery charge current will be set to allow the inverter to deliver it's maximum power output when charging the batteries. For example, with a 6kW inverter and 4 x HV2600 with a nominal battery voltage of 52v, the overall battery voltage is 208v and the charge current is around 28A (208v x 28A = 5.8kW). With around 8.3 kWh usable battery capacity, the charge time at 5.8kW is around 90 minutes.
