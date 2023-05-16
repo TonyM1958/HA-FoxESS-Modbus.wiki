@@ -39,6 +39,6 @@ A 10 minute grid voltage fault occurs when the inverter detects the average AC g
 
 If this happens, there are number of things you can do:
 
-+ contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v.
-+ change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para. You should not exceed 262v.
-+ set a limit on the export power the inverter is allowed to generate: Settings, On-Grid, Export Control
++ Contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v.
++ Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para. You should not exceed 262v.
++ Set a limit on the export power the inverter is allowed to generate: Settings, On-Grid, Export Control
