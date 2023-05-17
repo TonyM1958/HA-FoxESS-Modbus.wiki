@@ -32,7 +32,7 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 <img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" width="170">
 
-<img src="https://user-images.githubusercontent.com/63789168/235322894-2f5c1eb6-ede7-499a-9efd-7065d69ee22f.jpg" width="100">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa012faa-4101-4070-8c56-0e5eb449e57c.jpg" width="170">
 
 ## Dashboard
 
