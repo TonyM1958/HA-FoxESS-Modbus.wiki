@@ -1,3 +1,19 @@
+## Migrating between integrations
+
+When you change integrations, you want to retain your sensor history and hook ups to things like the energy dashboard.
+
+For this to work, before migrating, remove all the settings for the old integration from your configuration.yaml and restart HA. You can remove any old files that are no longer used if you wish. Do NOT remove old sensors in Settings, Devices & Services, Entities.
+
+Install the new integration and restart HA.
+
+Now go to Settings, Devices & Servies, Entities and review the sensors that are available:
++ Look for sensors that are no longer available. These have a red circle under status. You can select these sensors by ticking the box at the start of the line. Click Remove Selected and HA will remove any sensors in the list that are no longer being provided by your integration
++ Enter _2 in the search and look for sensors that now have the name of the sensors you just removed with _2 appended to the end. These are new sensors that replace the old ones, but HA has not joined them up correctly. Click on the sensor and then click on the gear in the dialogue that appears. Edit the name by removing _2 from the end and then click update. Do this until you have fixed all the sensors with _2 appended
++ Restart HA and go to Settings, Devices & Settings, Entities and check the status again for broken sensors. Click on your favourite sensor and check the history is displayed correctly.
+
+
+## How it works
+
 From what I've seen so far, the following criterion must be met to avoid duplication of sensors when replacing one integration with another:
 
 * The sensor names must match exactly, including case. For example, 'bms_kwh', 'BMS kwh' and BMS kWh' are all distinct names
