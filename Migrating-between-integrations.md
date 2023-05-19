@@ -7,9 +7,12 @@ For this to work, before migrating, remove all the settings for the old integrat
 Install the new integration and restart HA.
 
 Now go to Settings, Devices & Servies, Entities and review the sensors that are available:
-+ Look for sensors that are no longer available. These have a red circle under status. You can select these sensors by ticking the box at the start of the line. Click Remove Selected and HA will remove any sensors in the list that are no longer being provided by your integration
-+ Enter _2 in the search and look for sensors that now have the name of the sensors you just removed with _2 appended to the end. These are new sensors that replace the old ones, but HA has not joined them up correctly. Click on the sensor and then click on the gear in the dialogue that appears. Edit the name by removing _2 from the end and then click update. Do this until you have fixed all the sensors with _2 appended
++ Find the sensor named InvBatPower and confirm the Entity ID is 'sensor.invbatpower'. If it is not, click the sensor, click the gear, edit the Entity ID and click 'Update'
++ Look for other sensors that are no longer available. These have a red circle under status. You can select these sensors by ticking the box at the start of the line. Click Remove Selected and HA will remove any sensors in the list that are no longer provided by an integration
++ Enter _2 in search and look for sensors that have _2 appended to the end. These are new sensors that replace old ones, but HA did not join them up correctly. Click on the sensor, click on the gear, edit the Entity ID, removing _2 from the end and click update. Do this until you have fixed all the sensors with _2 appended
 + Restart HA and go to Settings, Devices & Settings, Entities and check the status again for broken sensors. Click on your favourite sensor and check the history is displayed correctly.
+
+Note: if you are connected to the inverter LAN port, some sensors will not be available. Most of these can be identified by an Entiry ID starting 'sensor.bms_...'
 
 
 ## How it works
