@@ -1,4 +1,4 @@
-## Migrating between integrations
+## How to do it
 
 When you change integrations, you want to retain your sensor history and hook ups to things like the energy dashboard.
 
