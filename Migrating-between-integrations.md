@@ -1,4 +1,4 @@
-## How to do it
+## What to do
 
 When you change integrations, you want to retain your sensor history and hook ups to things like the energy dashboard.
 
