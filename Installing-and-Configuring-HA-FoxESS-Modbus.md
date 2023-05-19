@@ -1,5 +1,7 @@
 You will need to install and edit a number of files in Home Assistant to run the modbus integration. This page describes how to do this.
 
+If you are migrating between integrations, [read this first](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Migrating-between-integrations).
+
 ## Install Studio Code Server Add-on
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/663db1e9-95e0-40a6-9b42-adef7ef45142)
