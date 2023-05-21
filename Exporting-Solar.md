@@ -47,10 +47,10 @@ If this happens, there are number of things you can do:
 
 ## Should I increase my inverter output voltage?
 
-When you export, your inverter has to push the export power back into the grid. In order to do this, it has to get the power from inside your inverter, through you isolators, circuit breakers, meters, henley block, supply meter, main fuse and back down your supply cable. All of these items add resistance to your export path and mean the inverter has to crank up the voltage above your incoming grid voltage to reverse the power flow.
+When you export, your inverter has to push the export power back into the grid. In order to do this, it has to get the power from inside your inverter, through you isolators, circuit breakers / RCDs, generation meter, henley block, supply meter, main fuse and back down your supply cable. All of these items add resistance to your export path and mean the inverter has to crank up the voltage above your incoming grid voltage to reverse the power flow.
 
 Because your inverter sits on top of all your supply stuff, the internal voltage that it senses when exporting is higher than your grid voltage and this is what leads to the 10 minute grid volt fault. In practice this means, if your grid voltage is the upper end of the range, around 252v, your inverter has to go higher than this.
 
 If you contact your DNO, they are likely to tell you they will not do anything unless you have already set your inverter to 262v. In effect, they are allowing 10v headroom for export.
 
-This is higher than the grid supply specification that your DNO has to meet when delivering power to you but, in practice, only your inverter will see this. By the time it gets to your appliances, the voltage will have dropped a bit and by the time it gets to other grid users, it will have dropped even further.
+This is higher than the grid supply specification that your DNO has to meet when delivering power to you but only your inverter sees this. By the time it gets to your appliances, the voltage will have dropped a bit and by the time it gets to other grid users, it will have dropped even further.
