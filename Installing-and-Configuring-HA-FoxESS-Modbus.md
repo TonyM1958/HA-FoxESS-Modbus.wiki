@@ -4,7 +4,7 @@ If you are migrating between integrations, [read this first](https://github.com/
 
 ## Install Studio Code Server Add-on
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/663db1e9-95e0-40a6-9b42-adef7ef45142)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fcfad348-839b-413a-b8be-ba1bf08d59f0)
 
 * Go to Settings, Add-ons in Home Assistant
 * Click on ADD-ON STORE and search for Studio Code Server.
@@ -31,8 +31,7 @@ If you are migrating between integrations, [read this first](https://github.com/
 * This will download an archive from github, extract the yaml files and put them in the custom_components/HA-FoxESS-Modbus folder
 * If some or all of the files exist, you will get an error message (shown below). If you want to download and over-write existing files, run the command again but remove -k from the end.
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/bc184efe-80ac-4c82-83ae-7c277e078f5c)
-
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3b877c1f-f70b-4226-b9f4-1ba6a0dc496c)
 
 ## Configure the integration
 
@@ -40,25 +39,28 @@ If you are migrating between integrations, [read this first](https://github.com/
 * Expand custom_components, HA-FoxESS-Modbus to see the files
 * HA-FoxESS-Modbus contains templates for updating configuration.yaml and secrets.yaml in your CONFIG folder
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa965f87-cbed-4987-aa72-c8782c9f328e)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/4d156f81-e7cd-454a-bedf-54ea569120a0)
 
 
 * Open 'template_configuration.yaml'
 * Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
-* If you have a single phase inverter, you will be using 'modbusH1.yaml' for the integration (already selected in the template)
-* If you have a 3 phase inverter, comment out the line containing 'modbusH1.yaml' and uncomment the line containing 'modbusH3.yaml' you will be using for the integration
+* If you have a **H1, AC or AIO inverter connected via RS485**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
+* If you have a **H1, AC or AIO inverter connected via the LAN port**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_LAN.yaml'
+* If you have a **KH inverter connected via RS485**, comment out the line containing 'modbush1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
+* If you have a **H3 inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485.yaml'
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/76f86a0f-eca0-4d25-b8a4-fda97c040d2d)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/594e4615-c29a-476b-ad4a-487583152b22)
 
-* Open 'modbusH1.yaml' or 'modbusH3.yaml' (depending on which one you selected above) and configure the settings for your connection type
+
+* Open 'modbusH1_RS485.yaml', 'modbusKH_RS485.yaml' or 'modbusH3_RS485.yaml' (depending on which one you selected above) and configure the settings for your connection type
 * Use the USB settings with a USB adapter (configured by default, shown above)
-* If you are using a LAN connection, comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
-* If you are connecting directly to the inverter LAN port, also uncomment the line starting 'delay: 1'.
+* If you are using an RS485 to LAN adapter, comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
 * Save your file
+* If you are connecting directly to the inverter LAN port, no changes are required
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/44819f94-f314-42b6-9b7c-1a1b0a667dc7)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/db94ee58-ba25-4e15-b8d0-73c37a95c8df)
 
 
 * Open 'template_secrets.yaml' and copy the lines with settings to the clipboard (ctl-c)
@@ -67,7 +69,8 @@ If you are migrating between integrations, [read this first](https://github.com/
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your file
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1b061360-387d-4f90-bd95-8bd434ab4f59)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/38b98f18-272b-4598-949c-67a167438471)
+
 
 * Open 'template.yaml'
 * Find the sensor 'Install Date' and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used with how old your batteries are
