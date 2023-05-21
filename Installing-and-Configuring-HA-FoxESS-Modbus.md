@@ -58,11 +58,11 @@ You will need to be able to run a terminal session, view files and edit them in 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/594e4615-c29a-476b-ad4a-487583152b22)
 
 
-* Open 'modbusH1_RS485.yaml', 'modbusKH_RS485.yaml' or 'modbusH3_RS485.yaml' (depending on which one you selected above) and configure the settings for your connection type
-* Use the USB settings with a USB adapter (configured by default, shown above)
-* If you are using an RS485 to LAN adapter, comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
-* Save your file
-* If you are connecting directly to the inverter LAN port, no changes are required
+* If you are connecting directly to the inverter LAN port or using an RS485 to USB adapter, no connection changes are required
+* If you are using an RS485 to LAN adapter, you need to configure your connection:
+  * Open 'modbusH1_RS485.yaml', 'modbusKH_RS485.yaml' or 'modbusH3_RS485.yaml' (depending on which one you selected above) and configure the settings for your connection type
+  * Comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
+  * Save your file
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/db94ee58-ba25-4e15-b8d0-73c37a95c8df)
 
