@@ -2,7 +2,10 @@ You will need to install and edit a number of files in Home Assistant to run the
 
 If you are migrating between integrations, [read this first](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Migrating-between-integrations).
 
-## Install Studio Code Server Add-on
+## Install Add-ons for Home Assistant
+
+You will need to be able to run a terminal session, view files and edit them in HA. Various add-ons are available to do this. If you haven't installed something already, Studio Code Server can do the job and that's what is used for the example screen shots here.
+
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fcfad348-839b-413a-b8be-ba1bf08d59f0)
 
@@ -29,7 +32,7 @@ If you are migrating between integrations, [read this first](https://github.com/
 <code>wget -q -O - https://github.com/TonyM1958/HA-FoxESS-Modbus/archive/master.tar.gz | tar -xz --strip=1 --wildcards '*.yaml' -k</code>
 * Press the Enter key to run the command
 * This will download an archive from github, extract the yaml files and put them in the custom_components/HA-FoxESS-Modbus folder
-* If some or all of the files exist, you will get an error message (shown below). If you want to download and over-write existing files, run the command again but remove -k from the end.
+* If some or all of the files exist already, you will get an error message (shown below). If you want to download and over-write existing files, run the command again but remove -k from the end.
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3b877c1f-f70b-4226-b9f4-1ba6a0dc496c)
 
@@ -39,16 +42,17 @@ If you are migrating between integrations, [read this first](https://github.com/
 * Expand custom_components, HA-FoxESS-Modbus to see the files
 * HA-FoxESS-Modbus contains templates for updating configuration.yaml and secrets.yaml in your CONFIG folder
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/4d156f81-e7cd-454a-bedf-54ea569120a0)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8b132e75-3849-4ff1-9d57-7f06f132b0db)
 
 
 * Open 'template_configuration.yaml'
 * Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
-* If you have a **H1, AC or AIO inverter connected via RS485**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
-* If you have a **H1, AC or AIO inverter connected via the LAN port**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_LAN.yaml'
-* If you have a **KH inverter connected via RS485**, comment out the line containing 'modbush1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
-* If you have a **H3 inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485.yaml'
+* You need to select the modbus integration for your inverter model and connection method by moving the comments so just the line you want to use is active. To do this:
+  * If you have a **H1, AC or AIO inverter connected via RS485**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
+  * If you have a **H1, AC or AIO inverter connected via the LAN port**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_LAN.yaml'
+  * If you have a **KH inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
+  * If you have a **H3 inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485.yaml'
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/594e4615-c29a-476b-ad4a-487583152b22)
