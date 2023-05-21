@@ -42,5 +42,15 @@ If this happens, there are number of things you can do:
 + Go to [foxesscloud](http://foxesscloud.com), Devices, Inverter, More Options and check the history for RVolt. Look for peaks and troughs outside the range 220v to 250v
 + Get the cables to your inverter checked to ensure they are properly connected and tightened down
 + Contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v.
-+ Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para. You should not exceed 262v.
++ Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para. Do not exceed 262v.
 + Set a limit on the export power the inverter is allowed to generate: Settings, On-Grid, Export Control
+
+## Should I increase my inverter output voltage?
+
+When you export, your inverter has to push the export power back into the grid. In order to do this, it has to get the power from inside your inverter, through you isolators, circuit breakers, meters, henley block, supply meter, main fuse and back down your supply cable. All of these items add resistance to your export path and mean the inverter has to crank up the voltage above your incoming grid voltage to reverse the power flow.
+
+Because your inverter sits on top of all your supply stuff, the internal voltage that it senses when exporting is higher than your grid voltage and this is what leads to the 10 minute grid volt fault. In practice this means, if your grid voltage is the upper end of the range, around 252v, your inverter has to go higher than this.
+
+If you contact your DNO, they are likely to tell you they will not do anything unless you have already set your inverter to 262v. In effect, they are allowing 10v headroom for export.
+
+This is higher than the grid supply specification that your DNO has to meet when delivering power to you but, in practice, only your inverter will see this. By the time it gets to your appliances, the voltage will have dropped a bit and by the time it gets to other grid users, it will have dropped even further.
