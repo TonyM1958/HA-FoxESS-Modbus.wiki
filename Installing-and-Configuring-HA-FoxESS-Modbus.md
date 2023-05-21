@@ -48,7 +48,7 @@ You will need to be able to run a terminal session, view files and edit them in 
 * Open 'template_configuration.yaml'
 * Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
-* You need to select the modbus integration for your inverter model and connection method so just the line you want to use is active. To do this, alter the lines by adding # (comment out) or removing # (uncomment) from the start of the relevant lines:
+* You need to select the modbus integration for your inverter model and connection method so just the line you want to use is active. To do this, alter the lines by adding # (comment out) or removing # (uncomment) the start of the relevant lines:
   * If you have a **H1, AC or AIO inverter connected via RS485**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
   * If you have a **H1, AC or AIO inverter connected via the LAN port**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_LAN.yaml'
   * If you have a **KH inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
