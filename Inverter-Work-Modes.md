@@ -96,6 +96,6 @@ action:
 mode: single
 ```
 
-You can edit the automations to change the time, add further conditions etc.
+Click on an automation to change the time or add further conditions etc.
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a740f14b-2c3b-48a1-9e71-e9e127d63aca)
