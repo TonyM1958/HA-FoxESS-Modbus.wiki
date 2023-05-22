@@ -45,9 +45,9 @@ As with other modes, if the batteries are charged (or charge limited), the house
 
 ## Using automation to change work modes
 
-If you are using this integration, you can automate changing the work mode using the example yaml code below.
+If you are using this Home Assistant integration, you can automate changing the work mode using the example yaml code below.
 
- _If you are using a different integration, the setup will be different - check for information specific to your integration._
+ _If you are using a different integration, the setup will be different - always check for information specific to your integration._
 
 * Go to Settings, Automations and click on CREATE AUTOMATION and select 'Create new automation'
 * Click the 3 dots in the top right hand corner and select 'Edit in YAML'
