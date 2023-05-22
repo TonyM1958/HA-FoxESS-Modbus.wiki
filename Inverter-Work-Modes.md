@@ -42,3 +42,58 @@ In this mode, the inverter prioritises power allocation as follows:
 The main goal of this mode is to keep the batteries charged so they can be used as EPS in the event of a grid supply failure. PV power generated is first used to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be used to supply the house load and where the power available exceeds the house load, power will be exported.
 
 As with other modes, if the batteries are charged (or charge limited), the house load is met and the export limit is met, then the inverter will clip the PV power.
+
+## Using automation to change work modes
+
+If you are using this integration, you can automate changing the work mode using the example yaml code below.
+
+ _If you are using a different integration, the setup will be different - check for information specific to your integration._
+
+* Go to Settings, Automations and click on CREATE AUTOMATION then select Create new automation
+* Click the 3 dots in the top right hand corner and select Edit in YAML
+* Copy and paste the following code, replacing all the existing YAML code. This changes Self Use to Feed In First, triggered at 11am:
+```
+alias: Set Feed In First at 11am
+description: Change inverter work mode to Feed In First
+trigger:
+  - platform: time
+    at: "11:00:00"
+condition:
+  - condition: state
+    entity_id: sensor.work_mode
+    state: Self Use
+action:
+  - service: modbus.write_register
+    data:
+      hub: FoxESSInverterModbus
+      address: 41000
+      slave: 247
+      value: 1
+mode: single
+```
+* Click Save
+* Click RENAME to set the name of the automation
+* Click the arrow at the top lefy hand corner to return to Automations
+
+* Repeat this process, using the following code to create an automation that changes Feed In First to Self Use, triggered at 7pm:
+```
+alias: Set Self Use at 7pm
+description: Change inverter work mode to Self Use at 7pm
+trigger:
+  - platform: time
+    at: "19:00:00"
+condition:
+  - condition: state
+    entity_id: sensor.work_mode
+    state: Feed In First
+action:
+  - service: modbus.write_register
+    data:
+      hub: FoxESSInverterModbus
+      address: 41000
+      slave: 247
+      value: 0
+mode: single
+```
+
+You can edit the automations to change the time, add further conditions etc.
