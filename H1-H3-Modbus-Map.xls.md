@@ -6,6 +6,7 @@ Changes log (reverse chronological order):
 
 22/05/2023: updated after full review of KH register scan<br>
 21/05/2023: tentative changes from KH register scan<br>
+
 19/05/2023: fix migration problem by renaming InvBatPower back to Battery Discharge Power<br>
 15/05/2023: add more holding register addresses, tag addresses available on LAN, RS485 or BOTH<br>
 14/05/2023: tidy up names and coded sensors, added decoded sensor names<br>
