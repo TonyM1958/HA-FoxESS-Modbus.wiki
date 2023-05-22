@@ -49,9 +49,9 @@ If you are using this integration, you can automate changing the work mode using
 
  _If you are using a different integration, the setup will be different - check for information specific to your integration._
 
-* Go to Settings, Automations and click on CREATE AUTOMATION then select Create new automation
-* Click the 3 dots in the top right hand corner and select Edit in YAML
-* Copy and paste the following code, replacing all the existing YAML code. This changes Self Use to Feed In First, triggered at 11am:
+* Go to Settings, Automations and click on CREATE AUTOMATION and select 'Create new automation'
+* Click the 3 dots in the top right hand corner and select 'Edit in YAML'
+* Delete the default YAML code and then copy and paste the following code. This changes Self Use to Feed In First, triggered at 11am:
 ```
 alias: Set Feed In First at 11am
 description: Change inverter work mode to Feed In First
@@ -97,3 +97,5 @@ mode: single
 ```
 
 You can edit the automations to change the time, add further conditions etc.
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a740f14b-2c3b-48a1-9e71-e9e127d63aca)
