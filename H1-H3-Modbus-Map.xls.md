@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
-[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11524839/H1.H3.modbus.map.xlsx)
+[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11530164/H1.H3.modbus.map.xlsx)
 
 Changes log:
 
@@ -25,5 +25,6 @@ Changes log:
 14/05/2023: tidy up names and coded sensors, added decoded sensor names<br>
 15/05/2023: add more holding register addresses, tag addresses available on LAN, RS485 or BOTH<br>
 19/05/2023: fix migration problem by renaming InvBatPower back to Battery Discharge Power<br>
-21/05/2023: tentative changes from KH register scan
+21/05/2023: tentative changes from KH register scan<br>
+22/05/2023: updated after full review of KH register scan<br>
 
