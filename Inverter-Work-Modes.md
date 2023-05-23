@@ -29,7 +29,7 @@ Once the house load is met, excess PV power will be exported.
 
 If there is an export limit set on the inverter, and there is still excess PV power, the inverter will use the excess to charge the batteries. Once the batteries are fully charged, the inverter will clip the PV power to match the house load and export limit.
 
-_** it has been reported that when the inverter is operating in this mode at the export limit and the PV power drops (due to clouds, for example), the inverter discharges the batteries to maintain export power. This has not (yet) been verified as reliable and repeatable (so far as I know)._
+_When you are export limited and operating in Feed In First work mode, it appears to be benfecial to have space in your batteries. The inverter stores excess production in the battery and recovers this to maintain your export power during breaks in your solar production (e.g. clouds pass over). This maximises your export and reduces the impact of clipping._
 
 ## Backup
 
