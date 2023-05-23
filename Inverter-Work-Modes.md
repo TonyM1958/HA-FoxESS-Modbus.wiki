@@ -101,4 +101,4 @@ Click on an automation to change the time or add further conditions etc.
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a740f14b-2c3b-48a1-9e71-e9e127d63aca)
 
 
-If you want to manually change work mode outside the set times, just go to Settings, Automation and click on the 3 dots by the automation and select Run.
+If you want to manually change work mode outside the set times, just go to Settings, Automation and click on the 3 dots and select Run.
