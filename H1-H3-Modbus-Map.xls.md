@@ -1,9 +1,10 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
-[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11530164/H1.H3.modbus.map.xlsx)
+[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552903/H1.H3.modbus.map.xlsx)
 
 Changes log (reverse chronological order):
 
+24/05/2023: add info from KH modbus, including BMS and battery serial nos<br>
 22/05/2023: updated after full review of KH register scan<br>
 21/05/2023: tentative changes from KH register scan<br>
 
