@@ -1,6 +1,6 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
-[H1.H3.modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552903/H1.H3.modbus.map.xlsx)
+[modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11558860/modbus.map.xlsx)
 
 Changes log (reverse chronological order):
 
