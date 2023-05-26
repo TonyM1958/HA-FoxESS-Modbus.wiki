@@ -7,24 +7,16 @@ You need to specifically wire the inverter EPS output to loads that you want to 
 * EPS output is limited to the power rating of your inverter
 * Inductive loads, such as motors, can cause the EPS circuit to trip
 
-More detail on the type of loads and switching that is required are provided in the [inverter user manual]
-
-There are 2 main operating modes supported by EPS:
+More detail on the configuration, type of loads and switching that is required are provided in the [Fox ESS H1/AC1(G2) User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11573269/10-500-10023-01.H1AC1.G2.User.manual.pdf)
 
 ### Internal Bypass mode:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c73b8444-8909-4455-bc7f-96c53a928f5b)
 
-In this mode, an internal bypass relay is used and the load is wired via a breaker into the EPS output. The advantages of this are:
-+ Minimal external hardware
-The disadvantages are:
-
-
 
 ### External Bypass mode:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7)
-
 
 
 ## EPS Configuration
