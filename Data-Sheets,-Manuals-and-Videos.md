@@ -38,10 +38,24 @@ Energy Cube 2900/4100
 + [Installation Guide](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579737/WIFI.pdf)
 + [User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579738/WIFI-User-Manual.pdf)
 
++ [App User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579754/APP-FoxCloud-English-User-Manual.pdf)
++ [FoxESSCloud User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579755/web-FoxESSCloud-English-User-Manual.pdf)
+
+## How to Videos
+William Eccles has done a number of video walk throughs - here are some links to these:
++ [A quick guide on how to turn off, reset and power on your FoxESS hardware](https://www.youtube.com/watch?v=xBTtKaX-k14)
++ [FoxESS - Menus, Settings and Installer Options Walk Through](https://www.youtube.com/watch?v=AIsHXNmlX98)
++ [Understanding FoxESS reporting and answering](https://www.youtube.com/watch?v=GfwltFGgqtQ)
++ [FoxEss - Set Force Charging Window](https://www.youtube.com/watch?v=h2fi6Wr9AjQ)
++ [Force Charging part 2 (EV owners guide)](https://www.youtube.com/watch?v=dAstRgxT7Ns)
++ [How to check and set CT settings on a Foxess inverter](https://www.youtube.com/shorts/WoOPmAlFTuc)
+
+
+
 ## Other
-[KH Series Modbus Holding Registers](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552120/KH.Series.Modbus.pdf)
++ [KH Series Modbus Holding Registers](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552120/KH.Series.Modbus.pdf)
 
-[Modbus TCP Communication protocols for FOXESS](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11460607/Energy.Storage.Inverter.Modbus.TCP.Communication.protocols.for.FOXESS.pdf)
++ [Modbus TCP Communication protocols for FOXESS](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11460607/Energy.Storage.Inverter.Modbus.TCP.Communication.protocols.for.FOXESS.pdf)
 
-[H3 Fox Cloud API Protocol](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11421237/Fox.Cloud.API.Protocol.pdf)
++ [H3 Fox Cloud API Protocol](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11421237/Fox.Cloud.API.Protocol.pdf)
 
