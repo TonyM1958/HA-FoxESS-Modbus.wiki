@@ -20,8 +20,8 @@ More detail on the configuration, type of loads and switching that is required a
 
 
 ## EPS Configuration
-There are a number of inverter settings that configure EPS:
+Inverter settings that configure EPS include:
 + Enable / Disable: determines if the EPS output is active
 + Bypass mode: determines if the internal or external bypass switch is being used
-+ UPS mode: keeps EPS active through grid power cycles
++ UPS mode: keeps EPS active through power cycles
 
