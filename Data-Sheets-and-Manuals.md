@@ -8,6 +8,8 @@ Data sheets and manuals for system components
 H1 / AC1 Series:
 + [Fox ESS H1/AC1 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365139/HybridAC-Datasheet.pdf)
 + [Fox ESS H1/AC1 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365127/Fox.Inverter.Manual.pdf)
++ [Fox ESS H1/AC1(G2) User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11573269/10-500-10023-01.H1AC1.G2.User.manual.pdf)
+
 
 KH / KA Series:
 + [Fox K-Series Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552157/K-Series-Datasheet-3.22.pdf)
