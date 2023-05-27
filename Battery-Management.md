@@ -20,6 +20,8 @@ The BMS presents the amount of energy held in the batteries, calculated as the %
 ## BMS kWh Remaining
 When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading is less prone to recalibration (although can still be affected by temperature swings) and so can provide a better view of the energy contained in the battery. It also allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
 
+Within the Fox cloud data, this value is referred to as Residual.
+
 ## Minimum State of Change (Min Soc)
 Normally set to 10%.
 
