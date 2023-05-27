@@ -1,7 +1,7 @@
 This page provides notes on batteries, parameters that control charge and discharge and maintenance.
 
 ## Battery Capacity
-Each battery has a data sheet capacity. These are:
+Each battery has a data sheet capacity. These are probably not what you think, as the names are an approximation:
 
 * HV2600 = 2.56 kWh
 * HV2500 = 2.45 kWh
