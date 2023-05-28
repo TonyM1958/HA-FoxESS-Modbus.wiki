@@ -1,9 +1,10 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
-[modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11558860/modbus.map.xlsx)
+[modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11584152/modbus.map.xlsx)
 
 Changes log (reverse chronological order):
 
+28/05/2023: changed sensors for grid charge from binary to int16<br>
 24/05/2023: add info from KH modbus, including BMS and battery serial nos<br>
 22/05/2023: updated after full review of KH register scan<br>
 21/05/2023: tentative changes from KH register scan<br>
