@@ -32,8 +32,8 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Power Factor**: the ratio of the true power output in kilowatts (kW) divided by the apparent power output, in kilovolt-amps (kVA)
 + **Load Power, Loads RPower, Loads SPower, Loads TPower**: the AC power flowing into the house load, in kilowatts (kW). Only LoadPower is active for single phase inverters
 + **Meter Power, Meter RPower, Meter SPower, Meter TPower**: the power being read by the grid meter or current clamp CT1, in kilowatts (kW).
-+ **Feed In Power**: the power being exported back to the grid, follows CT1 / Meter 1 when it is negative, in kilowatts (kW)
-+ **Grid Consumption Power**: the power being consumed from the grid, follows CT1 / Meter 1 when it is positive, in kilowatts (kW)
++ **Feed In Power**: the power being exported back to the grid, tracks CT1 / Meter 1 when it is negative, in kilowatts (kW)
++ **Grid Consumption Power**: the power being consumed from the grid, tracks CT1 / Meter 1 when it is positive, in kilowatts (kW)
 + **Meter2 Power**: the power being read by meter 2 or current clamp CT2, in kilowatts (kW).
 
 ## Battery
@@ -43,11 +43,11 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Inv Bat Current**: the DC current flowing from the battery, measured by inverter, in amps (A)
 + **Bat Current**: the DC current flowing from the battery, measured by the BMS, in volts (V)
 + **Inv Bat Power**: the power being drawn from the battery by the inverter, in kilowatts (kW). Negative when the battery is being charged
-+ **Charge Power**: power used to charge the battery, in kilowatts (kW). This follows Inv Bat Power when it is negative.
-+ **Discharge Power**: power taken from the batter,y in kilowatts (kW). This follows Inv Bat Power when it is positive.
++ **Charge Power**: power used to charge the battery, in kilowatts (kW). This tracks Inv Bat Power when it is negative.
++ **Discharge Power**: power taken from the batter,y in kilowatts (kW). This tracks Inv Bat Power when it is positive.
 
 ## Temperatures
-+ **Ambient Temperature**: the temperature inside the inverteer, also known as Inner Temperature, in degrees C
++ **Ambient Temperature**: the temperature inside the inverter, also known as Inner Temperature, in degrees C
 + **Inv Temperature**: the temperature of the vanes on the back of the inverter, in degress C
 + **Bat Temperature**: the temperature of the BMS, also known as BMS temperature, in degrees C
 + **Boost Temperature, DSP Temperature, Charge Temperature**: usually zero, not used
