@@ -7,20 +7,20 @@ The web site displays the Inverter Details page:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/750a7738-89a5-4ce8-a90d-6a55a2b3c9c9)
 
-This displays:
+This includes:
 + Device Status
 + Battery Status
 + Energy Flow
 + Power History / Statistics
 + Search Window
 
-The search window allows you to select a number of parameter values and view the history. Common values to review include RVolt and SoC.
+The search window allows you to select inverter parameter values and view the history:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5659e6f3-da9c-451e-b1d1-9ca5c3086600)
 
-# Search Parameters
+## Search Parameters
 
-## Single Phase and Three phase naming
+### Single Phase and Three phase naming
 The site caters for both single phase and three phase inverters and some values are presented as 3 phases:
 + R (or L1) is the Reference phase in a 3 phase system or the Live connection in a single phase system
 + S (or L2) is the Secondary phase in a 3 phase system
@@ -28,26 +28,26 @@ The site caters for both single phase and three phase inverters and some values 
 
 In general, for single phase systems, R values are used. For example, RVolt is the grid voltage.
 
-## Solar Panels
+### Solar Panels
 While the majority of inverters have 2 PV inputs, some have up to 4 string input voltages / MPPTs. Each MPPT measures 3 values at the input to the inverter:
 + **PVn Volt**: the DC voltage being presented by each of the PV strings 1,2,3 and 4, in volts (V)
 + **PVn Current**: the DC current flowing through each of the PV strings 1,2,3 and 4, in Amps (A)
 + **PVn Power**: the power from each of the PV strings 1,2,3 and 4, in kilowatts (kW)
 
-## Grid Output
+### Grid Output
 
 + **RVolt, SVolt, TVolt**: the AC voltage on the grid output from the inverter, in volts (V). Only RVolt is active for single phase inverters
 + **RCurrent, SCurrent, TCurrent**: the AC current flowing in the grid output from the inverter, in amps (A). Only RCurrent is active for single phase inverters
 + **RFreq, SFreq, TFreq**: the frequency of the grid output, in hertz (Hz). Only RFreq is active for single phase inverters
 + **RPower, SPower, TPower**: the AC power flowing into the grid output from the inverter, in kilowatts (kW). Only RPower is active for single phase inverters
 
-## EPS Output
+### EPS Output
 
 + **EPS-RVolt, EPS-SVolt, EPS-TVolt**: the AC voltage on EPS output from the inverter, in volts (V). Only EPS-RVolt is active for single phase inverters
 + **EPS-RCurrent, EPS-SCurrent, EPS-TCurrent**: the AC current flowing in the EPS output from the inverter, in volts (V). Only EPS-RCurrent is active for single phase inverters
 + **EPS Power, EPS-RPower, EPS-SPower, EPS-TPower**: the AC power flowing into the EPS output from the inverter, in kilowatts (kW). Only EPS-RPower is active for single phase inverters
 
-## Power Monitoring
+### Power Monitoring
 
 + **Output Power**: the true power being output by the inverter, in kilowatts (kW)
 + **Reactive Power**: the reactive power being output by the inverter, in kilovolt-amps reactive (kVAR)
@@ -58,7 +58,7 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Grid Consumption Power**: the power being consumed from the grid, tracks CT1 / Meter 1 when it is positive, in kilowatts (kW)
 + **Meter2 Power**: the power being read by meter 2 or current clamp CT2, in kilowatts (kW).
 
-## Battery
+### Battery
 + **SoC**: State of Charge for the battery. The percentage of the battery capacity that is available
 + **Inv Bat Volt**: the DC battery voltage, measured by the inverter, in volts (V)
 + **Bat Volt**: the DC battery voltage, measured by the BMS, in volts (V)
@@ -68,7 +68,7 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Charge Power**: power used to charge the battery, in kilowatts (kW). This tracks Inv Bat Power when it is negative.
 + **Discharge Power**: power taken from the batter,y in kilowatts (kW). This tracks Inv Bat Power when it is positive.
 
-## Temperatures
+### Temperatures
 + **Ambient Temperature**: the temperature inside the inverter, also known as Inner Temperature, in degrees C
 + **Inv Temperature**: the temperature of the vanes on the back of the inverter, in degress C
 + **Bat Temperature**: the temperature of the BMS, also known as BMS temperature, in degrees C
