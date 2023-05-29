@@ -1,12 +1,13 @@
-
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a9e2d535-dbb9-4bac-98b9-929243fcfdd8)
-
 The [Fox ESS Cloud](https://foxesscloud.com) web site provides access to the history of data uploaded by the data logger. You login to the site using the same credentials as the Fox ESS app. To access historical info:
 + Click Devices
 + Click Inverter
 + Click More Options (on the right hand side of the page)
 
-The web site displays:
+The web site displays the Inverter Details page:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/750a7738-89a5-4ce8-a90d-6a55a2b3c9c9)
+
+This displays:
 + Device Status
 + Battery Status
 + Energy Flow
@@ -15,8 +16,7 @@ The web site displays:
 
 The search window allows you to select a number of parameter values and view the history. Common values to review include RVolt and SoC.
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ce61e8d7-80b4-42db-9df1-6d9bf7948391)
-
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5659e6f3-da9c-451e-b1d1-9ca5c3086600)
 
 # Search Parameters
 
