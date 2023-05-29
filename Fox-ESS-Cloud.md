@@ -1,3 +1,25 @@
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a9e2d535-dbb9-4bac-98b9-929243fcfdd8)
+
+The [Fox ESS Cloud](https://foxesscloud.com) web site provides access to the history of data uploaded by the data logger. You login to the site using the same credentials as the Fox ESS app. To access historical info:
++ Click Devices
++ Click Inverter
++ Click More Options (on the right hand side of the page)
+
+The web site displays:
++ Device Status
++ Battery Status
++ Energy Flow
++ Power History / Statistics
++ Search Window
+
+The search window allows you to select a number of parameter values and view the history. Common values to review include RVolt and SoC.
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ce61e8d7-80b4-42db-9df1-6d9bf7948391)
+
+
+# Search Parameters
+
 ## Single Phase and Three phase naming
 The site caters for both single phase and three phase inverters and some values are presented as 3 phases:
 + R (or L1) is the Reference phase in a 3 phase system or the Live connection in a single phase system
