@@ -57,5 +57,7 @@ William Eccles has done a number of video walk throughs - here are some links to
 
 + [Modbus TCP Communication protocols for FOXESS](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11460607/Energy.Storage.Inverter.Modbus.TCP.Communication.protocols.for.FOXESS.pdf)
 
++ [FoxESS Cloud Third-party API Documentation](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11611052/FoxESS.Cloud.Third-party.API.Documentation-HTTP.s.zh-CN.en.1.pdf)
+
 + [H3 Fox Cloud API Protocol](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11421237/Fox.Cloud.API.Protocol.pdf)
 
