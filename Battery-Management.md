@@ -88,7 +88,7 @@ Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
 
 ## Battery Problem Diagnosis
-If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter.
+If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter and are comfortable working with DC voltages and connecting / disconnecting the battery cables when the system is switched off.
 
 Fox ESS specifies a test as part of the installation of the batteries: measuring the overall battery voltage prior to system switch on. The expected range of the battery voltage is 52v x n +/- 10v. For example, if you have 4 x HV2600, this means a typical battery voltage of 208v with a range between 198v and 218v. If you have 6 x HV2600, the typical battery voltage is 312v with a range of 302v to 322v.
 
