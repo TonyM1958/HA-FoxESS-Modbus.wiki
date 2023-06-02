@@ -64,7 +64,7 @@ The downside to doing this is a longer charge time. Taking the example above and
 Limiting the power used for charging can also enhance the amount of power available for export, although this could also lead to clipping if the inverter also has an export limit set.
 
 ## Cell Imbalance
-With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Each cell is approx. 3.3v and there are 16 cells in series per battery (16 x 3.3 = 53v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
+With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Each cell is approx. 3.3v and there are 16 cells in series per HV2600 battery (16 x 3.3 = 53v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
 
 ```
     # calculate cell imbalance as % using the difference between min and max cell voltage
