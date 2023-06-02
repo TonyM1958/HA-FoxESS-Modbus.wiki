@@ -12,10 +12,15 @@ To get higher capacities, a number of batteries are connected in series, so 4 x 
 
 The BMS manages batteries to ensure are not damaged by over charging or over discharging. As a result of this, in typical use, the maximum energy in a battery will be around 90% of it's data sheet capacity and the minimum energy will be around 10% (see min SoC below) and the useable energy will be around 80%. With 4 x HV2600, this means a maxiumum energy of 9.22 kWh and a useable energy of 8.2 kWh.
 
-Note: from now on, when referring to battery capacity, I mean the maximum energy that can be stored, typically 90% of the data sheet capacity.
+Note: from now on, when referring to battery capacity, I mean the maximum energy that can be stored, typically 90% of the data sheet capacity when the batteries are new and operating at their nominal cell temperature of around 20C. The capacity will be reduced when the temperature is significantly higher or lower than this.
 
 ## State of Charge (SoC)
-The BMS presents the amount of energy held in the batteries, calculated as the % of battery energy divided by the battery capacity. The BMS monitors the batteries and maintains an estimate of the maximum and current energy stored. As this calculation depends on both values, the BMS periodically updates it's view of the current and maximum capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
+The BMS presents the amount of energy held in the batteries, calculated as the % of battery energy divided by the current battery capacity.
+
+The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
+
+## State of Health (SoH)
+This a measure of battery health and age. It is expected to reduce over the lifetime of a battery. It is defined as the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
 
 ## BMS kWh Remaining
 When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading is less prone to recalibration (although can still be affected by temperature swings) and so can provide a better view of the energy contained in the battery. It also allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
