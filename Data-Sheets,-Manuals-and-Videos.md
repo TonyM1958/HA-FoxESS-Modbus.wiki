@@ -52,7 +52,7 @@ William Eccles has done a number of video walk throughs - here are some links to
 
 
 
-## Other
+## References
 + [Fox AIO H1 modbus 2023](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11628403/Fox.-.AIO.H1.modbus.-.2023.pdf)
 
 + [KH Series Modbus Holding Registers](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552120/KH.Series.Modbus.pdf)
