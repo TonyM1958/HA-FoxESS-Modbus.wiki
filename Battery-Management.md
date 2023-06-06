@@ -19,8 +19,7 @@ The BMS presents the amount of energy held in the batteries, calculated as the %
 
 The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
-## State of Health (SoH)
-This a measure of battery health and age. It is expected to reduce over the lifetime of a battery. It is defined as the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
+The inverse of State of Charge, State of Discharge (SoD) is also calculated. This is % of the current battery capacity that is empty.
 
 ## BMS kWh Remaining
 When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading is less prone to recalibration (although can still be affected by temperature swings) and so can provide a better view of the energy contained in the battery. It also allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
@@ -31,6 +30,8 @@ Within the Fox cloud data, this value is referred to as Residual.
 Normally set to 10%.
 
 Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Note that for 4 x HV2600 with a nominal capacity of 10.24 kWh, 90% usable and 10% minimum state of charge, the effective usable capacity is 80% or 8.34 kWh.
+
+Related to Min SoC, Depth of Discharge (DoD) is the maximum amount the battery can be discharged without causing permanent damage. Typically, this is specified as 90-95%, corresponding to a Min Soc of 5-10%.
 
 ## Minimum State of Charge On Grid (Min Soc On Grid)
 
@@ -87,6 +88,10 @@ Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
 
+In addition, reduction in capacity is monitored to calcualte:
+
++ **State of Health (SoH): **this a measure of battery health and age. It is expected to reduce over the lifetime of a battery. It is defined as the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
+
 ## Battery Problem Diagnosis
 If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter and are comfortable working with DC voltages and connecting / disconnecting the battery cables when the system is switched off.
 
@@ -100,3 +105,11 @@ If you need to delve deeper into battery performance and capacity, you can split
 + Once the batteries all measure the same voltage, you can rebuild the stack and charge / discharge them together.
 
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
+
+## What happens when the battery reaches capacity?
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/56ea1443-3cf8-459f-a7e8-1f0d3cd62a7c)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5a82e7d8-2bc9-49e8-83cd-1919a9cdae86)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3e3fab54-9b33-4bca-baed-25a92d45bc91)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f238b8ee-c957-4c62-b872-cdb4b87134bf)
+
