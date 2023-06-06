@@ -108,8 +108,8 @@ Each time you make a change, it may take a while for the BMS SoC to recalibrate 
 
 ## What happens when the battery reaches capacity?
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/56ea1443-3cf8-459f-a7e8-1f0d3cd62a7c, width=500)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5a82e7d8-2bc9-49e8-83cd-1919a9cdae86, width=500)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3e3fab54-9b33-4bca-baed-25a92d45bc91, width=500)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f238b8ee-c957-4c62-b872-cdb4b87134bf, width=500)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/56ea1443-3cf8-459f-a7e8-1f0d3cd62a7c width=500)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5a82e7d8-2bc9-49e8-83cd-1919a9cdae86 width=500)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3e3fab54-9b33-4bca-baed-25a92d45bc91 width=500)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f238b8ee-c957-4c62-b872-cdb4b87134bf width=500)
 
