@@ -106,10 +106,24 @@ If you need to delve deeper into battery performance and capacity, you can split
 
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
 
-## What happens when the battery reaches capacity?
+## What happens as the battery reaches capacity?
+As the battery approaches full charge (Soc = 100%, SoD = 0%), the cell voltages start to rise rapdily and cell imbalance increases:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/56ea1443-3cf8-459f-a7e8-1f0d3cd62a7c)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5a82e7d8-2bc9-49e8-83cd-1919a9cdae86)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3e3fab54-9b33-4bca-baed-25a92d45bc91)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f238b8ee-c957-4c62-b872-cdb4b87134bf)
 
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a1555e76-0249-4075-a283-306f23edecd1" width="800">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e8e4311f-876e-4839-84ff-14e1342033d7" width="800">
+
+
+Cell temperatures rise as they are no longer able to absorb the energy being pushed through them:
+
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc825285-35f4-401d-9701-e0b13d218aa5" width="800">
+
+
+The BMS monitors signals the inverter to reduce the charge current progressively, until this reaches zero:
+
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8f381b62-e232-4ff7-b6c1-087e2a8c9cdb" width="800">
+
+
+Following this, the BMS draws a small current from the cells and the cell imbalance recovers.
