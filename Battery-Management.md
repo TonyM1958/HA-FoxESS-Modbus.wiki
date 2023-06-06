@@ -88,9 +88,9 @@ Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
 
-In addition, reduction in capacity is monitored to calcualte:
+The reduction in battery capacity with age can be monitored and used to calcualte:
 
-+ **State of Health (SoH):** this a measure of battery health and age. It is expected to reduce over the lifetime of a battery. It is defined as the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
++ **Battery SoH (State of Health):** this is the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
 
 ## Battery Problem Diagnosis
 If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter and are comfortable working with DC voltages and connecting / disconnecting the battery cables when the system is switched off.
