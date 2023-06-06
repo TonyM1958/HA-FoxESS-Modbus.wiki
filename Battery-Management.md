@@ -90,7 +90,7 @@ Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of
 
 In addition, reduction in capacity is monitored to calcualte:
 
-+ **State of Health (SoH): **this a measure of battery health and age. It is expected to reduce over the lifetime of a battery. It is defined as the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
++ **State of Health (SoH):** this a measure of battery health and age. It is expected to reduce over the lifetime of a battery. It is defined as the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
 
 ## Battery Problem Diagnosis
 If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter and are comfortable working with DC voltages and connecting / disconnecting the battery cables when the system is switched off.
