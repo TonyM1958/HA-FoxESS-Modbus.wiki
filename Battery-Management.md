@@ -107,23 +107,15 @@ If you need to delve deeper into battery performance and capacity, you can split
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
 
 ## What happens as the battery reaches capacity?
-As the battery approaches full charge (Soc = 100%, SoD = 0%), the cell voltages start to rise rapdily and cell imbalance increases:
-
+With Soc around 97% (SoD = 3%), the cell voltages start to rise rapdily, cell imbalance increases and cell temperatures rise as they are no longer able to absorb the energy being pushed through them:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a1555e76-0249-4075-a283-306f23edecd1" width="800">
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e8e4311f-876e-4839-84ff-14e1342033d7" width="800">
-
-
-Cell temperatures rise as they are no longer able to absorb the energy being pushed through them:
-
-
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc825285-35f4-401d-9701-e0b13d218aa5" width="800">
 
 
-The BMS monitors signals the inverter to reduce the charge current progressively, until this reaches zero:
-
+The BMS controls the current coming from the inverter, progressively reducing the charge current until this goes to zero:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8f381b62-e232-4ff7-b6c1-087e2a8c9cdb" width="800">
 
-
-Following this, the BMS draws a small current from the cells and the cell imbalance recovers.
+After reaching 100% SoC, the BMS draws a small current from the cells and cell imbalance reduces.
