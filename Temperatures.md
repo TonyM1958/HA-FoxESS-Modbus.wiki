@@ -11,5 +11,6 @@ Fox present a number of temperatures. It helps to understand what each of these 
 This integration presents these temperatures like this:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b4b788f6-95ed-4c0d-846a-d768320133fa)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f0d129a8-e096-4c6f-a8ba-4f8529e1031a)
 
 Battery Cell Temperature is calculated as the average of the BMS Cell Temp High and Low.
