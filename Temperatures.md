@@ -10,6 +10,6 @@ Fox present a number of temperatures. It helps to understand what each of these 
 
 This integration presents these temperatures like this:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b4b788f6-95ed-4c0d-846a-d768320133fa" height="350"> <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f0d129a8-e096-4c6f-a8ba-4f8529e1031a" height="350">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3ca0aa81-3a95-4499-9874-f64ffa7ea0f5" height="350"> <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fb2b5a05-6770-40cb-93a6-14187e854127" height="350">
 
-Battery Cell Temperature is calculated as the average of the BMS Cell Temp High and Low.
+Battery Cell Temperature is calculated as the average of the BMS Cell Temp High and Low. Battery temperature imbalance is calculated as the absolute difference betweeen the highest and lowest cell temperature as a percentage of the average cell temperature.
