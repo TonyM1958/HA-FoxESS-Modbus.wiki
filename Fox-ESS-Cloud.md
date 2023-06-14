@@ -54,11 +54,12 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Output Power**: the true power being output by the inverter, in kilowatts (kW).  *Output Power is (PV Power + Discharge Power - Charge Power - System Losses)*
 + **Reactive Power**: the reactive power being output by the inverter, in kilovolt-amps reactive (kVAR)
 + **Power Factor**: the ratio of the true power output in kilowatts (kW) to the apparent power output, in kilovolt-amps (kVA)
-+ **Load Power, Loads RPower, Loads SPower, Loads TPower**: the AC power flowing into the house load, in kilowatts (kW). Only LoadPower is active for single phase inverters. *Load Power is (Output Power + Meter 2 Power - Feed In Power)*
++ **Load Power, Loads RPower, Loads SPower, Loads TPower**: the AC power flowing into the house load, in kilowatts (kW). Only LoadPower is active for single phase inverters. *Load Power is (Output Power + Meter 2 Power - Feed In Power + Grid Consumption Power)*
 + **Meter Power, Meter RPower, Meter SPower, Meter TPower**: the power being read by the grid meter or current clamp CT1, in kilowatts (kW).
 + **Feed In Power**: the power being exported back to the grid, tracks CT1 / Meter 1 when it is negative, in kilowatts (kW)
 + **Grid Consumption Power**: the power being consumed from the grid, tracks CT1 / Meter 1 when it is positive, in kilowatts (kW)
 + **Meter2 Power**: the power being read by meter 2 or current clamp CT2, in kilowatts (kW).
++ **Input Power:** this value is not split out by Fox in the cloud data. It is the power consumed by the inverter when force charging the batteries. *You see this as a negative value for Output Power*
 
 ### Battery
 + **SoC**: State of Charge for the battery. The percentage of the battery capacity that is available
