@@ -33,6 +33,7 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **PVn Volt**: the DC voltage being presented by each of the PV strings 1,2,3 and 4, in volts (V)
 + **PVn Current**: the DC current flowing through each of the PV strings 1,2,3 and 4, in Amps (A)
 + **PVn Power**: the power from each of the PV strings 1,2,3 and 4, in kilowatts (kW)
++ **PV Power:** the total solar power generated, the sum of PV1, PV2, PV3 and PV4 power (kW)
 
 ### Grid Output
 
