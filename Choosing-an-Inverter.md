@@ -63,7 +63,7 @@ Depending on the design, inverters may have a number of different power limits. 
 In some cases, these limits may work together. For example, if there is sufficient solar generation, the inverter may output power to your house load,  satify your export limit and still use any excess to charge the battery.
 
 ## Work Modes
-Inverters can support a range of work modes. These are explained in more detail [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes)
+Inverters can support a range of work modes. These are explained in more detail [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes).
 
 ## Common Inverter Models
 The information below summarises the capabilities of a number of common 5 to 6 kW hybrid inverters, based on reviewing the data sheets available in JUne 2023:
