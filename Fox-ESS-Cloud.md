@@ -59,7 +59,7 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Feed In Power**: the power being exported back to the grid, tracks CT1 / Meter 1 when it is negative, in kilowatts (kW)
 + **Grid Consumption Power**: the power being consumed from the grid, tracks CT1 / Meter 1 when it is positive, in kilowatts (kW)
 + **Meter2 Power**: the power being read by meter 2 or current clamp CT2, in kilowatts (kW).
-+ **Input Power:** this value is not split out by Fox in the cloud data. It is the power consumed by the inverter when force charging the batteries. *You see this as a negative value for Output Power*
++ **Input Power:** this value is not split out by Fox in the cloud data. It is the power consumed by the inverter when charging the batteries from the inverter grid connection, typically when force charging from grid. *You see this as a negative value for Output Power*
 
 ### Battery
 + **SoC**: State of Charge for the battery. The percentage of the battery capacity that is available
