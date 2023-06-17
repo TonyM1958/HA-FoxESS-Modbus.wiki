@@ -31,6 +31,9 @@ An AC inverter is sized to deliver a certain amount of AC power (killowatts or k
 
 3.6kW or 3.68kW inverters are specifically designed to export power according with the power limitations imposed by ENA G98. This allows you to install an inverter on a domestic single phase supply in the UK and notify the DNO after the installation has taken place. In order to exceed an export power of 3.68kW, you need to apply to your DNO for a higher export limit in advance of installation of the inverter. In this case, the approval you receive could be G99 or G100 (G99 includes a specified export limit with a direct grid connection, while G100 requires your connection to be routed through a fail safe export power limiter). The delays to obtain G99 / G100 can be considerable (several months), so installers commonly default to G98 installation to speed up the installation process.
 
+## Emergency Power Supply
+If you loose grid power, your inverter will normally shut down. If you want to use a hybrid inverter to provide power to your house during a power cut, you may need to consider the amount of emergency power it can supply and how long this will last with your batteries. More information on EPS is provided [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Emergency-Power-Supply).
+
 ## Number of string inputs / MPPT
 Solar panels need to be organised as strings with a set of panels that all point in the same direction, connected in series. Where sets of panels point in different directions (e.g. East and West), they need to be arranged as different strings to operate efficiently. Each string connects to a Maximum Power Point Tracker (or MPPT) that works out the optimal current that can be drawn from the attached panels. 
 
