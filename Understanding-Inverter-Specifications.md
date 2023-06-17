@@ -6,7 +6,7 @@ Most inverters will generate AC (alternative current) power from the DC (direct 
 ## Grid Tie or Standalone
 Grid tie inverters are connected to your AC grid supply and synchronise the power they generate with the grid. This allows the inverter to both import from and export power to the grid. A grid tie inverter will shut down if there is no grid supply, unless it is specifically configured to provide an [emergency power supply](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Emergency-Power-Supply)
 
-Standalone inverters operate without being connected to the grid and used for things like generating AC power for mobile / caravan applications. A standalone inverter cannot be connected to the grid.
+Standalone inverters operate without being connected to the grid and are used for things like generating AC power for mobile / caravan applications. A standalone inverter cannot be connected to the grid.
 
 ## Single phase or 3 phase
 The type of grid connection used by your inverter will depend on the grid supply you have available. Single phase uses two conductors (L or Live and N or Neutral), while three phase uses four conductors (L1 or Reference, L2 or Secondary, L3 or Tertiary and N or Neutral). Both types of supply will also have an earth conductor for safety (also known as Protective Earth or PE).
