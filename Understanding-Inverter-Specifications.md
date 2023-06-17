@@ -8,6 +8,8 @@ Grid tie inverters are connected to your AC grid supply and synchronise the powe
 
 Standalone inverters operate without being connected to the grid and are used for things like generating AC power for mobile / caravan applications. A standalone inverter cannot be connected to the grid.
 
+This information is mostly about inverters that are grid tied.
+
 ## Single phase or 3 phase
 The type of grid connection used by your inverter will depend on the grid supply you have available. Single phase uses two conductors (L or Live and N or Neutral), while three phase uses four conductors (L1 or Reference, L2 or Secondary, L3 or Tertiary and N or Neutral). Both types of supply will also have an earth conductor for safety (also known as Protective Earth or PE).
 
