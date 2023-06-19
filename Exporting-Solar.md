@@ -42,7 +42,7 @@ If this happens, there are number of things you can do:
 + Go to [foxesscloud](http://foxesscloud.com), Devices, Inverter, More Options and check the history for RVolt. Look for peaks and troughs outside the range 220v to 250v
 + Get the cables to your inverter checked to ensure they are properly connected and tightened down
 + Contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v.
-+ Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para. Do not exceed 262v.
++ Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para, Vac 10min Avg. Do not exceed 262v.
 + Set a limit on the export power the inverter is allowed to generate: Settings, On-Grid, Export Control
 
 ## Should I increase my inverter output voltage?
