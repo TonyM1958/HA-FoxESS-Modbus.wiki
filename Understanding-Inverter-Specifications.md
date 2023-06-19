@@ -57,7 +57,7 @@ For example, suppose you have 400w solar panels, with a nominal voltage of 30v a
 + The startup voltage is 100v, so a string needs to have 4 or more panels.
 + The optimal string input voltage is 300v, so each string should have less than 10 panels connected.
 + The maximum current is 13A. If you have 4 panels connected, the nominal string input voltage is 4 x 30 = 120v and the maximum power is 120v x 13A = 1.56kW.
-+ The maximum string power is 3.5kW. If you have 9 panels connected, the nominal string input voltage is 9 x 30v = 270v and the maximum power is 240v x 13A = 3.5kW, which means the string will be operating at the maximum power
++ The maximum string power is 3.5kW. If you have 9 panels connected, the nominal string input voltage is 9 x 30v = 270v and the maximum power is 270v x 13A = 3.5kW, which means the string will be operating at the maximum power
 
 ## Inverter AC Power Limits
 Depending on the design, inverters may have a number of different power limits. These can include:
