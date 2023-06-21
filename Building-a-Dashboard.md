@@ -8,7 +8,7 @@ Click on the new dashboard in the sidebar, click on the 3 dots in the top right 
 
 Click ADD CARD. Type GRID in the search box and add the Grid card. This allows you to arrange further cards into rows and columns, but more importantly, it allows you to shuffle the order of cards and add new cards as you wish. You are prompted to add further cards to the grid. Set the number of columns to 1 and deselect Render cards as squares.
 
-I add the Markdown card as the header for a column. Type Markdown into the search box and add the card. Remove the template text and add your header. I use second level header: start the text with ##, space and your header.
+I add the Markdown card as the header for a column. Type Markdown into the search box and add the card. Remove the template text and add your header. I use plain text to save spec, but you start with ##, space and your header to get bigger text.
 
 Click + sign to add more cards. Most of my cards are either Gauges or Entities. I add more cards to the column until it fills my screen.
 
