@@ -19,22 +19,13 @@ You will need to be able to run a terminal session, view files and edit them in 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7caed6fa-d276-4a59-9e7f-a05e2e5311f9)
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/bed21551-b2cc-4333-ab7f-87ed37787631)
 
-
 ## Download HA-FoxESS-Modbus files
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f9c39ec0-083f-4b09-ab12-c4f1f26431a9)
-
-* Open Studio Code Server
-* By default, it opens in your Home Assistant CONFIG folder and displays the file and folder structure
-* Click the 3 bars in the top left corner, select Terminal and click New Terminal
-* Copy and paste this command into the new terminal window:
-
-<code>wget -q -O - https://github.com/TonyM1958/HA-FoxESS-Modbus/archive/master.tar.gz | tar -xz --strip=1 --wildcards '*.yaml' -k</code>
-* Press the Enter key to run the command
-* This will download an archive from github, extract the yaml files and put them in the custom_components/HA-FoxESS-Modbus folder
-* If some or all of the files exist already, you will get an error message (shown below). If you want to download and over-write existing files, run the command again but remove -k from the end.
-
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3b877c1f-f70b-4226-b9f4-1ba6a0dc496c)
+* Open HACS and go to Integrations
+* Click the three dots in the top right hand corner and select Custom repositories
+* Enter the Github address of this repository: "https://github.com/TonyM1958/HA-FoxESS-Modbus" and select the category Integration. Click ADD and then X to close the Custom repositories dialgoue.
+* Click EXPLORE & DOWNLOAD REPOSITORIES and search for FoxESS Community Modbus Integration and select this.
+* click DOWNLOAD, confirm the folder location and select DOWNLOAD when prompted.
 
 ## Configure the integration
 
