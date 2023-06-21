@@ -24,8 +24,8 @@ You will need to be able to run a terminal session, view files and edit them in 
 * Open HACS and go to Integrations
 * Click the three dots in the top right hand corner and select Custom repositories
 * Enter the Github address of this repository: "https://github.com/TonyM1958/HA-FoxESS-Modbus" and select the category Integration. Click ADD and then X to close the Custom repositories dialgoue.
-* Click EXPLORE & DOWNLOAD REPOSITORIES and search for FoxESS Community Modbus Integration and select this.
-* click DOWNLOAD, confirm the folder location and select DOWNLOAD when prompted.
+* Click EXPLORE & DOWNLOAD REPOSITORIES, search for FoxESS Community Modbus Integration and select this.
+* Click DOWNLOAD, confirm the folder location and select DOWNLOAD when prompted.
 
 ## Configure the integration
 
