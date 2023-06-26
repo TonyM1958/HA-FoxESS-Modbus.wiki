@@ -69,7 +69,7 @@ You will need to be able to run a terminal session, view files and edit them in 
 
 * Open 'template.yaml'
 * Find the sensor 'Install Date' and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used with how old your batteries are
-* Find the sensor 'Battery Capacity' and the line containing _capacity = (6 * 2.56 * 0.9)_. This works out your default battery capacity, based on 90% of your specified capacity. Change the first number to the number of batteries you have installed and the second number to the capacity of each battery in kWh (HV2600 = 2.56, HV2500 = 2.45, ECS4100 = 4.03, ESC2900 = 2.88)
+* Find the sensor 'Battery Specification' - this works out your default battery capacity. Set the variable c to the capacity of one battery in kWh (HV2500 = 2.45, HV2600 = 2.56, ECS2900 = 2.88, ECS4100 = 4.03, ECS4800 = 4.74). The variable n is set to the number of batteries: if you are connected via RS485, this is loaded automatically; if you are using a LAN connection, change the default value to the number of batteries you have. The result is the total capacity for your battery configuration.
 * Save your file
 
 
