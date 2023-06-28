@@ -43,7 +43,9 @@ This is a secondary setting for the minimum state of charge when grid power is p
 Switching 'Enable Charge from Grid' to on in the battery settings causes the inverter to charge the batteries from the grid during the associated time window e.g. Charge from grid 02.00 - 04.55. During the time window, the inverter will not supply the house load, but will instead draw power from the grid to charge the batteries. Once the battery is charged, the inverter will maintain the level of charge and will not supply the house load from the battery until the time window ends. This is useful if, for example, you wish to charge an EV, as the power will come from the grid while the batteries are held at the charge level set by Max SoC.
 
 ## Force Charge
-If 'Enable Charge from Grid' is off in the battery settings, and you set a time window, the inverter will not charge or discharge the batteries and the house load will be met from the grid (known as 'Force Charge'). This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV. **To disable Force Charge, you must set both time windows to 00:00 - 00:00.**
+If 'Enable Charge from Grid' is off in the battery settings, and you set a time window, the inverter will not charge or discharge the batteries and the house load will be met from the grid (known as 'Force Charge'). This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV.
+
+**To disable Force Charge, you must set both time windows to 00:00 - 00:00.**
 
 _Note: the previous 'Enable Force Charge' switch has been removed from the battery settings by Fox ESS. This switch never existed in the inveter settings which just have the start and end times. When 'Enable Force Charge' was off in the app, the start and end times were set to zero._
 
