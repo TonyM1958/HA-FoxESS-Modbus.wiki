@@ -43,11 +43,13 @@ If the batteries are charged (or charge limited), the house load is met and the 
 
 ## Power Station
 
-This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know. The assumption is that this mode would cause the inverter to maintain the export limit (or inverter power limit) using the battery when needed. In effect, this mode could enable force discharge to the level set as the export limit.
+This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com). A fourth work mode appears on H1 inverters, labelled Weak Grid Adjust. It is not known if this is another name for Power Station mode or what this mode might do.
 
 ## Peak Shaving
 
-This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know. Peak Shaving relates to an alternative tariff that may be applied to industrial rather than domestic grid users. These tariffs are not based on kWh usage but apply banded charges based on the maximum power demand in a given period (the point being that additional grid generation has to be started up as demand increases, so there is benefit in maintaining a steady demand). Peak Shaving work mode allows you to limit your grid consumption to a set level with th inverter intervening if load demand goes above that level, thus shaving off demand peaks.
+This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know.
+
+Peak Shaving relates to an alternative tariff that may be applied to industrial rather than domestic grid users. These tariffs are not based on kWh usage but apply banded charges based on the maximum power demand in a given period (the point being that additional grid generation has to be started up as demand increases, so there is benefit in maintaining a steady demand).
 
 ## Using automation to change work modes
 
