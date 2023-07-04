@@ -45,6 +45,8 @@ If the batteries are charged (or charge limited), the house load is met and the 
 
 This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com). A fourth work mode appears on H1 inverters, labelled Weak Grid Adjust. It is not known if this is another name for Power Station mode or what this mode might do.
 
+The term weak grid is commonly used in the industry to refer to a grid supply with a relatively high source impedance. As such, it may be subject to significant grid voltage and frequency variations that can cause stability problems for grid tied inverters.
+
 ## Peak Shaving
 
 This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know.
