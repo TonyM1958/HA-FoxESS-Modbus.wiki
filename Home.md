@@ -36,5 +36,5 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 ## Dashboard
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/2747dfea-5e90-4f26-9a18-5e4ebe6419b2.jpg" width="800">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b40206a3-4c99-438c-952e-e39d0ca56b4c.jpg" width="800">
 
