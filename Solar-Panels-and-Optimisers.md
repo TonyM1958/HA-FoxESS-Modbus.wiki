@@ -41,6 +41,7 @@ This depends on the situation of your solar panels and whether they are shaded a
 One way to detect if optimisers will help is to look at the power and voltage output from your strings on a relatively bright and clear day. This chart shows the output from an East (PV1) and West (PV2) facing array and exhibits some key indicators that shading might be an issue:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b84184c5-8fd0-4e10-873e-af7056411b52" width=500>
+<br>
 
 Firstly, PV1 Power does not have an dome or bell shape but is flattened at the start of the day and then rises swiftly as the shadow moves off the string. If you project the bell shape backwards, you can see the power loss. In addition to this, you can see that the PV1 Voltage rises higher than normal (the difference between Vmp and Voc), indicating the panels are generating power that cannot be drawn off by the inverter. This is the effect of a tree that shades half of the string until the sun rises higher and fully illuminates it.
 
