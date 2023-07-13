@@ -25,7 +25,7 @@ Where the temperature coefficient is +ve, the parameter value increases with tem
 The converse is also true: the maximum power increases with falling temperature, so you might get more power generated on a clear and cold winters day than on a clear summers day.
 
 ### String Voltage
-When working out the overall voltage presented by a string of panels connected in series, both Vmp and Voc need to be considered. n * Vmp will be the voltage presented when maximum power is being drawn. However. n * Voc will be voltage presented if the inverter does not draw power from the panels if, for example, the power output from the inverter is limited or there is a grid fault.
+When working out the overall voltage presented by a string of panels connected in series, both Vmp and Voc need to be considered. Vmp x number of panels will be the voltage presented when maximum power is being drawn. However, Voc x number of panels will be voltage presented if the inverter does not draw power from the panels if, for example, the power output from the inverter is limited or there is a grid fault.
 
 # Optimisers
 Optimisers help to reduce the effect of shadows crossing across panels. When any one panel in a string is shaded, it reduces the current that can be drawn from the string and this limits all of the panels in that string.
