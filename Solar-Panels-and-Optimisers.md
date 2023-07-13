@@ -38,7 +38,7 @@ An optimiser, such as Tigo TS4-A-O, sits in-line with the string and solar panel
 ## Do I need optimisers?
 This depends on the situation of your solar panels and whether they are shaded at certain times of the day.
 
-One way to detect if optimisers will help is to inspect the power and voltage output from your strings on a relatively bright and clear day. This chart shows the output from an East (PV1) and West (PV2) facing array with some key indicators that shading might be an issue:
+One way to detect if optimisers will help is to look at the power and voltage output from your strings on a relatively bright and clear day. This chart shows the output from an East (PV1) and West (PV2) facing array and exhibits some key indicators that shading might be an issue:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b84184c5-8fd0-4e10-873e-af7056411b52" width=500>
 
