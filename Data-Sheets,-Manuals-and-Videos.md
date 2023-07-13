@@ -2,6 +2,7 @@ Data sheets and manuals for system components
 
 ## Solar Panels
 [JA Solar Panel Data Sheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365126/JA.Solar.Panel.Data.Sheet.pdf)
+[Tigo manual for CCA/TAP/TS4.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/12041672/tigo-manual-cca-tap-ts4.pdf)
 
 ## Inverter
 
