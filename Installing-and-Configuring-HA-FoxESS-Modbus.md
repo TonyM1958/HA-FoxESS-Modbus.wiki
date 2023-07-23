@@ -97,6 +97,10 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 * By default, power sensors are updated every 10 seconds, voltage and current every minute and other sensors every 5 minutes. You can change these settings in your 'secrets.yaml' file if required, although faster scanning may cause problems if you are using a W610 adapter
 * Some hints on setting up dash boards are provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
 
+## Automations
+
+A range of automations that use the modbus write service to update settings on the inverter are included in the file 'automations.yaml'. These cannot be copied directly to a new instance as a system specific ID is created for each automation. To copy an automation, you will need to create a new automation on your system and copy the relevant section of yaml across from the example file. An example of how to do this is provided in [Inverter Work Modes] (https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes#using-automation-to-change-work-modes)
+
 
 ## Alternative Integration
 
