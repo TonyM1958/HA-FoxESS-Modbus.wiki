@@ -68,10 +68,6 @@ description: Change inverter work mode to Feed In First
 trigger:
   - platform: time
     at: "11:00:00"
-condition:
-  - condition: state
-    entity_id: sensor.work_mode
-    state: Self Use
 action:
   - service: modbus.write_register
     data:
@@ -83,7 +79,7 @@ mode: single
 ```
 * Click Save
 * Click RENAME to set the name of the automation
-* Click the arrow at the top lefy hand corner to return to Automations
+* Click the arrow at the top left hand corner to return to Automations
 
 * Repeat this process, using the following code to create an automation that changes Feed In First to Self Use, triggered at 7pm:
 ```
@@ -92,10 +88,6 @@ description: Change inverter work mode to Self Use at 7pm
 trigger:
   - platform: time
     at: "19:00:00"
-condition:
-  - condition: state
-    entity_id: sensor.work_mode
-    state: Feed In First
 action:
   - service: modbus.write_register
     data:
