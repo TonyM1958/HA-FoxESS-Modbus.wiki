@@ -55,7 +55,7 @@ You will need to be able to run a terminal session, view files and edit them in 
   * Comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
   * Save your file
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/db94ee58-ba25-4e15-b8d0-73c37a95c8df)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1f7f81de-4a29-4e12-a030-990d5c1dfdd1)
 
 
 * Open 'template_secrets.yaml' and copy the lines with settings to the clipboard (ctl-c)
