@@ -64,7 +64,7 @@ You will need to be able to run a terminal session, view files and edit them in 
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your file
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/38b98f18-272b-4598-949c-67a167438471)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/2fdfee48-520d-44f3-bcae-5c226c742da1)
 
 
 * Open 'template.yaml'
