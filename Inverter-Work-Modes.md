@@ -65,7 +65,7 @@ Fox describe this as follows: "A peak shaving limit must be set by adjusting 'im
 
 The settings referred to here do not appear in the current inverter settings. The 'import limit' applies to the grid consumption power. The 'threshold SoC' could be a new setting, or could refer to the current Max SoC setting. When the battery is above this, self use mode will aim to reduce grid consumption to zero using the battery to supply the house load. If the battery drops below the threshold, peak shaving is activated and the grid 'import limit' is applied and the inverter outputs power to maintain the import limit (similar to self use, but with a higher standing grid usage). If there is spare power (i.e. the house load is less than the import limit) and the battery is below the threshold, the inverter draws the remaining power from the grid to charge the battery back up to threshold. The designated 'low level' refers to the current Min SoC On Grid setting.
 
-There is one significant assumption here - that the inverter is capable of supplying the peak house load - however, this might not be the case and if the inverter output power is exceeded, power will be drawn from the grid regardless.
+There is one significant assumption here - that the inverter is capable of supplying the peak house load - however, this might not be the case and if the inverter output power is exceeded, power will be drawn from the grid regardless. Nevertheless, it would be beneficial for the grid if peak power demands were removed and replaced with a lower, more consistent, power demand. The problem is, today, electricity tariffs do not encourage this.
 
 
 ## Using automation to change work modes
