@@ -41,17 +41,32 @@ The main goal of this mode is to keep the batteries charged so they can be used 
 
 If the batteries are charged (or charge limited), the house load is met and the export limit is met, then the inverter will clip the PV power.
 
-## Power Station
-
-This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com). A fourth work mode appears on H1 inverters, labelled Weak Grid Adjust. It is not known if this is another name for Power Station mode or what this mode might do.
+## Weak Grid Adjust
 
 The term weak grid is commonly used in the industry to refer to a grid supply with a relatively high source impedance. As such, it may be subject to significant grid voltage and frequency variations that can cause stability problems for grid tied inverters.
 
-## Peak Shaving
+A fourth work mode appears on H1 inverters, labelled Weak Grid Adjust. It is not known what this mode might do.
+
+## Power Station
 
 This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know.
 
+Fox describe this as follows: "The energy of the battery is used to suppress the output power instability cause by the unstable output of the photovoltaic panels, so the power output of the inverter reaches the ideal power curve".
+
+In other words, the battery is discharged to maintain a given level of output power - it's not yet clear how this might be configured.
+
+## Peak Shaving
+
 Peak Shaving relates to an alternative tariff that may be applied to industrial rather than domestic grid users. These tariffs are not based on kWh usage but apply banded charges based on the maximum power demand in a given period (the point being that additional grid generation has to be started up as demand increases, so there is benefit in maintaining a steady demand).
+
+This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know.
+
+Fox describe this as follows: "A peak shaving limit must be set by adjusting 'import limit' to the desired value. We can increase the peak shaving support uptime by setting 'threshold SoC'. When the battery is above the 'threshold SoC', the system will work in self-use mode. When the battery is below the 'threshold SoC' the peak shaving function will be the priority and the system will only provide power from the battery when the 'import limit' is exceeded. When below the 'threshold SoC', the system will charge from the grid when there is available power without exceeding the 'import limit' to ensure peak shaving for extended periods. If the 'import limit' is exceeded constantly for an extended period of time, the peak shaving function can only guarantee successful operation while energy remains in the battery. If the battery designated 'low level' is reached, the peak shaving function will cease".
+
+The settings referred to here do not appear in the current inverter settings. The 'import limit' applies to the grid consumption power. The 'threshold SoC' could be a new setting, or could refer to the current Max SoC setting. When the battery is above, self use mode will try to reduce grid consumption to zero using the battery to supply the house load. If the battery falls below the threshold, peak shaving is activated and the grid 'import limit' is applied and the inverter outputs power to maintain the import limit (similar to self use, but with a non-zero grid usage). If there is spare power (i.e. the house load is less than the import limit) and the battery is below the threshold, the inverter draws the remaining power from the grid and charges the battery back up to threshold. The designated 'low level' refers to the current Min SoC On Grid setting.
+
+There is one significant assumption here - that the inverter is capable of supplying the peak house load - however, this might not be the case and if the inverter output power is exceeded, power will be drawn from the grid regardless.
+
 
 ## Using automation to change work modes
 
