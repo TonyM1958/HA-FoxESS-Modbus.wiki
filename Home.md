@@ -38,3 +38,13 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ac66d03f-b9b9-4556-933d-2c7c27af3791.jpg" width="900">
 
+## PVoutput
+
+I've registered my solar with [pvoutput](https://pvoutput.org) to track my daily generation and to compare with other people's generation.
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f0148717-49d4-48ae-98b5-bfc85cc8b755)
+
+If you register, you will contribute to the regional statistics and can add yourself to the team called **Fox ESS Owners Group**
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/19a36a69-b20c-4623-8716-8d4d7f05e37f)
+
