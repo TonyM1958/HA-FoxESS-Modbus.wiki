@@ -1,15 +1,28 @@
-I use MariaDB and configured network access in the Add-on, Configuration so that I can access state information and statistics in the Home Assistant database via MySQL Workbench:
+I use MariaDB and configured local network access (in Settings, Add-on, Configuration) so that I can access state and statistics data from the Home Assistant database via MySQL Workbench.
+
+You need to allow database access via port 3306 to allow My SQL Workbench to connect (in Settings, Add-on, Configuration). 
+
 <p>
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0b4d2a8f-6fdd-4350-860d-b3de0dd065bf.pg" width="800">
 <p>
-You need to allow database access via port 3306 to allow My SQL Workbench to connect. Once you have configured the connection and connected, you will see the following tables in the database:
+You may get a warning when connecting but once you have configured the connection and connected, you will see the following tables in the database:
 <p>
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc170300-3899-4bd6-a26d-0087b103cb70.pg" width="800">
 <p>
-The main tables of interest for long term statistics are:
+The tables of interest for long term statistics are:
 
 + **statistics_meta:** meta data that gives sensor names, what data is collected and provides the metadata_id
-+ **statistics:** contains the statistics data, organised in hourly summaries of the sensor data. Provides mean, min and max values for sensors with state_class 'measurement' and provides the state and sum values for sensors with the state_class 'total' or 'total_increasing'.
++ **statistics:** contains the statistics data, organised in hourly summaries of the sensor data
+
+To link the tables, join statistics_meta.id to statistics.metadata_id.
+
+HA creates a row in the statistics table for each sensor every hour, so there are 24 rows for each day.
+
+### Measurements
+Measurements are numerical values that have state_class measurement. HA summarises each sensor value for each hour by calculating the mean, min and max values recorded during the last hour. Measurement values have the metadata value has_mean=1. Tracking min, mean and max allow you to check the range of a sensor over a period.
+
+### Totals
+Totals are numerical values that have the state_class total or total_increasing. HA records these using the value of state each hour. HA also calculates the sum as the difference between this value and the previous value. Total values have the metadata value has_sum=1. For most purposes, queries that return the state value are the most useful.
 
 ## Example Query
 
@@ -27,3 +40,5 @@ SELECT DATE(from_unixtime(start_ts)) AS date
 	ORDER BY date;
  
 ```
+
+This looks at the values of three specific sensors and get the maximum recorded value for each day to return the daily amount of solar generation, export and load energy. This results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting.
