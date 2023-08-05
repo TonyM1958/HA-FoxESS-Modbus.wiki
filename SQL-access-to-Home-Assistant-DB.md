@@ -24,7 +24,7 @@ Measurements are numerical values that have state_class measurement. HA summaris
 ### Totals
 Totals are numerical values that have the state_class total or total_increasing. HA records these using the value of state each hour. HA also calculates the sum as the difference between this value and the previous value. Total values have the metadata value has_sum=1. For most purposes, queries that return the state value are the most useful.
 
-## Example Query
+## Example - Daily Output
 
 This query gets solar generation, export and load energy by day:
 
@@ -41,6 +41,6 @@ SELECT DATE(from_unixtime(start_ts)) AS date
  
 ```
 
-This looks at the values of three specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting.
+This looks at the values of three specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The start date can be altered to limit how much data is returned. Depending on your integration, the sensor names may need to be altered (i.e. some integrations may use solar_energy_today or feedin_energy_daily).
 
-The CSV file can be bulk uploaded to [pvoutput.org](https://pvoutput.org).
+The results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting. The CSV file can be bulk uploaded to [pvoutput.org](https://pvoutput.org).
