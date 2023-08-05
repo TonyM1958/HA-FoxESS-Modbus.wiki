@@ -24,7 +24,7 @@ Measurements are numerical values that have state_class measurement. HA summaris
 ### Totals
 Totals are numerical values that have the state_class total or total_increasing. HA records these using the value of state each hour. HA also calculates the sum as the difference between this value and the previous value. Total values have the metadata value has_sum=1. For most purposes, queries that return the state value are the most useful.
 
-## Example - Daily Output
+## Export for pvoutput
 
 This query gets solar generation, export and load energy by day:
 
