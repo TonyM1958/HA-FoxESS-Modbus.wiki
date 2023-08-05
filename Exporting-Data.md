@@ -16,7 +16,7 @@ The tables of interest for long term statistics are:
 
 To link the tables, join statistics_meta.id to statistics.metadata_id.
 
-HA creates a row in the statistics table for each sensor every hour, so there are 24 rows added per sensor, per day.
+HA creates a row in the statistics table for each sensor every hour, so there are 24 rows added per sensor, per day. Unlike states, which are purged every 10 days by default, data is not purged from statistics so this table holds a complete history from the day the sensor was setup.
 
 ### Measurements
 Measurements are numerical values that have state_class measurement. HA summarises each sensor value for each hour by calculating the mean, min and max values recorded during the last hour. Measurement values have the metadata value has_mean=1. Tracking min, mean and max allow you to check the range of a sensor over a period.
