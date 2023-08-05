@@ -20,13 +20,14 @@ The main tables of interest for long term statistics are:
 This query produces pv generation, feed in and load energy by day:
 
 ```
-select DATE(from_unixtime(start_ts)) as date 
-		, MAX(CASE WHEN statistic_id = 'sensor.pv_energy_today' THEN state ELSE NULL END) as pv_energy_today
-		, MAX(CASE WHEN statistic_id = 'sensor.feed_in_energy_today' THEN state ELSE NULL END) as feed_in_energy_today
-		, MAX(CASE WHEN statistic_id = 'sensor.load_energy_today' THEN state ELSE NULL END) as load_energy_today
-	from statistics s inner join statistics_meta m on m.id=s.metadata_id
-	where statistic_id in ('sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today')
-		and from_unixtime(start_ts) > '2023-07-01'
-    group by DATE(from_unixtime(start_ts))
-	order by date;
+SELECT DATE(from_unixtime(start_ts)) AS date 
+		, MAX(CASE WHEN statistic_id = 'sensor.pv_energy_today' THEN state ELSE NULL END) AS pv_energy_today
+		, MAX(CASE WHEN statistic_id = 'sensor.feed_in_energy_today' THEN state ELSE NULL END) AS feed_in_energy_today
+		, MAX(CASE WHEN statistic_id = 'sensor.load_energy_today' THEN state ELSE NULL END) AS load_energy_today
+	FROM statistics s JOIN statistics_meta m on m.id=s.metadata_id
+	WHERE statistic_id IN ('sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today')
+		AND from_unixtime(start_ts) > '2023-07-01'
+    GROUP BY DATE(from_unixtime(start_ts))
+	ORDER BY date;
+ 
 ```
