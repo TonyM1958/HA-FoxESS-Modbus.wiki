@@ -59,3 +59,7 @@ Here's an example of the CSV format data for uploading:
 09/06/2023,35.3,17.4,17.8
 10/06/2023,27.5,12.3,12.8
 ```
+
+And the settings to use:
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/d872b06b-6bc0-4cbf-bfb3-b96666d2c69b.jpg" width="400">
