@@ -1,6 +1,6 @@
 I use MariaDB and configured local network access (in Settings, Add-on, Configuration) so that I can access state and statistics data from the Home Assistant database via MySQL Workbench.
 
-You need to allow database access via port 3306 to allow My SQL Workbench to connect (in Settings, Add-on, Configuration). 
+You need to allow database access via port 3306 so My SQL Workbench can connect (in Settings, Add-on, Configuration). 
 
 <p>
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0b4d2a8f-6fdd-4350-860d-b3de0dd065bf.pg" width="800">
@@ -26,7 +26,7 @@ Totals are numerical values that have the state_class total or total_increasing.
 
 ## Example Query
 
-This query produces pv generation, feed in and load energy by day:
+This query gets solar generation, export and load energy by day:
 
 ```
 SELECT DATE(from_unixtime(start_ts)) AS date 
@@ -41,4 +41,6 @@ SELECT DATE(from_unixtime(start_ts)) AS date
  
 ```
 
-This looks at the values of three specific sensors and get the maximum recorded value for each day to return the daily amount of solar generation, export and load energy. This results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting.
+This looks at the values of three specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting.
+
+The CSV file can be bulk uploaded to [pvoutput.org](https://pvoutput.org).
