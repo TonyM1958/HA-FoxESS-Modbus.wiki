@@ -1,15 +1,11 @@
-You can access state information and statistics from the Home Assistant database via SQL if you wish.
-
-I use MySQL Workbench for this:
-
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0b4d2a8f-6fdd-4350-860d-b3de0dd065bf)
-
-You need to allow database access via port 3306 to allow My SQL Workbench to connect. I use MariaDB and configured network access in the Add-on, Configuration.
-
-Once you have configured the connection and connected, you will see the following tables in the database:
-
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc170300-3899-4bd6-a26d-0087b103cb70)
-
+I use MariaDB and configured network access in the Add-on, Configuration so that I can access state information and statistics in the Home Assistant database via MySQL Workbench:
+<p>
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0b4d2a8f-6fdd-4350-860d-b3de0dd065bf.pg" width="800">
+<p>
+You need to allow database access via port 3306 to allow My SQL Workbench to connect. Once you have configured the connection and connected, you will see the following tables in the database:
+<p>
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc170300-3899-4bd6-a26d-0087b103cb70.pg" width="800">
+<p>
 The main tables of interest for long term statistics are:
 
 + **statistics_meta:** meta data that gives sensor names, what data is collected and provides the metadata_id
