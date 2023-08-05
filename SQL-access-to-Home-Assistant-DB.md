@@ -44,3 +44,18 @@ SELECT DATE(from_unixtime(start_ts)) AS date
 This looks at the values of three specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The start date can be altered to limit how much data is returned. Depending on your integration, the sensor names may need to be altered (i.e. some integrations may use solar_energy_today or feedin_energy_daily).
 
 The results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting. The CSV file can be bulk uploaded to [pvoutput.org](https://pvoutput.org).
+
+Here's an example of the CSV format data for uploading:
+
+```
+01/06/2023,24.6,12.1,14
+02/06/2023,31.1,8.9,19.2
+03/06/2023,34.1,18.3,13.3
+04/06/2023,38.2,22.9,12.3
+05/06/2023,25.8,12.3,13.9
+06/06/2023,14.3,0.8,12.3
+07/06/2023,29.5,10.5,15.7
+08/06/2023,37.7,20.7,12.2
+09/06/2023,35.3,17.4,17.8
+10/06/2023,27.5,12.3,12.8
+```
