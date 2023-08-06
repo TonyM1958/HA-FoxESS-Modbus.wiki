@@ -7,4 +7,6 @@ I've registered and uploaded my solar generation at [pvoutput.org](https://pvout
 
 If you register, you will contribute to the regional statistics.
 
+## Teams
+
 You can also add your output to the team **Fox ESS Owners Group**
