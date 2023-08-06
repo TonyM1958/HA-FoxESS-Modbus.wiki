@@ -49,7 +49,7 @@ pvoutput_systemid: "<your system id>"
 rest_command: !include rest_command.yaml
 ```
 
-* Open 'template.yaml' and add a new template:
+* Open 'template.yaml' and add a new template (or add to the 'template' section of your 'configuration.yaml' file):
 
 ```
     # pvoutput.org upload using CSV format
@@ -75,15 +75,12 @@ rest_command: !include rest_command.yaml
 
 ```
   alias: Upload pvoutput data every hour
-  description: ''
   trigger:
   - platform: time_pattern
     minutes: '00'
     seconds: '10'
-  condition: []
   action:
   - service: rest_command.pvoutput_upload
-    data: {}
   mode: single
 ```
 
