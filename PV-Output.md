@@ -10,3 +10,23 @@ If you register, you will contribute to the regional statistics.
 ## Teams
 
 If you register and upload data, please add your output to the team **Fox ESS Owners Group**
+
+
+## Bulk Loading
+
+You can generate bulk data for upload to pvoutput using a CSV / tab delimited data format. It is recommended that you upload the following:
+
++ Daily Generated (PV) energy in kWh
++ Daily Export (Feed In) energy kWh
++ Daily Consumption (Load or house) energy in kWh
++ Daily Import (Grid Consumption) energy in kWh
+
+Some options for exporting data provided here are:
+
++ Using Python and Jupyter Lab to get historic data from the Fox Cloud, described [here](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/README.md#pv-output)
++ Using MySQL access to your Home Assistant statistics data, described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Exporting-Data#pv-output)
+
+
+## Daily Updates
+
+tbc
