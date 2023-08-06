@@ -52,7 +52,7 @@ rest_command: !include rest_command.yaml
 * Open 'template.yaml' and add a new template:
 
 ```
-    # pvoutput.org upload using CSV format, refer to api documentation for field definitions
+    # pvoutput.org upload using CSV format
     # %1 = date YYYYMMDD, %2 = generated Wh, %3 = exported Wh, %11 = imported Wh, %14 = consumption Wh
     - name: "PVOutput Data"
       unique_id: foxess_inv1_pvoutput_data
