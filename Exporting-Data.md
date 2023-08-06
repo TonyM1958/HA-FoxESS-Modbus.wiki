@@ -26,40 +26,39 @@ Totals are numerical values that have the state_class total or total_increasing.
 
 ## PV Output
 
-This query gets solar generation, export and load energy by day for uploading to [pvoutput.org](https://pvoutput.org):
+This query gets solar generation and export energy by day for uploading to [pvoutput.org](https://pvoutput.org):
 
 ```
 SELECT DATE(from_unixtime(start_ts)) AS date 
 		, MAX(CASE WHEN statistic_id = 'sensor.pv_energy_today' THEN state ELSE NULL END) AS pv_energy_today
 		, MAX(CASE WHEN statistic_id = 'sensor.feed_in_energy_today' THEN state ELSE NULL END) AS feed_in_energy_today
-		, MAX(CASE WHEN statistic_id = 'sensor.load_energy_today' THEN state ELSE NULL END) AS load_energy_today
 	FROM statistics s JOIN statistics_meta m on m.id=s.metadata_id
-	WHERE statistic_id IN ('sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today')
+	WHERE statistic_id IN ('sensor.pv_energy_today', 'sensor.feed_in_energy_today')
 		AND from_unixtime(start_ts) > '2023-07-01'
     GROUP BY DATE(from_unixtime(start_ts))
 	ORDER BY date;
  
 ```
 
-This looks at the values of three specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The start date can be altered to limit how much data is returned. Depending on your integration, the sensor names may need to be altered (i.e. some integrations may use solar_energy_today or feedin_energy_daily).
+This looks at the values of specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The start date can be altered to limit how much data is returned. Depending on your integration, the sensor names may need to be altered (i.e. some integrations may use sensors like pv_energy_daily or feedin_daily).
 
 The results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting. The CSV file can be bulk uploaded to [pvoutput.org](https://pvoutput.org/load.jsp).
 
 Here's an example of the CSV format data for uploading:
 
 ```
-01/06/2023,24.6,12.1,14
-02/06/2023,31.1,8.9,19.2
-03/06/2023,34.1,18.3,13.3
-04/06/2023,38.2,22.9,12.3
-05/06/2023,25.8,12.3,13.9
-06/06/2023,14.3,0.8,12.3
-07/06/2023,29.5,10.5,15.7
-08/06/2023,37.7,20.7,12.2
-09/06/2023,35.3,17.4,17.8
-10/06/2023,27.5,12.3,12.8
+01/06/2023,24.6,12.1
+02/06/2023,31.1,8.9
+03/06/2023,34.1,18.3
+04/06/2023,38.2,22.9
+05/06/2023,25.8,12.3
+06/06/2023,14.3,0.8
+07/06/2023,29.5,10.5
+08/06/2023,37.7,20.7
+09/06/2023,35.3,17.4
+10/06/2023,27.5,12.3
 ```
 
 And the settings to use:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/d872b06b-6bc0-4cbf-bfb3-b96666d2c69b.jpg" width="400">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8fa5876e-dcfa-4235-a155-dd5c7750f67a.jpg" width="480">
