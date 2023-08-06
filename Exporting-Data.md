@@ -32,33 +32,35 @@ This query gets solar generation and export energy by day for uploading to [pvou
 SELECT DATE(from_unixtime(start_ts)) AS date 
 		, MAX(CASE WHEN statistic_id = 'sensor.pv_energy_today' THEN state ELSE NULL END) AS pv_energy_today
 		, MAX(CASE WHEN statistic_id = 'sensor.feed_in_energy_today' THEN state ELSE NULL END) AS feed_in_energy_today
+		, MAX(CASE WHEN statistic_id = 'sensor.load_energy_today' THEN state ELSE NULL END) AS load_energy_today
+		, MAX(CASE WHEN statistic_id = 'sensor.grid_consumption_energy_today' THEN state ELSE NULL END) AS grid_consumption_energy_today
 	FROM statistics s JOIN statistics_meta m on m.id=s.metadata_id
-	WHERE statistic_id IN ('sensor.pv_energy_today', 'sensor.feed_in_energy_today')
-		AND from_unixtime(start_ts) > '2023-07-01'
+	WHERE statistic_id IN ('sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today', 'sensor.grid_consumption_energy_today')
+		AND from_unixtime(start_ts) >= '2023-04-22'
     GROUP BY DATE(from_unixtime(start_ts))
 	ORDER BY date;
  
 ```
 
-This looks at the values of specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The start date can be altered to limit how much data is returned. Depending on your integration, the sensor names may need to be altered (i.e. some integrations may use sensors like pv_energy_daily or feedin_daily).
+This looks at the values of specific sensors (that read the inverter daily utility meters) and gets the maximum value returned each day. The start date can be altered to limit how much data is returned. Depending on your integration, the sensor names may need to be altered (i.e. some integrations may use sensors like pv_energy_daily or feedin_daily etc).
 
 The results can be exported from My SQL Workbench as a CSV file and loaded into Excel for further analysis, summary or charting. The CSV file can be bulk uploaded to [pvoutput.org](https://pvoutput.org/load.jsp).
 
 Here's an example of the CSV format data for uploading:
 
 ```
-01/06/2023,24.6,12.1
-02/06/2023,31.1,8.9
-03/06/2023,34.1,18.3
-04/06/2023,38.2,22.9
-05/06/2023,25.8,12.3
-06/06/2023,14.3,0.8
-07/06/2023,29.5,10.5
-08/06/2023,37.7,20.7
-09/06/2023,35.3,17.4
-10/06/2023,27.5,12.3
+2023-04-22	19.6	10.6	14.2	9.13
+2023-04-23	19.4	9.6	14.4	5.9
+2023-04-24	10.3	2.3	14	7.3
+2023-04-25	32.6	22.4	14.2	9.6
+2023-04-26	11.6	3.6	13.8	5.6
+2023-04-27	8.5	1.1	12.9	8.2
+2023-04-28	15.8	5.8	13.6	7
+2023-04-29	23.5	13.9	13	5.4
+2023-04-30	13.6	1.4	16.1	8.9
 ```
 
-And the settings to use:
+And the CSV upload settings to use:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8fa5876e-dcfa-4235-a155-dd5c7750f67a.jpg" width="480">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/022f7f1e-3cae-42a5-9bad-b9fd37168a9c.jpg" width="480">
+
