@@ -5,16 +5,93 @@ I've registered and uploaded my solar generation at [pvoutput.org](https://pvout
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/eb8a4d06-d869-44d9-9b68-45a1bb9431c5.jpg" height="250">
 <p>
 
-If you register, you will contribute to the regional statistics.
+If you register, you will contribute to the regional statistics:
+
+* Go to [pvoutput.org](https://pvoutput.org) and click register to create an account
+* Create a system that describes your PV system
+* Under Settings, API, enable API access
+* Click the New Key button to create an API key. Take a copy of the API key
+* Under Registed Systems, take a copy of the System ID
 
 ## Teams
 
-If you register and upload data, please add your output to the team **Fox ESS Owners Group**
+If you register and upload data, please add your output to the team **Fox ESS Owners Group**:
+
+* Go to Settings, Register Systems, and click EDIT
+* Find Advanced Settings, Team Membership. Enter 'Fox ESS Owners Group' in the box and click Join
+
+## Daily Updates
+You can configure Home Assistant to automatically upload generation and consumption data to pvoutput.org. To do this:
+
+* Create a file called 'rest_command.yaml' in your CONFIG folder with the following text:
+
+```
+pvoutput_upload:
+  url: "https://pvoutput.org/service/r2/addoutput.jsp"
+  method: post
+  headers:
+    X-Pvoutput-Apikey: !secret pvoutput_apikey
+    X-Pvoutput-SystemId: !secret pvoutput_systemid
+  content_type: application/x-www-form-urlencoded
+  payload: data={{states('sensor.pvoutput_data')}}
+```
+
+* Edit your 'secrets.yaml' file and add the following entries, replacing _\<your api key\>_ and _\<your system id\>_ with the API key and System ID from your pvoutput.org account:
+
+```
+pvoutput_apikey: "<your api key>"
+pvoutput_systemid: "<your system id>"
+```
+
+* Add a line to your 'configuration.yaml' that includes the file 'rest_command.yaml' created earlier:
+
+```
+rest_command: !include rest_command.yaml
+```
+
+* Open 'template.yaml' and add a new template:
+
+```
+    # pvoutput.org upload using CSV format, refer to api documentation for field definitions
+    # %1 = date YYYYMMDD, %2 = generated Wh, %3 = exported Wh, %11 = imported Wh, %14 = consumption Wh
+    - name: "PVOutput Data"
+      unique_id: foxess_inv1_pvoutput_data
+      state: >
+        {% set dat = now().year|string + ('0' + (now().month|string))[-2:] + ('0' + (now().day|string))[-2:] %}
+        {% set gen = states('sensor.pv_energy_today') | float(default=-1) * 1000 %}
+        {% set gen = '' if gen < 0 else gen | int | string %}
+        {% set exp = states('sensor.feed_in_energy_today') | float(default=-1) * 1000 %}
+        {% set exp = '' if exp < 0 else exp | int | string %}
+        {% set con = states('sensor.load_energy_today') | float(default=-1) * 1000 %}
+        {% set con = '' if con < 0 else con | int | string %}
+        {% set imp = states('sensor.grid_consumption_energy_today') | float(default=-1) * 1000 %}
+        {% set imp = '' if imp < 0 else imp | int | string %}
+        {% set result = dat + ',' + gen + ',' + exp + ',,,,,,,0,' + imp + ',0,0,' + con + ',,,,' %}
+        {{ result }}
+```
+
+* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, some integrations will present 'sensor.pv_energy_daily', 'sensor.feedin_daily', 'sensor.load_daily' and 'sensor.grid_daily'
+* Create a new automation and add the following yaml:
+
+```
+  alias: Upload pvoutput data every hour
+  description: ''
+  trigger:
+  - platform: time_pattern
+    minutes: '00'
+    seconds: '10'
+  condition: []
+  action:
+  - service: rest_command.pvoutput_upload
+    data: {}
+  mode: single
+```
+
 
 
 ## Bulk Loading
 
-You can generate bulk data for upload to pvoutput using a CSV / tab delimited data format. It is recommended that you upload the following:
+You can generate bulk historic data for upload to pvoutput using a CSV / tab delimited data format. It is recommended that you upload the following:
 
 + Daily Generated (PV) energy in kWh
 + Daily Export (Feed In) energy kWh
@@ -26,7 +103,3 @@ Some options for exporting data provided here are:
 + Using Python and Jupyter Lab to get historic data from the Fox Cloud, described [here](https://github.com/TonyM1958/FoxESS-Cloud/blob/main/README.md#pv-output)
 + Using MySQL access to your Home Assistant statistics data, described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Exporting-Data#pv-output)
 
-
-## Daily Updates
-
-tbc
