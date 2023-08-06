@@ -9,4 +9,4 @@ If you register, you will contribute to the regional statistics.
 
 ## Teams
 
-You can also add your output to the team **Fox ESS Owners Group**
+If you register and upload data, please add your output to the team **Fox ESS Owners Group**
