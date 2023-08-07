@@ -104,4 +104,4 @@ pip install random-user-agent
 
 ## Tips
 
-Each time you navigate to or from the Jupyter Lab tab in HA, the add-on will restart and may or may not have saved your last notebook when it does this. This is painful if you are editing files in Studio Code Server and running them in Jupyter Lab. I tend to open two browser windows and set one to Jupyter Lab and use the other for code development and monitoring. If you have enough screen space, open as many HA instances as you want to set each one to look at lots of different tabs at the same time.
+Each time you navigate to or from the Jupyter Lab tab in HA, the add-on will restart and may or may not have saved your last notebook when it does this. This is painful if you are editing files in Studio Code Server and running them in Jupyter Lab. I tend to open two browser windows and set one to Jupyter Lab and use the other for code development and monitoring. If you have enough screen space, open as many HA instances as you want and set each one to look at different tabs.
