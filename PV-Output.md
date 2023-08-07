@@ -77,8 +77,7 @@ rest_command: !include rest_command.yaml
   alias: Upload pvoutput data every hour
   trigger:
   - platform: time_pattern
-    minutes: '00'
-    seconds: '10'
+    minutes: '59'
   action:
   - service: rest_command.pvoutput_upload
   mode: single
