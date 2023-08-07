@@ -2,11 +2,12 @@ I've registered and uploaded my solar generation at [pvoutput.org](https://pvout
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/6ea8c2c2-61dd-4bb6-973e-0530fcac86ab.jpg" width="640">
 <br>
+If you register, you can track your data, compare with others near you and contribute to regional and national statustics:
+
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/eb8a4d06-d869-44d9-9b68-45a1bb9431c5.jpg" width="640">
 <p>
 
-If you register, you will contribute to the regional statistics:
-
+To register:
 * Go to [pvoutput.org](https://pvoutput.org) and click register to create an account
 * Create a system that describes your PV system
 * Under Settings, API, enable API access
