@@ -67,7 +67,6 @@ rest_command: !include rest_command.yaml
 
 ```
     # pvoutput.org upload using CSV format
-    # %1 = date YYYYMMDD, %2 = generated Wh, %3 = exported Wh, %11 = imported Wh, %14 = consumption Wh
     - name: "PVOutput Data"
       unique_id: foxess_inv1_pvoutput_data
       state: >
@@ -90,7 +89,6 @@ rest_command: !include rest_command.yaml
 template:
   - sensor:
     # pvoutput.org upload using CSV format
-    # %1 = date YYYYMMDD, %2 = generated Wh, %3 = exported Wh, %11 = imported Wh, %14 = consumption Wh
     - name: "PVOutput Data"
       unique_id: foxess_inv1_pvoutput_data
       state: >
