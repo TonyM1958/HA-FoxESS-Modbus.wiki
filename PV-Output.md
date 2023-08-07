@@ -15,6 +15,8 @@ To register:
 * Under Registed Systems, take a copy of the System ID
 * Don't forget to save your changes
 
+**Tip**: the map identifies your location but you can move your pin to another location in the area if you don't want your location to be revealed.
+
 ## Teams
 
 If you upload your data, you can also add your output to the **Fox ESS Owners Group** to track and compare your generation against other members of the group and put yourself on the map. To set this up:
