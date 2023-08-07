@@ -43,14 +43,20 @@ pvoutput_upload:
   payload: data={{states('sensor.pvoutput_data')}}
 ```
 
-* Edit your 'secrets.yaml' file and add the following entries, replacing _\<your api key\>_ and _\<your system id\>_ with the API key and System ID from your pvoutput.org account.
+* Edit your 'secrets.yaml' file and add the following entries, replacing _\<your api key\>_ and _\<your system id\>_ with the API key and System ID from your when you setup your pvoutput.org account
 
 ```
 pvoutput_apikey: "<your api key>"
 pvoutput_systemid: "<your system id>"
 ```
 
-* Alternatively, if you don't have a 'secrets.yaml' file, add your details directly in place of the !secret entries in your rest_command file (above):
+* Alternatively, if you use a 'secrets.yaml' file, you can add your details directly into your 'rest_command.yaml' file, like this:
+
+```
+    X-Pvoutput-Apikey: <your api key>
+    X-Pvoutput-SystemId: <your system id>
+```
+
 * Add a line to your 'configuration.yaml' that includes the file 'rest_command.yaml' created earlier:
 
 ```
@@ -77,7 +83,30 @@ rest_command: !include rest_command.yaml
         {% set result = dat + ',' + gen + ',' + exp + ',,,,,,,0,' + imp + ',0,0,' + con + ',,,,' %}
         {{ result }}
 ```
-* Alternatively, if you use 'configuration.yaml' for your templates, add the code underneath your 'template', '- sensor' section
+
+* Alternatively, if you use 'configuration.yaml' for your templates, add the code underneath your 'template', '- sensor' section, like this:
+
+```
+template:
+  - sensor:
+    # pvoutput.org upload using CSV format
+    # %1 = date YYYYMMDD, %2 = generated Wh, %3 = exported Wh, %11 = imported Wh, %14 = consumption Wh
+    - name: "PVOutput Data"
+      unique_id: foxess_inv1_pvoutput_data
+      state: >
+        {% set dat = now().year|string + ('0' + (now().month|string))[-2:] + ('0' + (now().day|string))[-2:] %}
+        {% set gen = states('sensor.pv_energy_daily') | float(default=-1) * 1000 %}
+        {% set gen = '' if gen < 0 else gen | int | string %}
+        {% set exp = states('sensor.feedin_daily') | float(default=-1) * 1000 %}
+        {% set exp = '' if exp < 0 else exp | int | string %}
+        {% set con = states('sensor.load_daily') | float(default=-1) * 1000 %}
+        {% set con = '' if con < 0 else con | int | string %}
+        {% set imp = states('sensor.grid_daily') | float(default=-1) * 1000 %}
+        {% set imp = '' if imp < 0 else imp | int | string %}
+        {% set result = dat + ',' + gen + ',' + exp + ',,,,,,,0,' + imp + ',0,0,' + con + ',,,,' %}
+        {{ result }}
+```
+
 * After adding the template code, go to Developer Tools and click CHECK CONFIGURATION. IF HA reports an error, try adding (or removing) 1 level of indentation to the whole code block if HA reports an error
 * Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these. If you wish to disable a sensor, add X to the end of the name so data for that sensor is not uploaded
 * Go to Settings, Automations and CREATE a new AUTOMATION, click the three dots and select Edit in YAML and paste the following code, replacing the default yaml:
