@@ -75,7 +75,7 @@ f.plot_daily()
 
 uses the forcast to plot the graph.
 
-## Adding Packages
+## Adding System Packages
 
 As well as local packages, there are lot of published 'system' packages that can be used with Python and Jupyter Lab. These provide simple things like time and date functions and maths operations through to complete machine learning systems. Lots of packages can be found and installed using [pip](https://pypi.org)
 
