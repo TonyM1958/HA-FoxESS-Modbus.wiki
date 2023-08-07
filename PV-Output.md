@@ -1,4 +1,4 @@
-I've registered and uploaded my solar generation at [pvoutput.org](https://pvoutput.org) so I can track my daily generation and compare it against other people's generation in my area.
+I've registered and uploaded my solar generation at [pvoutput.org](https://pvoutput.org) so I can track my daily generation and consumption overtime:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/6ea8c2c2-61dd-4bb6-973e-0530fcac86ab.jpg" width="640">
 <br>
