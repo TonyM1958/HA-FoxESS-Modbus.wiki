@@ -58,20 +58,20 @@ rest_command: !include rest_command.yaml
       unique_id: foxess_inv1_pvoutput_data
       state: >
         {% set dat = now().year|string + ('0' + (now().month|string))[-2:] + ('0' + (now().day|string))[-2:] %}
-        {% set gen = states('sensor.pv_energy_today') | float(default=-1) * 1000 %}
+        {% set gen = states('sensor.pv_energy_daily') | float(default=-1) * 1000 %}
         {% set gen = '' if gen < 0 else gen | int | string %}
-        {% set exp = states('sensor.feed_in_energy_today') | float(default=-1) * 1000 %}
+        {% set exp = states('sensor.feedin_daily') | float(default=-1) * 1000 %}
         {% set exp = '' if exp < 0 else exp | int | string %}
-        {% set con = states('sensor.load_energy_today') | float(default=-1) * 1000 %}
+        {% set con = states('sensor.load_daily') | float(default=-1) * 1000 %}
         {% set con = '' if con < 0 else con | int | string %}
-        {% set imp = states('sensor.grid_consumption_energy_today') | float(default=-1) * 1000 %}
+        {% set imp = states('sensor.grid_daily') | float(default=-1) * 1000 %}
         {% set imp = '' if imp < 0 else imp | int | string %}
         {% set result = dat + ',' + gen + ',' + exp + ',,,,,,,0,' + imp + ',0,0,' + con + ',,,,' %}
         {{ result }}
 ```
 
-* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, some integrations will present 'sensor.pv_energy_daily', 'sensor.feedin_daily', 'sensor.load_daily' and 'sensor.grid_daily'
-* Create a new automation and add the following yaml:
+* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these
+* Create a new automation with the following yaml:
 
 ```
   alias: Upload pvoutput data every hour
