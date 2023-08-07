@@ -20,6 +20,8 @@ Finally, Jupyter Lab can be as a Home Assistant Add-on, so you can do all of thi
 
 ## Installing Jupyter Lab in Home Assistant
 
+Just a warning before you leap in - Jupyter Lab is a reasonably large lump of code - it's best to make sure you have enough processor, memory and disk head room on your HA host before installing. If you are already struggling, this is probably not for you?
+
 + Go to Settings, Add-ons and click the ADD-ON STORE button
 + Search for the 'Jupyter Lab' add on:
 
@@ -100,3 +102,6 @@ pip install random-user-agent
 
 + after adding this, restart the Jupyter Lab add-on and check the logs
 
+## Tips
+
+Each time you navigate to or from the Jupyter Lab tab in HA, the add-on will restart and may or may not have saved your last notebook when it does this. This is painful if you are editing files in Studio Code Server and running them in Jupyter Lab. I tend to open two browser windows and set one to Jupyter Lab and use the other for code development and monitoring. If you have enough screen space, open as many HA instances as you want to set each one to look at lots of different tabs at the same time.
