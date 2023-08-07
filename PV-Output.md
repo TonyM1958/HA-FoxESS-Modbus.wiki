@@ -2,7 +2,7 @@ I've registered and uploaded my solar generation at [pvoutput.org](https://pvout
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/6ea8c2c2-61dd-4bb6-973e-0530fcac86ab.jpg" width="640">
 <br>
-If you register, you can track your data, compare with others near you and contribute to regional and national statustics:
+You can also compare performance with others near you and contribute to regional and national statustics:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/eb8a4d06-d869-44d9-9b68-45a1bb9431c5.jpg" width="640">
 <p>
@@ -16,7 +16,7 @@ To register:
 
 ## Teams
 
-If you register and upload data, please add your output to the team **Fox ESS Owners Group**:
+If you upload your data, you can also add your output to the **Fox ESS Owners Group** to track and compare your generation against other members of the group. To set thus up:
 
 * Go to Settings, Register Systems, and click EDIT
 * Find Advanced Settings, Team Membership. Enter 'Fox ESS Owners Group' in the box and click Join
