@@ -15,7 +15,7 @@ To register:
 * Under Registed Systems, take a copy of the System ID
 * Don't forget to save your changes
 
-**Tip**: the map identifies your location but you can move your pin to another location in the area if you don't want your location to be revealed.
+**Tip**: the map identifies your location but you can move your pin anywhere in the area if you don't want your location to be revealed.
 
 ## Teams
 
