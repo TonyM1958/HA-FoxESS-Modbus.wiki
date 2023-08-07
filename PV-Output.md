@@ -20,6 +20,7 @@ If you upload your data, you can also add your output to the **Fox ESS Owners Gr
 
 * Go to Settings, Register Systems, and click EDIT
 * Find Advanced Settings, Team Membership. Enter 'Fox ESS Owners Group' in the box and click Join
+* View the team here: https://pvoutput.org/listteam.jsp?tid=1705
 
 ## Daily Updates
 You can configure Home Assistant to automatically upload generation and consumption data to pvoutput.org. To do this:
