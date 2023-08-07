@@ -29,7 +29,7 @@ If you upload your data, you can also add your output to the **Fox ESS Owners Gr
 ## Daily Updates
 You can configure Home Assistant to automatically upload generation and consumption data to pvoutput.org. To do this:
 
-* **Before starting**, take a back of your 'configuration.yaml' file so you can restore this if things go wrong
+* **Before starting**, take a back of your 'configuration.yaml' file so you can restore it if things go wrong and read through this section to familiarise yourself with the changes you will be making. When you are ready...
 * Create a file called 'rest_command.yaml' in your CONFIG folder containing the following text:
 
 ```
@@ -50,7 +50,7 @@ pvoutput_apikey: "<your api key>"
 pvoutput_systemid: "<your system id>"
 ```
 
-* **Alternatively**, if you use a 'secrets.yaml' file, you can add your details directly into your 'rest_command.yaml' file, like this:
+* **Alternatively**, if you don't have a 'secrets.yaml' file, you can add your details directly to 'rest_command.yaml' on these lines:
 
 ```
     X-Pvoutput-Apikey: "<your api key>"
