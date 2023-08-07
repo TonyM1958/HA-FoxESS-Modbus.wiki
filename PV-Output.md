@@ -53,8 +53,8 @@ pvoutput_systemid: "<your system id>"
 * Alternatively, if you use a 'secrets.yaml' file, you can add your details directly into your 'rest_command.yaml' file, like this:
 
 ```
-    X-Pvoutput-Apikey: <your api key>
-    X-Pvoutput-SystemId: <your system id>
+    X-Pvoutput-Apikey: "<your api key>"
+    X-Pvoutput-SystemId: "<your system id>"
 ```
 
 * Add a line to your 'configuration.yaml' that includes the file 'rest_command.yaml' created earlier:
