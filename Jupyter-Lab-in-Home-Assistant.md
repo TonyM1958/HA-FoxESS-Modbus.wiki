@@ -43,31 +43,34 @@ Packages are software libraries, ready built, that you can use within Jupyter La
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e4d91c3b-4a72-4c22-aa30-14724108da6a.jpg" width="800">
 <p>
 
-The third line in the first cell is:
+The second and third lines in the first cell are:
 
 ```
+import private as my
 import solcast as s
 ```
 
-This imports a Python library and allows you to call the functions provided. In this case, 'solcast' refers to the file 'solcast.py' that is in the same folder as the notebook. 'private' refers to the file 'private.py' that contains your settings for the Solcast web site. The line:
+These import Python files and allows you to call the functions provided. In this case, 'private' refers to the file 'private.py' that is in the same folder as the notebook and contains your settings for the Solcast web site. 'solcast' refers to the file 'solcast.py' that contains code for accessing the Solcast web site and downloading and processing forecast data. File names are case sensitive (this.py and THIS.py are different files).
+
+The line:
 
 ```
 s.solcast_settings(api_key=my.solcast_api_key, rids=my.rids, debug=1)
 ```
 
-Loads your Solcast api key and the rids for the solar arrays you created from your private.py file (my). Then:
+Uses these files to load your Solcast api key and the rids for the solar arrays. Then:
 
 ```
 f=s.Solcast()
 ```
 
-Create a solar forecast using your parameters and returns the results and save them in the local variable f.
+creates a 13 day solar estimate and forecast using your parameters and returns the results and saves them in the local variable f. Then:
 
 ```
 print(f)
 ```
 
-Prints the forecast (the text below the cell), and
+prints the forecast (the text below the cell), and
 
 ```
 f.plot_daily()
