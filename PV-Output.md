@@ -72,8 +72,8 @@ rest_command: !include rest_command.yaml
         {{ result }}
 ```
 * After adding this code block, go to Developer Tools and check your configuration. Try adding (or removing) 1 level of indentation to the whole code block if HA reports an error
-* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these
-* Go to Settings, Automations and CREATE a new AUTOMATION, click the three dots and select Edit in YAML and paste the following code, replacing the existing yaml:
+* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these. If you wish to disable a sensor, add X to the end of the name so data for that sensor is not uploaded
+* Go to Settings, Automations and CREATE a new AUTOMATION, click the three dots and select Edit in YAML and paste the following code, replacing the default yaml:
 
 ```
   alias: Upload pvoutput data every hour
@@ -84,8 +84,8 @@ rest_command: !include rest_command.yaml
   - service: rest_command.pvoutput_upload
   mode: single
 ```
-* Save the automation. Click the three dots and click Run. Click again and click Traces and check the Trace Timeline. It usually takes less than 1 second.
-* Go to your system on pvoutput.org and refresh the page to check if data was uploaded for today.
+* Save the automation. Click the three dots and click Run. Click again and click Traces and check the Trace Timeline. It usually takes less than 1 second to complete the upload
+* Go to pvoutput.org and refresh the page for your system to check if data was uploaded for today.
 
 
 ## Bulk Loading
