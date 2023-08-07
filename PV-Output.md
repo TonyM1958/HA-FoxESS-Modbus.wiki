@@ -16,7 +16,7 @@ To register:
 
 ## Teams
 
-If you upload your data, you can also add your output to the **Fox ESS Owners Group** to track and compare your generation against other members of the group. To set thus up:
+If you upload your data, you can also add your output to the **Fox ESS Owners Group** to track and compare your generation against other members of the group. To set this up:
 
 * Go to Settings, Register Systems, and click EDIT
 * Find Advanced Settings, Team Membership. Enter 'Fox ESS Owners Group' in the box and click Join
@@ -51,7 +51,7 @@ pvoutput_systemid: "<your system id>"
 rest_command: !include rest_command.yaml
 ```
 
-* Open 'template.yaml' and add a new template (or add to the 'template' section of your 'configuration.yaml' file):
+* Open 'template.yaml' and add a new template (or add under the 'template' / '- sensor' section of your 'configuration.yaml' file):
 
 ```
     # pvoutput.org upload using CSV format
@@ -71,9 +71,9 @@ rest_command: !include rest_command.yaml
         {% set result = dat + ',' + gen + ',' + exp + ',,,,,,,0,' + imp + ',0,0,' + con + ',,,,' %}
         {{ result }}
 ```
-
+* After adding this code block, go to Developer Tools and check your configuration. Try adding (or removing) 1 level of indentation to the whole code block if HA reports an error
 * Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these
-* Create a new automation with the following yaml:
+* Go to Settings, Automations and CREATE a new AUTOMATION, click the three dots and select Edit in YAML and paste the following code, replacing the existing yaml:
 
 ```
   alias: Upload pvoutput data every hour
@@ -84,7 +84,8 @@ rest_command: !include rest_command.yaml
   - service: rest_command.pvoutput_upload
   mode: single
 ```
-
+* Save the automation. Click the three dots and click Run. Click again and click Traces and check the Trace Timeline. It usually takes less than 1 second.
+* Go to your system on pvoutput.org and refresh the page to check if data was uploaded for today.
 
 
 ## Bulk Loading
