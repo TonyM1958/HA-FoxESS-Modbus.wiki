@@ -84,7 +84,7 @@ rest_command: !include rest_command.yaml
         {{ result }}
 ```
 
-* **Alternatively**, if you use 'configuration.yaml' for your templates, add the code underneath your 'template', '- sensor' section, like this:
+* **Alternatively**, if you use 'configuration.yaml' for your templates, add the code underneath your 'template', 'sensor' section, like this:
 
 ```
 template:
