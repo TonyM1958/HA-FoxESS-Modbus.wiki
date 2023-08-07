@@ -50,7 +50,7 @@ pvoutput_apikey: "<your api key>"
 pvoutput_systemid: "<your system id>"
 ```
 
-* Alternatively, if you use a 'secrets.yaml' file, you can add your details directly into your 'rest_command.yaml' file, like this:
+* **Alternatively**, if you use a 'secrets.yaml' file, you can add your details directly into your 'rest_command.yaml' file, like this:
 
 ```
     X-Pvoutput-Apikey: "<your api key>"
@@ -84,7 +84,7 @@ rest_command: !include rest_command.yaml
         {{ result }}
 ```
 
-* Alternatively, if you use 'configuration.yaml' for your templates, add the code underneath your 'template', '- sensor' section, like this:
+* **Alternatively**, if you use 'configuration.yaml' for your templates, add the code underneath your 'template', '- sensor' section, like this:
 
 ```
 template:
