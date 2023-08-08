@@ -66,13 +66,13 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Inv Bat Volt**: the DC battery voltage, measured by the inverter, in volts (V)
 + **Bat Volt**: the DC battery voltage, measured by the BMS, in volts (V)
 + **Inv Bat Current**: the DC current flowing from the battery, measured by inverter, in amps (A)
-+ **Bat Current**: the DC current flowing from the battery, measured by the BMS, in volts (V)
++ **Bat Current**: the DC current flowing from the battery, measured by the BMS, in amps (A)
 + **Inv Bat Power**: the power being drawn from the battery by the inverter, in kilowatts (kW). Negative when the battery is being charged
 + **Charge Power**: power used to charge the battery, in kilowatts (kW). This tracks Inv Bat Power when it is negative.
 + **Discharge Power**: power taken from the batter,y in kilowatts (kW). This tracks Inv Bat Power when it is positive.
 
 ### Temperatures
 + **Ambient Temperature**: the temperature inside the inverter, also known as Inner Temperature, in degrees C
-+ **Inv Temperature**: the temperature of the vanes on the back of the inverter, in degress C
++ **Inv Temperature**: the temperature of the vanes on the back of the inverter, in degrees C
 + **Bat Temperature**: the temperature of the BMS, also known as BMS temperature, in degrees C
 + **Boost Temperature, DSP Temperature, Charge Temperature**: usually zero, not used for single phase inverters but may be available on some higher power 3 phase inverters
