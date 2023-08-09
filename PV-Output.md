@@ -27,8 +27,9 @@ If you upload your data, you can also add your output to the **Fox ESS Owners Gr
 * Find Advanced Settings, Team Membership. Enter 'Fox ESS Owners Group' in the box and click Join
 * View the team here: https://pvoutput.org/listteam.jsp?tid=1705
 
+Here's what the map looked like on 9th August 2023 - be intersting to see how far away some of our members are!
 <p>
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/6fcb62c3-1420-4746-85a9-ab585a7e53db.jpg> width="800">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8fded4af-30a3-436f-b44c-d54ff4c46d46.jpg> width="800">
 <p>
 
 ## Daily Updates
