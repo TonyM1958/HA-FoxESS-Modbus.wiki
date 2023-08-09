@@ -121,7 +121,9 @@ template:
   - service: rest_command.pvoutput_upload
   mode: single
 ```
-* Save the automation. Click the three dots and click Run. Click again and click Traces and check the Trace Timeline. It usually takes less than 1 second to complete the upload
+* Save the automation
+* Go to Developer Tools and CHECK CONFIGURAITON and fix any problems. When everything is OK, Restart HA and wait it to do it's thing
+* Go to Settings, Automations and find your pvoutput upload automation. Click the three dots and click Run. Click again and click Traces and check the Trace Timeline. It usually takes less than 1 second to complete the upload
 * Go to pvoutput.org and refresh the page for your system to check if data was uploaded for today.
 
 
