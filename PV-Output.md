@@ -9,13 +9,15 @@ You can also compare performance with others near you and contribute to regional
 
 To register:
 * Go to [pvoutput.org](https://pvoutput.org) and click register to create an account
-* Create a system that describes your PV system
+* Create a system that describes your PV system. 
 * Under Settings, API, enable API access
 * Click the New Key button to create an API key. Take a copy of the API key
 * Under Registed Systems, take a copy of the System ID
 * Don't forget to save your changes
 
-**Tip**: the map identifies your location but you can move your pin anywhere in the area if you don't want your exact location to be revealed.
+**Tips**:
++ It's helpful to name your system so it's (loosely) related to your facebook presence so we tell who's who. You can change the name by clicking Edit in Settings, Registered Systems
++ The map identifies your location but you can click Edit Location and move your pin anywhere in the area if you don't want your exact location to be revealed
 
 ## Teams
 
