@@ -56,7 +56,7 @@ pvoutput_apikey: "<your api key>"
 pvoutput_systemid: "<your system id>"
 ```
 
-* **Alternatively**, if you don't have a 'secrets.yaml' file, you can add your details directly to 'rest_command.yaml' on these lines:
+* **Alternatively**, if you don't have a 'secrets.yaml' file, you can add your details directly into 'rest_command.yaml' on these lines:
 
 ```
     X-Pvoutput-Apikey: "<your api key>"
