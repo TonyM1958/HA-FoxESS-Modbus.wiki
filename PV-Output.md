@@ -7,7 +7,7 @@ You can also compare performance with others near you and contribute to regional
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/eb8a4d06-d869-44d9-9b68-45a1bb9431c5.jpg" width="640">
 <p>
 
-To register:
+**To register**:
 * Go to [pvoutput.org](https://pvoutput.org) and click register to create an account
 * Create a system that describes your PV system. 
 * Under Settings, API, enable API access
