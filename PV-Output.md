@@ -16,8 +16,8 @@ To register:
 * Don't forget to save your changes
 
 **Tips**:
-+ It's helpful to name your system so it's (loosely) related to your facebook presence so we tell who's who. You can change the name by clicking Edit in Settings, Registered Systems
-+ The map identifies your location but you can click Edit Location and move your pin anywhere in the area if you don't want your exact location to be revealed
++ It's helpful to name your system so it's (loosely) related to your facebook presence so we can tell who's who in any chats. You can change the name by clicking Edit in Settings, Registered Systems
++ The map identifies your location but you can click Edit Location and move your pin if you don't want your exact location to be revealed
 
 ## Teams
 
