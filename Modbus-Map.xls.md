@@ -4,7 +4,7 @@ Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
 Changes log (reverse chronological order):
 
-13/08/2023: Update to H3 registers after testing with Cosmico89 (thanks)
+13/08/2023: Update to H3 registers after testing with Cosmico89 (thanks)<br>
 11/07/2023: added HV BMS v1 decode info<br>
 21/06/2023: align unique id with foxess_modbus<br>
 02/06/2023: updated with AIO-H1-2023 registers - tbc<br>
