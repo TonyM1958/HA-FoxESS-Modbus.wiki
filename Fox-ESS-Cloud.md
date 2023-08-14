@@ -76,3 +76,8 @@ While the majority of inverters have 2 PV inputs, some have up to 4 string input
 + **Inv Temperature**: the temperature of the vanes on the back of the inverter, in degrees C
 + **Bat Temperature**: the temperature of the BMS, also known as BMS temperature, in degrees C
 + **Boost Temperature, DSP Temperature, Charge Temperature**: usually zero, not used for single phase inverters but may be available on some higher power 3 phase inverters
+
+
+## Getting data from the cloud
+
+If you are familiar with programming tools, such as Python and Jupyter Lab, you can directly access and manipulate data in the Fox Cloud using the sample code provided [here](https://github.com/TonyM1958/FoxESS-Cloud)
