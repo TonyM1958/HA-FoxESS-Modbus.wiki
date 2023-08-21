@@ -53,9 +53,9 @@ _Note: the previous 'Enable Force Charge' switch has been removed from the batte
 There is no option to force discharge your batteries using Fox ESS inverters. The inverter will however discharge your batteries when exporting if you are export limited and operating in Feed In First work mode. See [Exporting Solar](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Exporting-Solar) for more information on work modes.
 
 ## Maximum State of Charge (Max Soc)
-This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumum state of charge when the batteries are being force charged. Normally, this is set to 100% so that, when you force charge, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer.
+This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumum state of charge when the batteries are being charged from grid. Normally, this is set to 100% so that, when you charge from grid, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer, leaving space to top your battery to 100% from solar.
 
-_Note: lowering this value from 100% allows the batteries to discharge down to Max SoC, even when force charge is enabled. In order to hold the batteries at Max Soc over a time period, set force charge from grid._
+_Note: it seems that lowering this value from 100% allows the batteries to discharge down to Max SoC when force charge is enabled. In order to hold the batteries at Max Soc over a time period, set charge from grid._
 
 ## Charge Current
 By default, the battery charge current will be set to allow the inverter to deliver it's maximum power output when charging the batteries. For example, with a 6kW inverter and 4 x HV2600 with a nominal battery voltage of 52v, the overall battery voltage is 208v and the charge current is around 28A (208v x 28A = 5.8kW). With around 8.3 kWh usable battery capacity, the charge time at 5.8kW is around 90 minutes.
