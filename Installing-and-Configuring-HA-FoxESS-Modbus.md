@@ -64,12 +64,12 @@ You will need to be able to run a terminal session, view files and edit them in 
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your file
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/2fdfee48-520d-44f3-bcae-5c226c742da1)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/2f7d9523-c972-46c5-a302-68416ea1f0b0)
 
 
 * Open 'template.yaml'
-* Find the sensor 'Install Date' and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used with how old your batteries are
-* Find the sensor 'Battery Specification' - this works out your default battery capacity. Set the variable c to the capacity of one battery in kWh (HV2500 = 2.45, HV2600 = 2.56, ECS2900 = 2.88, ECS4100 = 4.03, ECS4800 = 4.74). The variable n is set to the number of batteries: if you are connected via RS485, this is loaded automatically; if you are using a LAN connection, change the default value to the number of batteries you have. The result is the total capacity for your battery configuration.
+* Find the sensor named "Install Date" and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
+* Find the sensor named "Battery Size" and update the number with the size of your battery. The sizes to use for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
 * Save your file
 
 
