@@ -64,12 +64,13 @@ You will need to be able to run a terminal session, view files and edit them in 
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your file
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/2f7d9523-c972-46c5-a302-68416ea1f0b0)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/cccdb6d6-5090-4e9c-b11c-9a2adb17c91a)
 
 
 * Open 'template.yaml'
 * Find the sensor named "Install Date" and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
 * Find the sensor named "Battery Size" and update the number with the size of your battery. The sizes to use for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
+* Optionally, you can configure CT2_handling by the integration, if you have a second inverter and CT2 is used. For most installations, keep the default settings
 * Save your file
 
 
