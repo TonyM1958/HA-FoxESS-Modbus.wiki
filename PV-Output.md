@@ -38,6 +38,8 @@ Once you are setup in PV Output, you can upload historic data to PV Output using
 
 You can generate upload data from your Fox ESS Cloud using the [instructions here](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Running-in-Google-Colaboratory). This uses Google Colaboratory to run some simple scripts. All you need is a Google account and access to Google Drive.
 
+You can also use the scripts provided to manually upload your data each day if you wish.
+
 ## Daily Updates using Home Assistant
 If you have Home Assistant, you can configure it to automatically upload generation and consumption data to pvoutput.org.
 
