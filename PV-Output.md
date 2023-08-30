@@ -36,10 +36,12 @@ Here's what the map looked like on 9th August 2023 - be intersting to see how fa
 
 Once you are setup in PV Output, you can upload historic data to PV Output using a CSV / tab delimited data format [via this page](https://pvoutput.org/load.jsp). 
 
-You can generate upload data from your Fox ESS Cloud using the instructiosn [here](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Running-in-Google-Colaboratory). This describes how to run some simple code using Google Colaboratory, which is available to anyone with a Google account and access to Google Drive.
+You can generate upload data from your Fox ESS Cloud using the [instructions here](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Running-in-Google-Colaboratory). This uses Google Colaboratory to run some simple scripts. All you need is a Google account and access to Google Drive.
 
 ## Daily Updates using Home Assistant
-You can configure Home Assistant to automatically upload generation and consumption data to pvoutput.org. To do this:
+If you have Home Assistant, you can configure it to automatically upload generation and consumption data to pvoutput.org.
+
+To do this:
 
 * **Before starting**, take a back of your 'configuration.yaml' file so you can restore it if things go wrong and read through this section to familiarise yourself with the changes you will be making. When you are ready...
 * Create a file called 'rest_command.yaml' in your CONFIG folder containing the following text:
