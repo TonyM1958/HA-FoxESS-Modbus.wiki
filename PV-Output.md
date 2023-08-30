@@ -32,7 +32,7 @@ Here's what the map looked like on 9th August 2023 - be intersting to see how fa
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8fded4af-30a3-436f-b44c-d54ff4c46d46.jpg> width="800">
 <p>
 
-## Daily Updates
+## Daily Updates using Home Assistant
 You can configure Home Assistant to automatically upload generation and consumption data to pvoutput.org. To do this:
 
 * **Before starting**, take a back of your 'configuration.yaml' file so you can restore it if things go wrong and read through this section to familiarise yourself with the changes you will be making. When you are ready...
@@ -132,10 +132,11 @@ template:
 
 ## Bulk Loading
 
-You can generate bulk historic data for upload to pvoutput using a CSV / tab delimited data format. It is recommended that you upload the following:
+You can upload historic data to PV Output using a CSV / tab delimited data format. It is recommended that you upload the following:
 
 + Daily Generated (PV) energy in kWh
 + Daily Export (Feed In) energy kWh
 + Daily Consumption (Load or house) energy in kWh
 + Daily Import (Grid Consumption) energy in kWh
 
+For example, [this page](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Running-in-Google-Colaboratory) describes how to generate upload data from your Fox ESS Cloud data for upload to PV Output using Google Colaboratory.
