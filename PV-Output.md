@@ -40,6 +40,17 @@ You can generate upload data from your Fox ESS Cloud using the [instructions her
 
 You can also use the scripts provided to manually upload your data each day if you wish.
 
+After uploading data, you may find that your statistics on the team page don't update automatically and your output looks like this:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/4353e273-f13e-4610-ac2e-1b6b477143a6)
+
+This is becasue PV Output does not automatically re-calculate when you loads your history. You can manually recalculate by:
++ Going to 'Your Outputs'
++ Go to the last page of your data
++ Go to the last entry on that page and click 'Edit'
++ Click 'Save' and keep clicking 'Save' until you reach today's date
++ Click on 'Your Outputs' to exit edit mode.
+
 ## Daily Updates using Home Assistant
 If you have Home Assistant, you can configure it to automatically upload generation and consumption data to pvoutput.org.
 
