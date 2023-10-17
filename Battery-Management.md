@@ -24,7 +24,7 @@ The inverse of State of Charge, State of Discharge (SoD) is also calculated. Thi
 ## BMS kWh Remaining (Residual)
 When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
 
-In the Fox cloud data and Energy Stats app, the same value is called Residual.
+In the Fox cloud data and Energy Stats app, the same value is called Residual. In Energy Stats, tap the battery SoC % to see the battery residual kWh.
 
 ## Minimum State of Change (Min Soc)
 Normally set to 10%.
