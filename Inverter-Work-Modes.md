@@ -67,6 +67,38 @@ The settings referred to here do not appear in the current inverter settings. Th
 
 There is one significant assumption here - that the inverter is capable of supplying the peak house load - however, this might not be the case and if the inverter output power is exceeded, power will be drawn from the grid regardless. Nevertheless, it would be beneficial for the grid if peak power demands were removed and replaced with a lower, more consistent, power demand. The problem is, today, electricity tariffs do not encourage this.
 
+## Force Charge Work Mode
+This work mode can only be set as part of a strategy period (see below) and does the same thing as setting Charge From Grid in the battery settings, charging the battery from the grid using your max inverter power or max charge current and charging up to your Max SoC setting.
+
+There is no way to set the previous 'Force Charge' mode (where the batteries do not discharge) using strategy periods. Instead, set up a period where the work mode is Backup.
+
+Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.68.
+
+## Force Discharge
+This work mode can only be set as part of a strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
++ fdSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
++fdPwr: is the output power level to be delivered, including your house load and grid export.
+
+Force Discharge work mode is available on H1/AC1 inverters from Master firmware v1.70.
+
+## Schedules and Strategy Periods
+Strategy periods and schedules are supported on H1/AC1 inverters from Master firmware 1.68. These allow you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
+
+Strategy periods can be enabled / disabled as a block. They cannot be enabled / disabled individually. In fact, when strategy periods are enabled on the inverter, you cannot manually make changes to the battery settings or work mode through the Fox app or the inverter front panel.
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/46d92267-db40-4410-bad1-a3c10f188859)
+
+To build strategy periods using foxesscloud.com, add the periods you require and then Enable them so they are saved to your inverter. If you navigate away from the page without enabling, the periods will be lost. When you disable the strategy periods, they are removed.
+
+If you want to be able to set or edit the times, go to the tab 'Template Preset' and click '+ newly added', give your template a name and comment that describes what it does. You can then add strategy periods and electricity price periods
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7a18250c-e5b6-47be-ac2b-808f4eb6225a)
+
+To activate a template, go to the tab 'Template', select your template and Enable it:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/705ef202-51ad-435d-812b-e7e9212c06d9)
+
+
 
 ## Using automation to change work modes
 
