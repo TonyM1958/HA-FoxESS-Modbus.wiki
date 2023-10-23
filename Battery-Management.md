@@ -49,8 +49,8 @@ If 'Enable Charge from Grid' is off in the battery settings, and you set a time 
 
 _Note: the previous 'Enable Force Charge' switch has been removed from the battery settings by Fox ESS. This switch never existed in the inveter settings which just have the start and end times. When 'Enable Force Charge' was off in the app, the start and end times were set to zero._
 
-## Force Discharge
-There is no option to force discharge your batteries using Fox ESS inverters. The inverter will however discharge your batteries when exporting if you are export limited and operating in Feed In First work mode. See [Exporting Solar](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Exporting-Solar) for more information on work modes.
+## Force Charge / Force Discharge Work Modes
+With H1 inverter firmware v.170, there are now options to schedule work modes that provide another way to charge and discharge your batteries. See [Inverter Work Modes](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes) for more information.
 
 ## Maximum State of Charge (Max Soc)
 This setting can be made via the inverter front panel. More correctly, it probably should be called Max Soc On Grid, as this sets the maxiumum state of charge when the batteries are being charged from grid. Normally, this is set to 100% so that, when you charge from grid, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer, leaving space to top your battery to 100% from solar.
