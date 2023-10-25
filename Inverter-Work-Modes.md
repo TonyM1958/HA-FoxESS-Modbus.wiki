@@ -94,7 +94,7 @@ If you want to be able to set or edit the times, go to the tab 'Template Preset'
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7a18250c-e5b6-47be-ac2b-808f4eb6225a)
 
-Note that start and end times are inclusive: if you set an end time of 19:00, the period will end at 19:00:59. If you want the period to end at 19:00, set the end time to 18:59.
+Note that start and end times are inclusive: if you set an end time of 19:00, the period will end at 19:00:59. If you want the period to end at exactly 19:00, set the end time to 18:59.
 
 To activate a template, go to the tab 'Template', select your template and Enable it:
 
