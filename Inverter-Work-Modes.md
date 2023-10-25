@@ -81,6 +81,8 @@ This work mode can only be set as part of a strategy period (see below). This mo
 
 Force Discharge work mode is available on H1/AC1 inverters from Master firmware v1.70.
 
+Before using Force Discharge, assuming you want to export to the grid, make sure you disable any solar diverters, such as water heaters or EV chargers that consume excess solar. If you don't, they will draw power to consume your power and reduced your export to zero.
+
 ## Schedules and Strategy Periods
 Strategy periods and schedules are supported on H1/AC1 inverters from Master firmware 1.68. These allow you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
 
