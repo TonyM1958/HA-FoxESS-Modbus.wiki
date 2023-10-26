@@ -104,6 +104,24 @@ To activate a template, go to the tab 'Template', select your template and Enabl
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/705ef202-51ad-435d-812b-e7e9212c06d9)
 
+## A strategy to exploit Octopus Flux?
+
+Given Force Discharge and the ability to set strategy periods - can I use this to exploit Octopus Flux?
+
+My battery capacity is 14.2kWh and my daily use is around 14kWh, with 7.6kWh of this being consumed between 4pm and 2am each day. Solar yield will vary, but for the winter, I'm assuming an average of around 7kWh per day.
+
+Let assume I charge my battery from the grid each night between 2am and 5am and that I've used all the energy by 2am. So, I add 90% to my battery less the inverter and battery losses at around 95% efficiency. This consumes 13.5 kWh from the grid plus around 1kWh for my house running, at 16.51p/kWh, costing me £2.40 inc VAT (ignoring the standing charge as I have to pay that anyway).
+
+I consume energy from the battery through the day, topping up with solar if it's available - hopefully leaving me with 100% or 14.2kWh in the battery at 4pm. I need to keep 7.6kWh plus min soc of 10% to get through the night - that equates to a fdSoc of 64% - so with 100% at 4pm, I can send 36% or 5.1kWh back to the grid between 4pm and 7pm at 27.51p/kWh. So, I get £1.40 back, reducing my bill from £2.40 to £1 per day.
+
+With greater solar yield in the summer, I'd make more as any excess, once the battery is full would be exported at 16.51p/kwh, potentially offsetting my complete bill and putting me in profit for the year.
+
+There are other changes I could make, with experience, to optimise the setup: first one is to reduce Max Soc on the inverter so I don't fill the battery from the grid but leave space for solar to top this up - this would be a benefit when I thought my solar yield was going to be more than 7kWh.
+
+The second, more contentious one, would be to set an export limit on the inverter. If I want to export 5kWh over 4 hours, I could set an export limit of 1500W with fdPwr set around 4000W. This means I would export 1.5kW consistently and variations in my house load would mostly be made up by the inveter. The lower power drain on the battery reduces the thermal losses. While this would probably work OK for winter, I'd increase the export limit with higher solar yields in the summer so I can take better advantage of over production when my battery is full earlier in the day. Might be nice if I could change the export limit as part of a strategy period...
+
+Thirdly, I can limit the charge rate to reduce the inverter and battery losses during charging. My battery gives me 320v and I want to add 12.7kWh over 3 hours. 4.3kW at 320v gives me a max charge current of around 14A. Better still if I could set fdPwr when charging from the grid to control the charge power, like I can control the discharge power...
+
 
 
 ## Using automation to change work modes
