@@ -76,8 +76,8 @@ Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.
 
 ## Force Discharge
 This work mode can only be set as part of a strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
-+ fdSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
-+fdPwr: is the output power level to be delivered, including your house load and grid export.
++ FDSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
++ FDPwr: is the output power level to be delivered, including your house load and grid export.
 
 Force Discharge work mode is available on H1/AC1 inverters from Master firmware v1.70.
 
@@ -88,9 +88,11 @@ Strategy periods and schedules are supported on H1/AC1 inverters from Master fir
 
 Strategy periods can be enabled / disabled as a block. They cannot be enabled / disabled individually. In fact, when strategy periods are enabled on the inverter, you cannot manually make changes to the battery settings or work mode through the Fox app or the inverter front panel.
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/46d92267-db40-4410-bad1-a3c10f188859)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8)
 
 To build strategy periods using foxesscloud.com, add the periods you require and then Enable them so they are saved to your inverter. If you navigate away from the page without enabling, the periods will be lost. When you disable the strategy periods, they are removed.
+
+For all times / periods, you must set a value for FDSoc and FDPwr, even though these are not used. Use FDSoc = 10 and FDPwr = 0 as defaults. 
 
 If you want to be able to set or edit the times, go to the tab 'Template Preset' and click '+ newly added', give your template a name and comment that describes what it does. You can then add strategy periods and electricity price periods
 
