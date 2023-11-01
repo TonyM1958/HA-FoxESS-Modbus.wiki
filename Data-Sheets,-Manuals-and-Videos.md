@@ -36,7 +36,6 @@ Energy Cube 2800/2900/4100/4300H/4800:
 + [ECS-2800 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230572/EN-ECS-2800-Battery-Datasheet-V1.5-9.27.pdf)
 + [ECS-2900 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552263/ECS-2900-Battery-Datasheet-3.22.pdf)
 + [ECS-4100 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552259/ECS-4100-Battery-Datasheet-3.22.pdf)
-+ [ECS-2900/ECS-4100 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552251/User-Manual_ECS2900-ECS4100-Energy-Cube.pdf)
 + [ECS-4300H Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230521/EN-ECS4300H-Datasheet-V1.6-9.27.pdf)
 + [ECS-4800 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230526/EN-ECS4800-Datasheet-V1.8-10.20.pdf)
 + [ECS User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230546/EN-ECS.FOX-Manual-V1.0.0.pdf)
