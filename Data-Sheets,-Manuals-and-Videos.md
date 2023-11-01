@@ -28,16 +28,19 @@ HV2600:
 + [Fox ESS HV2600 Battery Datasheet.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365205/HV2600-Battery-Datasheet-3.23.pdf)
 + [Fox ESS HV2600 Battery Manual.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365129/Fox.HV2600.Battery.Manual.pdf)
 
-Mira HV25
+Mira HV25:
 + [Mira HV25 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552216/mira-hv25-datasheet.pdf)
 + [Mira HV25 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552226/10-203-00254-02-Mira-HV25-User-manual.pdf)
 
-Energy Cube 2900/4100
+Energy Cube 2900/4100:
 + [ECS-2900 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552263/ECS-2900-Battery-Datasheet-3.22.pdf)
 + [ECS-4100 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552259/ECS-4100-Battery-Datasheet-3.22.pdf)
 + [ECS-2900/ECS-4100 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552251/User-Manual_ECS2900-ECS4100-Energy-Cube.pdf)
++ [ECS-4300H Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230521/EN-ECS4300H-Datasheet-V1.6-9.27.pdf)
++ [ECS-4800 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230526/EN-ECS4800-Datasheet-V1.8-10.20.pdf)
++ [ECS User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230546/EN-ECS.FOX-Manual-V1.0.0.pdf)
 
-## Warranty Policy
+Warranty Policy:
 + [Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230492/BATTERY.WARRANTY.UK.-V2.8.pdf)
 
 ## Data Logger / App
