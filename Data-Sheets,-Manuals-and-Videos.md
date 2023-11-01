@@ -37,6 +37,9 @@ Energy Cube 2900/4100
 + [ECS-4100 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552259/ECS-4100-Battery-Datasheet-3.22.pdf)
 + [ECS-2900/ECS-4100 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552251/User-Manual_ECS2900-ECS4100-Energy-Cube.pdf)
 
+## Warranty Policy
++ [Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230492/BATTERY.WARRANTY.UK.-V2.8.pdf)
+
 ## Data Logger / App
 + [Installation Guide](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579737/WIFI.pdf)
 + [User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579738/WIFI-User-Manual.pdf)
