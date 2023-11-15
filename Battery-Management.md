@@ -92,6 +92,11 @@ Cell temperature is critical to battery performance and capacity. The BMS monito
 
 The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures.
 
+When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart:
+
+![charge rates](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/675328fc-0548-4312-b730-882beb42c11a)
+
+
 ## Battery Life
 Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out how many cycles are being consumed from this. This integration uses this data to calculate 2 properties:
 
