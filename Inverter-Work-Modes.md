@@ -102,6 +102,14 @@ To activate a template, go to the tab 'Template', select your template and Enabl
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/705ef202-51ad-435d-812b-e7e9212c06d9)
 
+## A strategy for Saving Sessions
+
+Demand Flexibility encourages load shifting to help with peak shaving during periods of high demand. This example strategy can be used to achieve this:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/33d31399-7938-4ba0-972a-16bf0aed36e9)
+
+This charges the battery at standard rate between 2.30 pm and 3.30pm. As my inverter is configured with a max charge current, the charge power is 5.18kW and I expect to add around 5kWh of charge to my battery. Then between 5.30pm and 6.30 pm, the battery discharges back to the grid at 5kW, giving a battery discharge of 5.15kWh. My house consumes around 2kWh during this time, so my net export is expected to be around 3kWh. 
+
 ## A strategy to exploit Octopus Flux?
 
 Given Force Discharge and the ability to set strategy periods - can I use this to exploit Octopus Flux?
