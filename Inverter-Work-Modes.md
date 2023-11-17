@@ -68,11 +68,11 @@ The settings referred to here do not appear in the current inverter settings. Th
 There is one significant assumption here - that the inverter is capable of supplying the peak house load - however, this might not be the case and if the inverter output power is exceeded, power will be drawn from the grid regardless. Nevertheless, it would be beneficial for the grid if peak power demands were removed and replaced with a lower, more consistent, power demand. The problem is, today, electricity tariffs do not encourage this.
 
 ## Force Charge Work Mode
-This work mode can only be set as part of a strategy period (see below) and does the same thing as setting Charge From Grid in the battery settings, charging the battery from the grid using your max inverter power or max charge current and charging up to your Max SoC setting.
+This work mode can only be set as part of a strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
 
-There is no way to set the previous 'Force Charge' mode (where the batteries do not discharge) using strategy periods. Instead, set up a period where the work mode is Backup.
+There is no way to set 'Force Charge' (where the batteries do not discharge) using strategy periods. Instead, set a period where the work mode is Backup if you need to preserve the battery charge.
 
-Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.68.
+Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.68. When setting this mode, you also need to set values for fdPwr and FdSoC, even those these values do not appear to do anything. The default values are fdPwr=0 and fdSoC=10.
 
 ## Force Discharge
 This work mode can only be set as part of a strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
