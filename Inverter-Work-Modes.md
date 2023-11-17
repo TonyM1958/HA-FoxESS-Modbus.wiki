@@ -106,11 +106,11 @@ To activate a template, go to the tab 'Template', select your template and Enabl
 
 Demand Flexibility encourages load shifting to help with peak shaving during periods of high demand. This example strategy can be used to achieve this:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/33d31399-7938-4ba0-972a-16bf0aed36e9)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/edb12f5e-c384-4999-aa99-b123117e0349)
 
 This charges the battery at standard rate between 2.30 pm and 3.30pm. As my inverter is configured with a max charge current, the charge power is 5.18kW and I expect to add around 5kWh of charge to my battery. Then between 5.30pm and 6.30 pm, the battery discharges back to the grid at 5kW, giving a battery discharge of 5.15kWh. My house consumes around 2kWh during this time, so my net export is expected to be around 3kWh. 
 
-## A strategy to exploit Octopus Flux?
+## A strategy for Octopus Flux
 
 Given Force Discharge and the ability to set strategy periods - can I use this to exploit Octopus Flux?
 
@@ -127,8 +127,6 @@ There are other changes I could make, with experience, to optimise the setup: fi
 The second, more contentious one, would be to set an export limit on the inverter. If I want to export 5kWh over 4 hours, I could set an export limit of 1500W with fdPwr set around 4000W. This means I would export 1.5kW consistently and variations in my house load would mostly be made up by the inveter. The lower power drain on the battery reduces the thermal losses. While this would probably work OK for winter, I'd increase the export limit with higher solar yields in the summer so I can take better advantage of over production when my battery is full earlier in the day. Might be nice if I could change the export limit as part of a strategy period...
 
 Thirdly, I can limit the charge rate to reduce the inverter and battery losses during charging. My battery gives me 320v and I want to add 12.7kWh over 3 hours. 4.3kW at 320v gives me a max charge current of around 14A. Better still if I could set fcPwr when charging from the grid to control the charge power and set fcSoc to control Max Soc , like I can control the discharge power and Soc...
-
-
 
 ## Using automation to change work modes
 
