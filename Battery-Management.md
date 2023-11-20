@@ -103,6 +103,7 @@ Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of
 
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
++ **Battery Warranty Remaining:** this is calculated using the battery energy throughput to date and the energy allowance given in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13417664/BATTERY.WARRANTY.UK.-V2.8.pdf)
 
 The reduction in battery capacity with age can be monitored and used to calcualte:
 
