@@ -41,7 +41,7 @@ Energy Cube 2800/2900/4100/4300H/4800:
 + [ECS User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230546/EN-ECS.FOX-Manual-V1.0.0.pdf)
 
 Warranty Policy:
-+ [Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13230492/BATTERY.WARRANTY.UK.-V2.8.pdf)
++ [Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13417664/BATTERY.WARRANTY.UK.-V2.8.pdf)
 
 ## Data Logger / App
 + [Installation Guide](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579737/WIFI.pdf)
