@@ -19,6 +19,30 @@ More detail on the configuration, type of loads and switching that is required a
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7">
 
 
+## EPS Wiring (internal bypass mode)
+
+Fox provides 2 diagrams detailing how to wire the inverter for EPS when using the internal bypass mode:
+
+<br>
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/877c011e-5284-4ed8-b8c5-6124b1f1233b">
+<br>
+
+Alternatively:
+
+<br>
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e16b7555-0199-4d00-b710-4d50f60293cb">
+<br>
+
+The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
+
+In the UK, it is illegal to connect an off-grid power supply to any of the incoming grid connections - this is to avoid the potential for electric shock when engineers are working on the incoming cable and are expecting it will not be made live by the consumer. This includes not connecting EPS N to grid E when operating off-line. To achieve this, the following are required:
+
++ a local earthing rod to ensure the local E remains at ground potential in all normal and fault conditions
++ a contactor (energised from the grid supply) that disconnects the incoming grid E from local E when the inverter is operating off-grid
++ a contactor (energised from the grid supply) that links EPS N to local E when the inverter is operating off-grid
+
+Local regulations and established working practices must be followed at all times.
+
 ## EPS Configuration
 Inverter settings that configure EPS include:
 + Enable / Disable: determines if the EPS output is active
