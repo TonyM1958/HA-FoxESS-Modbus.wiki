@@ -2,7 +2,7 @@
 
 A typical solar panel electrical specification might look like this:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/36833ff3-62da-4790-aa35-d0dc37cf4841)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/36833ff3-62da-4790-aa35-d0dc37cf4841">
 
 The parameters are:
 
@@ -15,7 +15,7 @@ The parameters are:
 
 The characteristics show how the parameters vary with the level of light and temperature:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8509cb29-ddca-4253-bca8-a387df6774ef)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8509cb29-ddca-4253-bca8-a387df6774ef">
 
 Parameters are usually provided for 2 conditions: Standard Test Conditions (STC, normally 1000w/m2 and 25c) and nominal operating cell temperature (NOCT, typically 800w/m2 and 20c).
 
@@ -32,7 +32,7 @@ Optimisers help to reduce the effect of shadows crossing across panels. When any
 
 An optimiser, such as Tigo TS4-A-O, sits in-line with the string and solar panel and detects when the panel is being shaded and bypasses the panels. This allows other panels in the string to generate more power.
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0427e611-c8aa-4719-970c-fdd87b9ab840)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0427e611-c8aa-4719-970c-fdd87b9ab840">
 
 
 ## Do I need optimisers?
