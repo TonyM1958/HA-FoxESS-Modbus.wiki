@@ -5,7 +5,7 @@ The [Fox ESS Cloud](https://foxesscloud.com) web site provides access to the his
 
 The web site displays the Inverter Details page:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/750a7738-89a5-4ce8-a90d-6a55a2b3c9c9)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/750a7738-89a5-4ce8-a90d-6a55a2b3c9c9">
 
 This includes:
 + Device Status
@@ -16,7 +16,7 @@ This includes:
 
 The search window allows you to select inverter parameter values and view the history:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5659e6f3-da9c-451e-b1d1-9ca5c3086600)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/5659e6f3-da9c-451e-b1d1-9ca5c3086600">
 
 ## Search Parameters
 
