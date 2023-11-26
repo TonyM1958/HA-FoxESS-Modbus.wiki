@@ -42,7 +42,7 @@ You can also use the scripts provided to manually upload your data each day if y
 
 After uploading data, you may find that your statistics on the team page don't update automatically and your output looks like this:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/4353e273-f13e-4610-ac2e-1b6b477143a6)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/4353e273-f13e-4610-ac2e-1b6b477143a6">
 
 This is becasue PV Output does not automatically re-calculate when you load your history. You can manually recalculate by:
 + Going to 'Your Outputs'
