@@ -39,7 +39,7 @@ In the UK, it is illegal to connect an off-grid power supply to any of the incom
 + a contactor (energised from the grid supply) that disconnects the incoming grid E from local E when the inverter is operating off-grid
 + a contactor (energised from the grid supply) that links EPS N to local E when the inverter is operating off-grid
 
-Local regulations and established working practices must be followed at all times.
+Local regulations and established working practices must be followed at all times. Class 2 EPS installations should not be undertaken as a DIY job.
 
 ## EPS Configuration
 Inverter settings that configure EPS include:
