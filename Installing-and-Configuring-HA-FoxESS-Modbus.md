@@ -7,7 +7,7 @@ If you are migrating between integrations, [read this first](https://github.com/
 You will need to be able to run a terminal session, view files and edit them in HA. Various add-ons are available to do this. If you haven't installed something already, Studio Code Server can do the job and that's what is used for the example screen shots here.
 
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fcfad348-839b-413a-b8be-ba1bf08d59f0)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fcfad348-839b-413a-b8be-ba1bf08d59f0">
 
 * Go to Settings, Add-ons in Home Assistant
 * Click on ADD-ON STORE and search for Studio Code Server.
@@ -16,8 +16,8 @@ You will need to be able to run a terminal session, view files and edit them in 
 * Click the icon in the side bar to open Studio Code Server 
 * If you want, click the Settings gear, select Themes, Colour Theme and chose a colour theme for Studio Code Server.
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7caed6fa-d276-4a59-9e7f-a05e2e5311f9)
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/bed21551-b2cc-4333-ab7f-87ed37787631)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7caed6fa-d276-4a59-9e7f-a05e2e5311f9">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/bed21551-b2cc-4333-ab7f-87ed37787631">
 
 ## Download HA-FoxESS-Modbus files
 
@@ -64,7 +64,7 @@ You will need to be able to run a terminal session, view files and edit them in 
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your file
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/cccdb6d6-5090-4e9c-b11c-9a2adb17c91a)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/cccdb6d6-5090-4e9c-b11c-9a2adb17c91a">
 
 
 * Open 'template.yaml'
