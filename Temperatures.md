@@ -1,4 +1,4 @@
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/93bae9ca-a315-40fd-b520-f1d33e5e36b8)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/93bae9ca-a315-40fd-b520-f1d33e5e36b8">
 
 Fox present a number of temperatures. It helps to understand what each of these may be showing:
 
