@@ -11,12 +11,12 @@ More detail on the configuration, type of loads and switching that is required a
 
 ### Internal Bypass mode:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c73b8444-8909-4455-bc7f-96c53a928f5b)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c73b8444-8909-4455-bc7f-96c53a928f5b">
 
 
 ### External Bypass mode:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7">
 
 
 ## EPS Configuration
