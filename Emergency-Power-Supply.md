@@ -25,13 +25,11 @@ Fox provides 2 diagrams detailing how to wire the inverter for EPS when using th
 
 <br>
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/877c011e-5284-4ed8-b8c5-6124b1f1233b">
-<br>
 
 Alternatively:
 
 <br>
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e16b7555-0199-4d00-b710-4d50f60293cb">
-<br>
 
 The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
 
