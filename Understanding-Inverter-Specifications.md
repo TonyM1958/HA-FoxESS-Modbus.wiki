@@ -75,6 +75,6 @@ Inverters can support a range of work modes. These are explained in more detail 
 ## Common Inverter Models
 The information below summarises the capabilities of a number of common 5 to 6 kW hybrid inverters, based on reviewing the data sheets available in JUne 2023:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0eb931e1-3085-4110-b8b7-c912a6e0922c)
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0eb931e1-3085-4110-b8b7-c912a6e0922c">
 
 Please refer to the latest data sheets for information on any inverters you are looking at.
