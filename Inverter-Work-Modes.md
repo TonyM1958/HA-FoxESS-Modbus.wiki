@@ -84,7 +84,7 @@ Strategy periods and schedules are supported on H1/AC1 inverters from Master fir
 
 Strategy periods can be enabled / disabled as a block. They cannot be enabled / disabled individually. In fact, when strategy periods are enabled on the inverter, you cannot manually make changes to the battery settings or work mode through the Fox app or the inverter front panel.
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8">
 
 To build strategy periods using foxesscloud.com, add the periods you require and then Enable them so they are saved to your inverter. If you navigate away from the page without enabling, the periods will be lost. When you disable the strategy periods, they are removed.
 
@@ -92,7 +92,7 @@ For all times / periods, you must set a value for FDSoc and FDPwr, even though t
 
 If you want to be able to set or edit the times, go to the tab 'Template Preset' and click '+ newly added', give your template a name and comment that describes what it does. You can then add strategy periods and electricity price periods
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7147c23e-8288-4285-9c54-e016106671d3">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/7147c23e-8288-4285-9c54-e016106671d3">
 
 Note that start and end times are inclusive: if you set an end time of 19:00, the period will end at 19:00:59. If you want the period to end at exactly 19:00, set the end time to 18:59.
 
@@ -100,13 +100,13 @@ When setting times, the end time must come after the start time, so you cannot s
 
 To activate a template, go to the tab 'Template', select your template and Enable it:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/705ef202-51ad-435d-812b-e7e9212c06d9">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/705ef202-51ad-435d-812b-e7e9212c06d9">
 
 ## A strategy for Saving Sessions
 
 Demand Flexibility encourages load shifting to help with peak shaving during periods of high demand. This example strategy can be used to achieve this:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/edb12f5e-c384-4999-aa99-b123117e0349">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/edb12f5e-c384-4999-aa99-b123117e0349">
 
 This charges the battery at standard rate between 2.30 pm and 3.30pm. As my inverter is configured with a max charge current, the charge power is 5.18kW and I expect to add around 5kWh of charge to my battery. Then between 5.30pm and 6.30 pm, the battery discharges back to the grid at 5kW, giving a battery discharge of 5.15kWh. My house consumes around 2kWh during this time, so my net export is expected to be around 3kWh. 
 
@@ -175,7 +175,7 @@ mode: single
 
 Click on an automation to change the time or add further conditions etc.
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a740f14b-2c3b-48a1-9e71-e9e127d63aca">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a740f14b-2c3b-48a1-9e71-e9e127d63aca">
 
 
 If you want to manually change work mode outside the set times, just go to Settings, Automations and click on the 3 dots and select Run.
