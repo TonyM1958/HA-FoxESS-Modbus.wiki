@@ -8,8 +8,9 @@ To create a copy of this dashboard:
 + OPEN the dashboard, set the slider to create an empty dashboard and take control
 + Click the 3 dots in the top right corner and select EDIT DASHBOARD
 + Click again and select Raw Configuration Editor
-+ Open the file [views.yaml](), copy all of the contents and paste this as the raw configuration.
-+ Click Save
++ Open the file [views.yaml](https://raw.githubusercontent.com/TonyM1958/HA-FoxESS-Modbus/main/custom_components/HA-FoxESS-Modbus/views.yaml), copy all of the contents (CTL-A, CTL-C) and paste this as the raw configuration (CTL-V).
++ Click SAVE
++ Click DONE
 
 
 ## Steps for building a dashboard
