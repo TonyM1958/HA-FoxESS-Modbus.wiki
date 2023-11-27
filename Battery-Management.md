@@ -136,6 +136,6 @@ With Soc around 97% (SoD = 3%), the cell voltages start to rise rapdily, cell im
 
 The BMS controls the current coming from the inverter, progressively reducing the charge current until this goes to zero:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8f381b62-e232-4ff7-b6c1-087e2a8c9cdb" width="800">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8f381b62-e232-4ff7-b6c1-087e2a8c9cdb" width="800">
 
 After reaching 100% SoC, the BMS draws a small current from the cells and cell imbalance reduces.
