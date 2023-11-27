@@ -96,7 +96,7 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 
 * You can now add entities into your dashboard(s) so you can monitor your inverter in real time
 * By default, power sensors are updated every 10 seconds, voltage and current every minute and other sensors every 5 minutes. You can change these settings in your 'secrets.yaml' file if required, although faster scanning may cause problems if you are using a W610 adapter
-* Some hints on setting up dash boards are provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
+* Information on setting up a dash board is provided in [Building a Dashboard](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Building-a-Dashboard)
 
 ## Automations
 
