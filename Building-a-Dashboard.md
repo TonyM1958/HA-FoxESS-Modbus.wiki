@@ -27,5 +27,5 @@ You can re-order the dashboard cards by moving them around. You can also re-orde
 In addition to the main dashboard, I have a number of monitoring pages that I can check from time to time. For example , this page provides inverter status, settings and firmware information:
 
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a10ab7ce-cc5e-4f94-99e2-d9e1a5dc17a5)
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a10ab7ce-cc5e-4f94-99e2-d9e1a5dc17a5">
 
