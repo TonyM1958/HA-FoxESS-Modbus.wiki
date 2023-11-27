@@ -18,25 +18,25 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 ## East and West Panels
 
-<img src="https://user-images.githubusercontent.com/63789168/235317308-edfe374f-f2fc-441a-9ca5-d8f8459f283d.jpg" width="420">
+<img src="http://user-images.githubusercontent.com/63789168/235317308-edfe374f-f2fc-441a-9ca5-d8f8459f283d.jpg" width="420">
 
-<img src="https://user-images.githubusercontent.com/63789168/235317315-aa3e323b-e928-4ee1-a780-9e7dec56f431.jpg" width="420">
+<img src="http://user-images.githubusercontent.com/63789168/235317315-aa3e323b-e928-4ee1-a780-9e7dec56f431.jpg" width="420">
 
 ## Installation
 
-<img src="https://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" height="200">
+<img src="http://user-images.githubusercontent.com/63789168/235317323-413df96f-cf60-4fca-b75b-a0d216a1b257.jpg" height="200">
 
-<img src="https://user-images.githubusercontent.com/63789168/235322875-1768143e-de95-42e3-bec1-687c6c6ea891.jpg" height="200">
+<img src="http://user-images.githubusercontent.com/63789168/235322875-1768143e-de95-42e3-bec1-687c6c6ea891.jpg" height="200">
 
-<img src="https://user-images.githubusercontent.com/63789168/235323703-c420985d-b89f-4a5f-b24d-7bb9dc73448d.png" height="200">
+<img src="http://user-images.githubusercontent.com/63789168/235323703-c420985d-b89f-4a5f-b24d-7bb9dc73448d.png" height="200">
 
-<img src="https://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" height="200">
+<img src="http://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" height="200">
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa012faa-4101-4070-8c56-0e5eb449e57c.jpg" height="200">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fa012faa-4101-4070-8c56-0e5eb449e57c.jpg" height="200">
 
 ## Dashboard
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ac66d03f-b9b9-4556-933d-2c7c27af3791.jpg" width="900">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ac66d03f-b9b9-4556-933d-2c7c27af3791.jpg" width="900">
 
 
 
