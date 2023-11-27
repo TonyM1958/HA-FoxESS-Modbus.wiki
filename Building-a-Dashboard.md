@@ -1,4 +1,4 @@
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/82082597-eed9-4e61-b3b4-34785a9501f2)
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/82082597-eed9-4e61-b3b4-34785a9501f2">
 
 
 ## Steps for building a dashboard
