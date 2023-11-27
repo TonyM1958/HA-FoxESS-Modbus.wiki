@@ -1,4 +1,15 @@
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/82082597-eed9-4e61-b3b4-34785a9501f2">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b96df26b-6eb8-41a8-b39d-cfc44b38d2ed" width="900">
+
+## Prebuilt Dashboard
+
+To create a copy of this dashboard:
++ Goto Settings, Dashboards in HA and click + ADD DASHBOARD
++ Give your dashboard a name and an icon and click CREATE
++ OPEN the dashboard, set the slider to create an empty dashboard and take control
++ Click the 3 dots in the top right corner and select EDIT DASHBOARD
++ Click again and select Raw Configuration Editor
++ Open the file [views.yaml](), copy all of the contents and paste this as the raw configuration.
++ Click Save
 
 
 ## Steps for building a dashboard
@@ -22,6 +33,8 @@ Save the card you have created.
 You can now add further cards to the dashboard and these will be rendered horizontally across your screen. Although you can add multiple columns to the first card, this does not render well on the small screen of a phone. By using separate cards for each column, they are rendered side by side on a wide screen and vertically on a small screen, such as your phone.
 
 You can re-order the dashboard cards by moving them around. You can also re-order the cards within the grid by opening the grid and changing the order of the cards.
+
+## 
 
 ## Monitoring Pages
 In addition to the main dashboard, I have a number of monitoring pages that I can check from time to time. For example , this page provides inverter status, settings and firmware information:
