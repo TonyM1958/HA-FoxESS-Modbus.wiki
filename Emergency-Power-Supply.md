@@ -11,12 +11,12 @@ More detail on the configuration, type of loads and switching that is required a
 
 ### Internal Bypass mode:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c73b8444-8909-4455-bc7f-96c53a928f5b">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c73b8444-8909-4455-bc7f-96c53a928f5b">
 
 
 ### External Bypass mode:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7">
 
 
 ## EPS Wiring (internal bypass mode)
@@ -24,12 +24,12 @@ More detail on the configuration, type of loads and switching that is required a
 Fox provides 2 diagrams detailing how to wire the inverter for EPS when using the internal bypass mode:
 
 <br>
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/877c011e-5284-4ed8-b8c5-6124b1f1233b">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/877c011e-5284-4ed8-b8c5-6124b1f1233b">
 
 Alternatively:
 
 <br>
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e16b7555-0199-4d00-b710-4d50f60293cb">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e16b7555-0199-4d00-b710-4d50f60293cb">
 
 The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
 
