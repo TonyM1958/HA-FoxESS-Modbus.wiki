@@ -34,6 +34,8 @@ Completely discharging the batteries can lead to damage and render the battery u
 
 Related to Min SoC, Depth of Discharge (DoD) is the maximum amount the battery can be discharged without causing permanent damage. Typically, this is specified as 90-95%, corresponding to a Min Soc of 5-10%.
 
+Once the batteries get to min_soc, the inverter will stop using the batteries but the BMS is powered from the batteries and so the SoC will continue to drop. Once the SoC gets to around 3% below the minimum you have set, the BMS will request charge from grid via the inverter to top the battery back up. This is perfectly normal, so do not be alarmed if you see the battery showing 6% or 7% after setting min_soc to 10%.
+
 ## Minimum State of Charge On Grid (Min Soc On Grid)
 
 Also normally set to 10%.
