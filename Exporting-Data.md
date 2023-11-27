@@ -3,11 +3,11 @@ I use MariaDB and configured local network access (in Settings, Add-on, Configur
 You need to allow database access via port 3306 so My SQL Workbench can connect (in Settings, Add-on, Configuration). 
 
 <p>
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0b4d2a8f-6fdd-4350-860d-b3de0dd065bf.pg" width="800">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/0b4d2a8f-6fdd-4350-860d-b3de0dd065bf.pg" width="800">
 <p>
 You may get a warning when connecting but once you have configured the connection and connected, you will see the following tables in the database:
 <p>
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc170300-3899-4bd6-a26d-0087b103cb70.pg" width="800">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc170300-3899-4bd6-a26d-0087b103cb70.pg" width="800">
 <p>
 The tables of interest for long term statistics are:
 
@@ -62,5 +62,5 @@ Here's an example of the CSV format data for uploading:
 
 And the CSV upload settings to use:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/022f7f1e-3cae-42a5-9bad-b9fd37168a9c.jpg" width="480">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/022f7f1e-3cae-42a5-9bad-b9fd37168a9c.jpg" width="480">
 
