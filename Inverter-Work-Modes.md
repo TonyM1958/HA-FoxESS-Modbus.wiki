@@ -82,7 +82,7 @@ Before using Force Discharge, assuming you want to export to the grid, make sure
 ## Schedules and Strategy Periods
 Strategy periods and schedules are supported on H1/AC1 inverters from Master firmware 1.68. These allow you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
 
-Strategy periods can be enabled / disabled as a block. They cannot be enabled / disabled individually. In fact, when strategy periods are enabled on the inverter, you cannot manually make changes to the battery settings or work mode through the Fox app or the inverter front panel.
+Strategy periods can be enabled / disabled as a block. They cannot be enabled / disabled individually. In fact, when strategy periods are enabled on the inverter, changes to work mode through the Fox app or the inverter front panel are disabled and battery charge settings are cleared.
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8">
 
