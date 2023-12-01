@@ -71,6 +71,7 @@ There is no way to set 'Force Charge' (where the batteries do not discharge) usi
 Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.68. When setting this mode, you also need to set values for fdPwr and FdSoC, even those these values do not appear to do anything. The default values are fdPwr=0 and fdSoC=10.
 
 ## Force Discharge
+
 This work mode can only be set as part of a strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
 + FDSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
 + FDPwr: is the output power level to be delivered, including your house load and grid export.
@@ -107,11 +108,14 @@ To activate a template, go to the tab 'Template', select your template and Enabl
 
 ## A strategy for Saving Sessions
 
-Demand Flexibility encourages load shifting to help with peak shaving during periods of high demand. This example strategy can be used to achieve this:
+Demand Flexibility encourages load shifting to help with peak shaving during periods of high demand. This example template (SavingSession) can be used to achieve this:
 
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8557fe02-29e5-4493-8143-fc18bbdc6375">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/cbbb2524-d741-4a21-b250-402350b7da41">
 
 This charges the battery at standard rate between 2pm and 4pm to 100% SoC. Then between 4.30pm and 6pm, the battery discharges back to the grid at 6kW. I have set my export limit to 3.68kW, so the inverter will automatically adjust it's output to meet my house load (up to 2.3kW) while maintaining an export rate of 3.68kW for 90 minutes - so I discharge around 5.5kWh to the grid.
+
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/90854eac-4aa5-467c-a99e-fcb4da9ac0e2">
+
 
 ## A strategy for Octopus Flux
 
