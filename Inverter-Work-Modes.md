@@ -109,7 +109,7 @@ To activate a template, go to the tab 'Template', select your template and Enabl
 
 Demand Flexibility encourages load shifting to help with peak shaving during periods of high demand. This example strategy can be used to achieve this:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/d80fe1c8-89e8-46a5-ac10-a812c5a6102c">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/d80fe1c8-89e8-46a5-ac10-a812c5a6102c">
 
 This charges the battery at standard rate between 2pm and 4pm. As my inverter is configured with a max charge current, the charge power is 5.18kW and I expect to add around 5kWh of charge to my battery. Then between 5pm and 6.30 pm, the battery discharges back to the grid at 5kW, giving a battery discharge of 5.15kWh. My house consumes around 2kWh during this time, so my net export is expected to be around 5.5kWh. 
 
