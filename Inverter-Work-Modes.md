@@ -96,7 +96,7 @@ For all times / periods, you must set a value for FDSoc and FDPwr, even though t
 
 If you want to be able to set or edit the times, go to the tab 'Template Preset' and click '+ newly added', give your template a name and comment that describes what it does. You can then add strategy periods and electricity price periods
 
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/2cd40785-d03d-48be-aa1e-64692c42eb31">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c845f117-1f49-4995-937b-e5a19e0cb43e">
 
 Note that start and end times are inclusive: if you set an end time of 19:00, the period will end at 19:00:59. If you want the period to end at exactly 19:00, set the end time to 18:59.
 
