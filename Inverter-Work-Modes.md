@@ -98,6 +98,8 @@ If you want to be able to set or edit the times, go to the tab 'Template Preset'
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c845f117-1f49-4995-937b-e5a19e0cb43e">
 
+When setting Force Charge work mode, do not set Min SoC to 100% as your battery will be unable to discharge after it charges. Just use your normal Min SoC value e.g. 10%.
+
 Note that start and end times are inclusive: if you set an end time of 19:00, the period will end at 19:00:59. If you want the period to end at exactly 19:00, set the end time to 18:59.
 
 When setting times, the end time must come after the start time, so you cannot set a 'wrap-around' period such as 23:30 - 04:59. Instead, use 2 time periods 23:30 - 25:59 and 00:00 to 04:59. If you find you can't change the start time, set the end time and then go back and do the start time.
