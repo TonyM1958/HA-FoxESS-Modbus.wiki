@@ -7,6 +7,7 @@ Each battery has a data sheet capacity. These are probably not what you think, a
 * HV2500 = 2.45 kWh
 * ECS2900 = 2.88kWh
 * ECS4100 = 4.03 kWh
+* ECS4300H = 4.14 kWh
 * ECS4800 = 4.66 kWh
 
 To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh.
