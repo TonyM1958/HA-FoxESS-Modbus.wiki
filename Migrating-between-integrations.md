@@ -11,8 +11,6 @@ Now go to Settings, Devices & Servies, Entities and review the sensors that are 
 + Enter _2 in search and look for sensors that have _2 appended to the end. These are new sensors that replace old ones, but HA did not join them up correctly. Click on the sensor, click on the gear, edit the Entity ID, removing _2 from the end and click update. Do this until you have fixed all the sensors with _2 appended
 + Restart HA and go to Settings, Devices & Settings, Entities and check the status again for broken sensors. Click on your favourite sensor and check the history is displayed correctly.
 
-Note: if you are connected to the inverter LAN port, some sensors will not be available if they are RS485 only. These are noted in the modbus integration comments.
-
 
 ## Home Assistant name handling
 
