@@ -35,6 +35,8 @@ Internal bypass mode should not be used for hard wired EPS loads.
 
 ## EPS Wiring (external bypass mode)
 
+Where higher loads or whole house EPS is required, an external change-over or automatic transfer switch should be used.
+
 The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
 
 In the UK, it is illegal to connect an off-grid power supply to any of the incoming grid connections - this is to avoid the potential for electric shock when engineers are working on the incoming cable and are expecting it will not be made live by the consumer. This includes not connecting EPS N to grid E when operating off-line. To achieve this, the following are required:
@@ -47,6 +49,7 @@ An example arrangement with a 3 pole change-over switch is illustrated below:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/11ae2875-3957-4eff-b878-6ddc6834c9e1)
 
+During normal operation, the 3 pole change-over switch is in the 'up' position and EPS loads are fed from the grid supply. In EPS mode, the 3 pole change-over switch is in the 'down' position and EPS loads are fed from the inverter. The third pole of the change-over switch disconnects E from the grid supply and connect EPS-N to local earth.
 
 Local regulations and established working practices must be followed at all times. Class 2 EPS installations should not be undertaken as a DIY job.
 
