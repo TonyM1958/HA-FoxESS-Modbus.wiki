@@ -31,6 +31,10 @@ Alternatively:
 <br>
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e16b7555-0199-4d00-b710-4d50f60293cb">
 
+Internal bypass mode should not be used for hard wired EPS loads.
+
+## EPS Wiring (external bypass mode)
+
 The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
 
 In the UK, it is illegal to connect an off-grid power supply to any of the incoming grid connections - this is to avoid the potential for electric shock when engineers are working on the incoming cable and are expecting it will not be made live by the consumer. This includes not connecting EPS N to grid E when operating off-line. To achieve this, the following are required:
