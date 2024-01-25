@@ -35,7 +35,7 @@ The main consideration here is how EPS N is connected to local E when the invert
 
 In the UK, it is illegal to connect an off-grid power supply to any of the incoming grid connections - this is to avoid the potential for electric shock when engineers are working on the incoming cable and are expecting it will not be made live by the consumer. This includes not connecting EPS N to grid E when operating off-line. To achieve this, the following are required:
 
-+ a local earthing rod to ensure the local E remains at ground potential in all normal and fault conditions
++ a local earth rod to ensure the local E remains at ground potential in all normal and fault conditions
 + a switch or contactor (energised from the grid supply) that disconnects the incoming grid E from local E when the inverter is operating off-grid
 + a switch or contactor (energised from the grid supply) that links EPS N to local E when the inverter is operating off-grid
 
