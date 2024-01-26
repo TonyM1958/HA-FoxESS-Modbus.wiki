@@ -47,7 +47,7 @@ In the UK, it is illegal to connect an off-grid power supply to any of the incom
 
 An example arrangement with a 3 pole change-over switch is illustrated below:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/d30f3909-7c89-4674-a80b-857644dbe253)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/974c4631-961a-406d-a44c-70c65f2637e8)
 
 During normal operation, the 3 pole change-over switch is in the 'up' position. Main and EPS loads are fed from the grid supply via the main and EPS consumer units respectively. Grid E is connected to the local earth (PME as recommended in 18th Edition wiring regulations).
 
