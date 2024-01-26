@@ -47,9 +47,11 @@ In the UK, it is illegal to connect an off-grid power supply to any of the incom
 
 An example arrangement with a 3 pole change-over switch is illustrated below:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/11ae2875-3957-4eff-b878-6ddc6834c9e1)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/d30f3909-7c89-4674-a80b-857644dbe253)
 
-During normal operation, the 3 pole change-over switch is in the 'up' position and EPS loads are fed from the grid supply. In EPS mode, the 3 pole change-over switch is in the 'down' position and EPS loads are fed from the inverter. The third pole of the change-over switch disconnects E from the grid supply and connect EPS-N to local earth.
+During normal operation, the 3 pole change-over switch is in the 'up' position. Main and EPS loads are fed from the grid supply via the main and EPS consumer units respectively. Grid E is connected to the local earth (PME as recommended in 18th Edition wiring regulations).
+
+In EPS mode, the 3 pole change-over switch is in the 'down' position. Loads connected to the main consumer unit are not powered. EPS loads are fed from the inverter via the EPS consumer unit. The third pole of the change-over switch disconnects grid E from local earth and connect EPS-N to local earth.
 
 Local regulations and established working practices must be followed at all times. Class 2 EPS installations should not be undertaken as a DIY job.
 
