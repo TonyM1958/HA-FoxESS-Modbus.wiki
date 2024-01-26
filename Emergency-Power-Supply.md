@@ -53,6 +53,8 @@ During normal operation, the 3 pole change-over switch is in the 'up' position. 
 
 In EPS mode, the 3 pole change-over switch is in the 'down' position. Loads connected to the main consumer unit are not powered. EPS loads are fed from the inverter via the EPS consumer unit. The third pole of the change-over switch disconnects grid E from local earth and connect EPS-N to local earth.
 
+The change-over switch can be manual or automatic. An automatic switch is held in the 'up' position when the grid supply is present and drops to the 'down' position when the grid supply is lost.
+
 Local regulations and established working practices must be followed at all times. Class 2 EPS installations should not be undertaken as a DIY job.
 
 
