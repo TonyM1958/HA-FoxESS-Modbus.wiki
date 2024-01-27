@@ -1,7 +1,7 @@
 Fox inverters can be set to a number of different work modes. These are:
 
 ## Self Use
-In this mode, the inverter prioritises power allocation as follows:
+In this mode, the inverter allocates PV power generation as follows:
 
 1. House Load
 2. Battery Charging
@@ -17,7 +17,7 @@ If there is an export limit set and this is achieved, or if the inverter reaches
 
 ## Feed In First
 
-In this mode, the inverter prioritises power allocation as follows:
+In this mode, the inverter allocates PV power allocation as follows:
 
 1. House Load
 2. Export 
@@ -31,15 +31,15 @@ _When you are export limited and operating in Feed In First work mode, it appear
 
 ## Backup
 
-In this mode, the inverter prioritises power allocation as follows:
+In this mode, the inverter allocates PV power generation as follows:
 
-1. Battery Charging
-2. House Load
+1. House Load
+2. Battery Charging
 3. Export
 
-The main goal of this mode is to keep the batteries charged so they can be used as EPS in the event of a grid supply failure. PV power generated is first used to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be used to supply the house load and where the power available exceeds the house load, power will be exported.
+The main goal of this mode is to keep the batteries charged so they can be used as EPS in the event of a grid supply failure. PV power generated is first used for the house load and then to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be exported, up to the export limit. Above this, PV generation will be clipped.
 
-If the batteries are charged (or charge limited), the house load is met and the export limit is met, then the inverter will clip the PV power.
+So far as PV generation is concerned, this is the same as Self Use work mode. The difference is that when PV power is less than the house load, the difference is drawn from the grid. The battery does not discharge to meet the house load.
 
 ## Weak Grid Adjust
 
@@ -73,6 +73,7 @@ Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.
 ## Force Discharge
 
 This work mode can only be set as part of a strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
+
 + FDSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
 + FDPwr: is the output power level to be delivered, including your house load and grid export.
 
