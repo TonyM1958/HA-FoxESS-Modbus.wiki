@@ -11,7 +11,7 @@ The inverter determines the house load using the CT clamp or meter that measures
 
 If the house load is being supplied from PV and there is power remaining, the inverter will use excess PV power to charge the batteries.
 
-When the batteries are full, the inverter will send excess PV power into the house. If this exceeds the house load, power flows back out into the grid as export. The inverter monitors the power being exported via the CT clamp or meter on the incoming supply.
+When the batteries are full, the inverter will send excess PV power to the house. If this exceeds the house load, power flows back out into the grid as export. The inverter monitors the power being exported via the CT clamp or meter on the incoming supply.
 
 If there is an export limit set and this is achieved, or if the inverter reaches it maxiumum output, and the batteries are full, it will back off the power being generated from PV (known as clipping).
 
@@ -37,9 +37,11 @@ In this mode, the inverter allocates PV power generation as follows:
 2. Battery Charging
 3. Export
 
-The main goal of this mode is to keep the batteries charged so they can be used as EPS in the event of a grid supply failure. PV power generated is first used for the house load and then to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be exported, up to the export limit. Above this, PV generation will be clipped.
+The main goal of this mode is to keep the batteries charged so they can be used as EPS in the event of a grid supply failure.
 
-So far as PV generation is concerned, this is the same as Self Use work mode. The difference is that when PV power is less than the house load, the difference is drawn from the grid. The battery does not discharge to meet the house load.
+PV power generated is first used for the house load and then to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be exported, up to the export limit. Above this, PV generation will be clipped. So far as PV generation is concerned, this is the same as Self Use work mode.
+
+The difference that the battery does not discharge. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the BMS runs from the batteries. Typically, this consumes around 30-40W, causing the battery SoC to drop over time.
 
 ## Weak Grid Adjust
 
