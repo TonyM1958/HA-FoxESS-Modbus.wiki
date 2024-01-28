@@ -1,9 +1,9 @@
 Spread sheet with the known Fox ESS Inverter modbus mappings and fault codes:
 
-[modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13060830/modbus.map.xlsx)
+[modbus.map.xlsx](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14076947/modbus.map.xlsx)
 
 Changes log (reverse chronological order):
-
+28/01/2024: Added remote control registers for H1 / H3<br>
 21/10/2023: Added work mode decodes for ForceCharge and ForceDischarge<br>
 13/08/2023: Update to H3 registers after testing with Cosmico89 (thanks)<br>
 11/07/2023: added HV BMS v1 decode info<br>
