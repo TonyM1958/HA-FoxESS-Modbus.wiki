@@ -27,3 +27,40 @@ When discharging the battery:
 + The inverter converts this power to AC via the Main DC-AC converter, with an efficiency of around 97%.
 + The inverter consumes 120W of the power generated and the remainder is available via the AC connection to power the main load or to export to the grid.
 
+
+## Battery Losses
+
+Batery losses are modelled using an internal resistance and an ideal battery. The resistance results in power loss both when charging and discharging the battery. Typically, the internal resistance of a battery is around 0.072 ohms. So, if you have 2 batteries in series, the total resistance is 0.144 ohms. 6 batteries is 0.432 ohms etc.
+
+Battery losses depend on the charge / discharge current being used. The power lost is the I squared R (current squared x internal resistance). Here are 2 examples of how to work out the losses:
+
+4 x batteries, being charged at 6kW:
++ The battery charge power is 5.820kW after AC-DC conversion.
++ The BMS consumes 30W, leaving 5.790kW for battery charging.
++ With 4 x 54v, the nominal battery voltage is 216v, so the charge current is (5790W / 216V) = 26.8A.
++ The internal resistance is 4 x 0.07 = 0.288 ohms.
++ The power lost when charing is (26.8A x 26.8A x 0.288) = 207W.
++ The charge being added to the battery is (5790 - 207) = 5.583kW.
++ The battery loss is 207/5790 = 3.6%.
++ The battery efficiency is 96.4%.
++ The overall losses are (6000 - 5583) = 417W and the overall charging efficiency is (5583 / 6000) = 93.1%.
++ Adding 10kWh takes (10000Wh / 5583W x 60) = 108 minutes.
++ The overall losses are (417W x 108 / 60) = 0.751kWh
+
+If the same 4 batteries are charged with the maximum charge current set to 16A:
++ The charge power is 216V x 16A = 3.456kW.
++ The BMS consumes 30W, leaving 3.426kW.
++ The power lost charging the battery is (16A x 16A x 0.288) = 74W.
++ The charge being added to the battery is (3426 - 74) = 3.352kW.
++ The battery loss is 74W/3426W = 2.15%.
++ The battery efficiency is 97.8%.
++ The input power is (3456W / 0.97) = 3.563kW.
++ The overall losses are (3563 - 3352) = 211W and the overall charging efficiency is (3352 / 3563) = 94.1%.
++ Adding 10kWh takes (10000Wh / 3352W x 60) = 179 minutes.
++ The overall losses are (211W x 179 / 60) = 0.629kWh
+
+Battery efficiency and absolute losses are marginally improved by reducing the charge current.
+
+ 
+
+
