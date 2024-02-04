@@ -14,18 +14,21 @@ This shows:
 + Approximate efficiency or power consumption of the subsystem
 + Where the main sensor parameters are collected from. You can look at the data from these in the [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud). This data is used to populate the Fox apps and Energy Stats.
 
-You can use the path and figures in this diagram to work out rough system efficiencies. For example, when charging the battery:
+You can follow a path, based on work mode and use the efficiency figures in this diagram to work out approximate system efficiencies and understand where losses are incurred.
 
-+ Power is taken via the AC connection into the inverter and converted to DC with an efficiency of around 97%. This sets the charge power sent via the BAT connection to the BMS.
+For example, when charging the battery:
+
++ Grid power is drawn via the AC connection into the inverter and converted to DC with an efficiency of around 97%. This sets the DC charge power that is sent via the BAT connection to the BMS.
 + The BMS consumes around 30w from this power and uses the remainder to charge the batteries.
-+ The battery has an internal resisitance that causes it to generate heat when charging. This means around 96% of the charge power sent to the BMS actually gets stored in the batteries.
++ The battery has an internal resisitance (this results in heat generation when charging). Around 96% of the charge sent to the BMS gets stored as energy in the batteries after losses.
 
 When discharging the battery:
 
-+ Power is taken from the battery, but battery losses mean the charge available is around 96% of the charge removed.
-+ The BMS draws around 30W from the remaining battery power and sends the remainder to the inverter via the BAT connection.
-+ The inverter converts this power to AC via the Main DC-AC converter, with an efficiency of around 97%.
-+ The inverter consumes 120W of the power generated and the remainder is available via the AC connection to power the main load or to export to the grid.
++ DC power is taken from the battery. Battery losses mean the power available is around 96% of the stored energy that is removed.
++ The BMS takes 30W from the battery power and sends the remainder to the inverter via the BAT connection.
++ The inverter converts this DC power to AC via the Main DC-AC converter, with an efficiency of around 97%.
++ The inverter consumes 120W of the power generated.
++ The remainder is provided via the AC connection to power your main load and/or to export to the grid via your Smart Meter.
 
 
 ## Battery Losses
