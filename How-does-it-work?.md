@@ -30,9 +30,9 @@ When discharging the battery:
 
 ## Battery Losses
 
-Batery losses are modelled using an internal resistance and an ideal battery. The resistance results in power loss both when charging and discharging the battery. Typically, the internal resistance of a battery is around 0.072 ohms. So, if you have 2 batteries in series, the total resistance is 0.144 ohms. 6 batteries is 0.432 ohms etc.
+Batery losses are modelled using an ideal battery with an internal resistance that results in power loss both when charging and discharging the battery. Typically, the internal resistance of a battery is around 0.072 ohms (basd on HV2600). So, if you have 2 batteries in series, the total resistance is 0.144 ohms. 6 batteries is 0.432 ohms etc.
 
-Battery losses depend on the charge / discharge current being used. The power lost is the I squared R (current squared x internal resistance). Here are 2 examples of how to work out the losses:
+Battery losses depend on the charge / discharge current being used. The power lost is I squared R (current squared x internal resistance). Here are 2 examples of working out the charging losses:
 
 4 x batteries, being charged at 6kW:
 + The battery charge power is 5.820kW after AC-DC conversion.
@@ -59,7 +59,7 @@ If the same 4 batteries are charged with the maximum charge current set to 16A:
 + Adding 10kWh takes (10000Wh / 3352W x 60) = 179 minutes.
 + The overall losses are (211W x 179 / 60) = 0.629kWh
 
-Battery efficiency and absolute losses are marginally improved by reducing the charge current.
+Battery efficiency and absolute losses are marginally improved by reducing the charge current, but not by a really significant amount.
 
  
 
