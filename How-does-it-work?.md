@@ -1,4 +1,4 @@
-Here's a rough schematic diagram of the arrangement of components if you have a hybrid inverter:
+Here is a schematic diagram of the arrangement of components if you have a hybrid inverter:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/9206819b-f407-4fcf-b90a-ed5dc252a645)
 
