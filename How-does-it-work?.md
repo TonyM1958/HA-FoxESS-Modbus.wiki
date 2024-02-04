@@ -1,18 +1,20 @@
 This is a schematic diagram of the arrangement of components if you have a hybrid inverter:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b9d4dd9f-c419-4faa-935c-997febde8ce5)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/05a677b1-4594-4524-bbc4-aed93b6edf1a)
 
 Click 
-[here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157389/System.schematic.pdf)
+[here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157707/System.schematic.pdf)
 to download a PDF file containing a high resolution image.
 
 This shows:
 
-+ The major components (Smart Meter, Generation Meter, Inverter, BMS / Batteries, Main Load (e.g. your consumer unit and attached loads)
-+ Optional componets (EPS, EV Charger, second or separate solar inverter)
++ The major components (Smart Meter, Generation Meter, Inverter, Main Load (e.g. your consumer unit and attached loads)
++ High Voltage batteries such as HV/Mira, Energy Cube or EP (with up to 4 parallel batteries).
++ Secondary generation sources, such as separate solar inverters, micro-inverters or wind turbine with a grid tied inverter.
++ Optional componets (EPS for backup power or EV Charger)
 + Within the major components, the arrangement of internal subsystems (AC to DC converters, DC to AC converters etc)
 + Approximate efficiency or power consumption of the subsystem
-+ Where the main variables / sensors are situated. You can look at the data from these sensors in the Fox Cloud data
++ Where the main parameters / sensors are collected from. You can look at the data from these in the Fox ESS Cloud data and apps.
 
 You can use the path and figures in this diagram to work out rough system efficiencies. For example, when charging the battery:
 
