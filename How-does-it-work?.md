@@ -1,10 +1,10 @@
 This is a schematic diagram of the arrangement of components if you have a hybrid inverter:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/9206819b-f407-4fcf-b90a-ed5dc252a645)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b9d4dd9f-c419-4faa-935c-997febde8ce5)
 
 Click 
-[here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157345/System.schematic.pdf)
- to download a PDF file containing a high resolution image.
+[here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157389/System.schematic.pdf)
+to download a PDF file containing a high resolution image.
 
 This shows:
 
