@@ -1,18 +1,18 @@
 This is a schematic diagram of the arrangement of components if you have a hybrid inverter:
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/01421661-7e20-414c-89da-0123e0d886c5)
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/bfaae3e2-c704-4476-9935-ef5888d5af61)
 
-Click [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157840/System.schematic.pdf) to download a PDF file containing a high resolution image.
+Click [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14158492/System.schematic.pdf) to download a PDF file containing a high resolution image.
 
 This shows:
 
 + The major components (Smart Meter, Generation Meter, Inverter, Main Load (e.g. your consumer unit and attached loads)
-+ High Voltage batteries such as HV/Mira, Energy Cube or EP (with up to 4 parallel batteries).
++ High Voltage batteries such as HV/Mira, ECS or EP. EP can have up to 4 parallel connected high voltage batteries.
 + Secondary generation sources, such as separate solar inverters, micro-inverters or wind turbine with a grid tied inverter.
-+ Optional componets (EPS for backup power or EV Charger)
++ Optional components, such EPS with internal or external change-over for backup power and/or an EV Charger, connected so it does not discharge the battery
 + Within the major components, the arrangement of internal subsystems (AC to DC converters, DC to AC converters etc)
 + Approximate efficiency or power consumption of the subsystem
-+ Where the main parameters / sensors are collected from. You can look at the data from these in the [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud) data and apps.
++ Where the main sensor parameters are collected from. You can look at the data from these in the [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud). This data is used to populate the Fox apps and Energy Stats.
 
 You can use the path and figures in this diagram to work out rough system efficiencies. For example, when charging the battery:
 
