@@ -22,3 +22,5 @@ When discharging the battery:
 + The BMS draws around 30W from the remaining battery power and sends the remainder to the inverter via the BAT connection.
 + The inverter converts this power to AC via the Main DC-AC converter, with an efficiency of around 97%.
 + The inverter consumes 120W of the power generated and the remainder is available via the AC connection to power the main load or to export to the grid.
+
+Click ![System Schematic](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/30f0be41-99f5-408d-b122-58ad57d5bb12) to download a high resolution image.
