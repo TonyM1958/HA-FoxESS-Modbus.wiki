@@ -14,7 +14,7 @@ This shows:
 + Optional componets (EPS for backup power or EV Charger)
 + Within the major components, the arrangement of internal subsystems (AC to DC converters, DC to AC converters etc)
 + Approximate efficiency or power consumption of the subsystem
-+ Where the main parameters / sensors are collected from (see [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud)). You can look at the data from these in the Fox ESS Cloud data and apps.
++ Where the main parameters / sensors are collected from. You can look at the data from these in the [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud) data and apps.
 
 You can use the path and figures in this diagram to work out rough system efficiencies. For example, when charging the battery:
 
