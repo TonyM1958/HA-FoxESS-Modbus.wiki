@@ -1,6 +1,10 @@
-Here is a schematic diagram of the arrangement of components if you have a hybrid inverter:
+This is a schematic diagram of the arrangement of components if you have a hybrid inverter:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/9206819b-f407-4fcf-b90a-ed5dc252a645)
+
+Click 
+[here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157345/System.schematic.pdf)
+ to download a PDF file containing a high resolution image.
 
 This shows:
 
@@ -23,6 +27,3 @@ When discharging the battery:
 + The inverter converts this power to AC via the Main DC-AC converter, with an efficiency of around 97%.
 + The inverter consumes 120W of the power generated and the remainder is available via the AC connection to power the main load or to export to the grid.
 
-Click 
-[System.schematic.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14157345/System.schematic.pdf)
- to download a high resolution image.
