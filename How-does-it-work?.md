@@ -7,14 +7,17 @@ Click [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14158492/System
 This shows:
 
 + The major components (Smart Meter, Generation Meter, Inverter, Main Load (e.g. your consumer unit and attached loads)
-+ High Voltage batteries such as HV/Mira, ECS or EP. EP can have up to 4 parallel connected high voltage batteries.
-+ Secondary generation sources, such as separate solar inverters, micro-inverters or wind turbine with a grid tied inverter.
-+ Optional components, such EPS with internal or external change-over for backup power and/or an EV Charger, connected so it does not discharge the battery
++ High Voltage batteries such as HV/Mira, ECS or EP. EP can have up to 4 parallel connected batteries.
++ Primary solar panels, connected directly to the hybrid inverter. These are not present for a battery only (AC) inverter.
++ Secondary generation sources, such as separate solar inverters, previous FIT installlations, solar panels with micro-inverters or a wind turbine with a grid tied inverter. Often, these will have their own generation meters (not shown)
++ Optional components, such EPS for backup power and/or an EV Charger, connected so it does not discharge the battery. The diagram shows EPS using the internal change-over switch. More information on EPS is available [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Emergency-Power-Supply)
 + Within the major components, the arrangement of internal subsystems (AC to DC converters, DC to AC converters etc)
-+ Approximate efficiency or power consumption of the subsystem
++ Approximate efficiency or power consumption of the subsystem. The figures given are based on H1-6.0-E and HV BMS v2 and may differ slightly for other inverter or batteries.
 + Where the main sensor parameters are collected from. You can look at the data from these in the [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud). This data is used to populate the Fox apps and Energy Stats.
 
-You can follow a path, based on work mode and use the efficiency figures in this diagram to work out approximate system efficiencies and understand where losses are incurred.
+The diagram is for a single phase system, showing the L connections in brown. The topology of a three phase system is very similar with R, S and T connections instead of the single live phase. Neutral and Earth connections are not shown.
+
+You can follow power as it flows down a path, based on work mode and use the efficiency figures in this diagram to work out approximate system efficiencies and understand where losses are incurred.
 
 For example, when charging the battery:
 
