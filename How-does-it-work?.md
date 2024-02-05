@@ -21,18 +21,19 @@ You can follow power as it flows down a path, based on work mode and use the eff
 
 For example, when charging the battery:
 
-+ Grid power is drawn via the AC connection into the inverter and converted to DC with an efficiency of around 97%. This sets the DC charge power that is sent via the BAT connection to the BMS.
++ Grid power is drawn via the AC connection into the inverter and converted to DC with an efficiency of around 97%. This sets the DC charge power that is available via the BAT connection to the BMS.
 + The BMS consumes around 30w from this power and uses the remainder to charge the batteries.
-+ The battery has an internal resisitance (this results in heat generation when charging). Around 96% of the charge sent to the BMS gets stored as energy in the batteries after losses.
++ The battery has an internal resisitance (this results in heat generation when charging). Around 96% of the energy sent to the BMS gets stored as residual energy in the batteries.
 
 When discharging the battery:
 
-+ DC power is taken from the battery. Battery losses mean the power available is around 96% of the stored energy that is removed.
-+ The BMS takes 30W from the battery power and sends the remainder to the inverter via the BAT connection.
-+ The inverter converts this DC power to AC via the Main DC-AC converter, with an efficiency of around 97%.
++ DC power is taken from the battery. Battery discharge losses also heat the battery and the energy available is around 96% of the residual energy that is removed.
++ The BMS takes 30W from the battery power and makes the remainder available to the inverter via the BAT connection.
++ The inverter converts the DC power to AC via the Main DC-AC converter, with an efficiency of around 97%.
 + The inverter consumes 120W of the power generated.
-+ The remainder is provided via the AC connection to power your main load and/or to export to the grid via your Smart Meter.
++ The remainder is provided via the AC connection and generation meter to power your main load and/or to export to the grid via your Smart Meter.
 
+This is the model used to determine the system performance when using [charge_needed()](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)
 
 ## Battery Losses
 
