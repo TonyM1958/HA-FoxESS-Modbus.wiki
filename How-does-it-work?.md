@@ -12,7 +12,7 @@ This shows:
 + Secondary generation sources, such as separate solar inverters, previous FIT installlations, solar panels with micro-inverters or a wind turbine with a grid tied inverter. Often, these will have their own generation meters (not shown)
 + Optional components, such EPS for backup power and/or an EV Charger, connected so it does not discharge the battery. The diagram shows EPS using the internal change-over switch. More information on EPS is available [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Emergency-Power-Supply)
 + Within the major components, the arrangement of internal subsystems (AC to DC converters, DC to AC converters etc)
-+ Approximate efficiency or power consumption of the subsystem. The figures given are based on H1-6.0-E and HV BMS v2 and may differ slightly for other inverter or batteries.
++ Approximate efficiency or power consumption of the subsystems. The figures given are based on H1-6.0-E and HV BMS v2 and may differ slightly for other inverter or batteries. In practice, inverter operating power is drawn from multiple sources and varies with operating mode and PV generation. The value shown is when no PV generation is available.
 + Where the main sensor parameters are collected from. You can look at the data from these in the [Fox ESS Cloud](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Fox-ESS-Cloud). This data is used to populate the Fox apps and Energy Stats.
 
 The diagram is for a single phase system, showing the L connections in brown. The topology of a three phase system is very similar with R, S and T connections instead of the single live phase. Neutral and Earth connections are not shown.
@@ -40,32 +40,33 @@ Batery losses are modelled using an ideal battery with an internal resistance th
 
 Battery losses depend on the charge / discharge current being used. The power lost is I squared R (current squared x internal resistance). Here are 2 examples of working out the charging losses:
 
-4 x batteries, being charged at 6kW:
-+ The battery charge power is 5.820kW after AC-DC conversion.
-+ The BMS consumes 30W, leaving 5.790kW for battery charging.
-+ With 4 x 54v, the nominal battery voltage is 216v, so the charge current is (5790W / 216V) = 26.8A.
+*SCENARIO A*) 4 x HV2600 v2 batteries, being charged at 6kW to add 8kWh to the residual energy:
++ The inverter consumes 120W of the grid power, leaving 5.88kW of AC power
++ The DC battery charge power is 5.704kW after AC-DC conversion.
++ The BMS consumes 30W, leaving 5.674kW for battery charging.
++ With 4 x 54v, the nominal battery voltage is 216v, so the charge current is (5674W / 216V) = 26.3A.
 + The internal resistance is 4 x 0.07 = 0.288 ohms.
-+ The power lost when charing is (26.8A x 26.8A x 0.288) = 207W.
-+ The charge being added to the battery is (5790 - 207) = 5.583kW.
-+ The battery loss is 207/5790 = 3.6%.
-+ The battery efficiency is 96.4%.
-+ The overall losses are (6000 - 5583) = 417W and the overall charging efficiency is (5583 / 6000) = 93.1%.
-+ Adding 10kWh takes (10000Wh / 5583W x 60) = 108 minutes.
-+ The overall losses are (417W x 108 / 60) = 0.751kWh
++ The power lost when charing is (26.3A x 26.3A x 0.288) = 199W.
++ The power added to the battery residual energy is (5674 - 199) = 5.475kW.
++ The battery loss is 199/5674 = 3.5%.
++ The battery efficiency is 96.5%.
++ The overall losses are (6000 - 5475) = 525W and the overall charging efficiency is (5475 / 6000) = 91.3%.
++ Adding 8kWh to the battery residual energy takes (8000Wh / 5475W x 60) = 88 minutes.
++ The overall energy losses are (525W x 88 / 60) = 0.770kWh
 
-If the same 4 batteries are charged with the maximum charge current set to 16A:
-+ The charge power is 216V x 16A = 3.456kW.
-+ The BMS consumes 30W, leaving 3.426kW.
-+ The power lost charging the battery is (16A x 16A x 0.288) = 74W.
-+ The charge being added to the battery is (3426 - 74) = 3.352kW.
-+ The battery loss is 74W/3426W = 2.15%.
-+ The battery efficiency is 97.8%.
-+ The input power is (3456W / 0.97) = 3.563kW.
-+ The overall losses are (3563 - 3352) = 211W and the overall charging efficiency is (3352 / 3563) = 94.1%.
-+ Adding 10kWh takes (10000Wh / 3352W x 60) = 179 minutes.
-+ The overall losses are (211W x 179 / 60) = 0.629kWh
+*SCENARIO B*) If the same 4 batteries are charged with the maximum charge current set to 13A:
++ The charge power is 216V x 13A = 2.808kW.
++ The BMS consumes 30W, leaving 2.778kW.
++ The power lost charging the battery is (13A x 13A x 0.288) = 49W.
++ The power added to the battery residual energy is (2778 - 49) = 2.729kW.
++ The battery loss is 49W/2778W = 1.76%.
++ The battery efficiency is 98.2%.
++ The input power is (2808W / 0.97 + 120W) = 3.015kW.
++ The overall losses are (3015 - 2729) = 286W and the overall charging efficiency is (2729 / 3015) = 90.5%.
++ Adding 8kWh to the battery residual energy takes (8000Wh / 2729W x 60) = 176 minutes.
++ The overall energy losses are (286W x 176 / 60) = 0.839kWh
 
-Battery efficiency and absolute losses are marginally improved by reducing the charge current, but not by a really significant amount.
+Battery efficiency and absolute losses appear marginally better with the higher charge current, but this is only due to the inverter operating power being included over a shorter time. In reality, the operating losses are incurred regardless of the charging time so the difference in overall efficiency is negligible. The same amount of charge is added in both cases, so there is no difference in battery throughput. Still, some regard lower charge current as beneficial to the battery health.
 
  
 
