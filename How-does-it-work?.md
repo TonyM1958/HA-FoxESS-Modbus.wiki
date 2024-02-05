@@ -40,7 +40,7 @@ Batery losses are modelled using an ideal battery with an internal resistance th
 
 Battery losses depend on the charge / discharge current being used. The power lost is I squared R (current squared x internal resistance). Here are 2 examples of working out the charging losses:
 
-*SCENARIO A*) 4 x HV2600 v2 batteries, being charged at 6kW to add 8kWh to the residual energy:
+**SCENARIO A)** 4 x HV2600 v2 batteries, being charged at 6kW to add 8kWh to the residual energy:
 + The inverter consumes 120W of the grid power, leaving 5.88kW of AC power
 + The DC battery charge power is 5.704kW after AC-DC conversion.
 + The BMS consumes 30W, leaving 5.674kW for battery charging.
@@ -54,7 +54,7 @@ Battery losses depend on the charge / discharge current being used. The power lo
 + Adding 8kWh to the battery residual energy takes (8000Wh / 5475W x 60) = 88 minutes.
 + The overall energy losses are (525W x 88 / 60) = 0.770kWh
 
-*SCENARIO B*) If the same 4 batteries are charged with the maximum charge current set to 13A:
+**SCENARIO B)** If the same 4 batteries are charged with the maximum charge current set to 13A:
 + The charge power is 216V x 13A = 2.808kW.
 + The BMS consumes 30W, leaving 2.778kW.
 + The power lost charging the battery is (13A x 13A x 0.288) = 49W.
