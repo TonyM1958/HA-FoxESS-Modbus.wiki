@@ -44,7 +44,7 @@ PV power generated is first used for the house load and then to charge the batte
 The difference that the battery does not discharge. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the BMS runs from the batteries. Typically, this consumes around 30-40W, causing the battery SoC to drop over time.
 
 ## Force Charge Work Mode
-This work mode can only be set as part of a strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
+This work mode can only be set as part of a schedule / strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
 
 There is no way to set 'Force Charge' (where the batteries do not discharge) using strategy periods. Instead, set a period where the work mode is Backup if you need to preserve the battery charge.
 
@@ -52,7 +52,7 @@ Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.
 
 ## Force Discharge
 
-This work mode can only be set as part of a strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
+This work mode can only be set as part of a schedule / strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
 
 + FDSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
 + FDPwr: is the output power level to be delivered, including your house load and grid export.
