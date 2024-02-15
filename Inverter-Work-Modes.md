@@ -43,28 +43,6 @@ PV power generated is first used for the house load and then to charge the batte
 
 The difference that the battery does not discharge. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the BMS runs from the batteries. Typically, this consumes around 30-40W, causing the battery SoC to drop over time.
 
-## Weak Grid Adjust
-
-The term weak grid is commonly used in the industry to refer to a grid supply with a relatively high source impedance. As such, it may be subject to significant grid voltage and frequency variations that can cause stability problems for grid tied inverters.
-
-This appears as a fourth work mode in the H1 inverter front panel menu. There does not appear to be any current information on what this mode does.
-
-## Power Station
-
-This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know. Fox describe this as follows: "The energy of the battery is used to suppress the output power instability cause by the unstable output of the photovoltaic panels, so the power output of the inverter reaches the ideal power curve".
-
-In other words, the battery is discharged to maintain a given level of output power - it's not yet clear how this might be used. Not to be confused with Force Discharge work mode (described below).
-
-## Peak Shaving
-
-Peak Shaving relates to an alternative tariff that may be applied to industrial rather than domestic grid users. These tariffs are not based on kWh usage but apply banded charges based on the maximum power demand in a given period (the point being that additional grid generation has to be started up as demand increases, so there is benefit in maintaining a steady demand).
-
-This mode appears on [Fox ESS Cloud](https://www.foxesscloud.com) but is not available on any inverters at this time, so far as I know. Fox describe this as follows: "A peak shaving limit must be set by adjusting 'import limit' to the desired value. We can increase the peak shaving support uptime by setting 'threshold SoC'. When the battery is above the 'threshold SoC', the system will work in self-use mode. When the battery is below the 'threshold SoC' the peak shaving function will be the priority and the system will only provide power from the battery when the 'import limit' is exceeded. When below the 'threshold SoC', the system will charge from the grid when there is available power without exceeding the 'import limit' to ensure peak shaving for extended periods. If the 'import limit' is exceeded constantly for an extended period of time, the peak shaving function can only guarantee successful operation while energy remains in the battery. If the battery designated 'low level' is reached, the peak shaving function will cease".
-
-The settings referred to here do not appear in the current inverter settings. The 'import limit' applies to the grid consumption power. The 'threshold SoC' appears to be a new setting. When the battery is above this, self use mode will aim to reduce grid consumption to zero using the battery to supply the house load. If the battery drops below the threshold, peak shaving is activated and the grid 'import limit' is applied and the inverter outputs power to maintain the import limit (similar to self use, but with a higher standing grid usage). If there is spare power (i.e. the house load is less than the import limit) and the battery is below the threshold, the inverter draws the remaining power from the grid to charge the battery back up to threshold. The designated 'low level' appears to refer to the current Min SoC On Grid setting.
-
-There is one significant assumption here - that the inverter is capable of supplying the peak house load - however, this might not be the case and if the inverter output power is exceeded, power will be drawn from the grid regardless. Nevertheless, it would be beneficial for the grid if peak power demands were removed and replaced with a lower, more consistent, power demand. The problem is, today, electricity tariffs do not encourage this - although there is discussion of peak shaving as part of the [demand flexibility service](https://www.nationalgrideso.com/electricity-explained/electricity-and-me/esos-demand-flexibility-service).
-
 ## Force Charge Work Mode
 This work mode can only be set as part of a strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
 
@@ -110,6 +88,9 @@ When setting times, the end time must come after the start time, so you cannot s
 To activate a template, go to the tab 'Template', select your template and Enable it:
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/705ef202-51ad-435d-812b-e7e9212c06d9">
+
+*Note: it is recommended to use either stratey periods or [charge times](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#enable-charge-times) but not both, as setting one will disable the other and may have unexpected results where your battery does not charge*
+
 
 ## A strategy for Saving Sessions
 
