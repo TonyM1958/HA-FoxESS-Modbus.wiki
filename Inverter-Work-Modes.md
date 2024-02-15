@@ -63,15 +63,15 @@ Before using Force Discharge, assuming you want to export to the grid, make sure
 
 You can also offset your house consumption during Force Discharge by manually setting an export limit. With this, the lower of FDPwr and your export limit will apply so, for example, if you set FDPwr to 6000 (6kW) and your export limit to 3680 (3.68kW), your inverter will adjust its output power to maintain 3.68kW export power, leaving up to 2.3kW head room for house consumption.
 
-## Schedules and Strategy Periods
+## Schedules
 
-Strategy periods and schedules are supported on H1/AC1 inverters from Master firmware 1.68. These allow you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
+Schedules, also known as strategy periods, are supported on H1/AC1 inverters from Master firmware 1.68. These allow you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
 
-Strategy periods can be enabled / disabled as a block. They cannot be enabled / disabled individually. In fact, when strategy periods are enabled on the inverter, changes to work mode, export limit and min SoC are disabled in the Fox app and the inverter front panel and battery charge settings are cleared.
+Schedules can be enabled / disabled as a block or individually. When schedules are enabled on the inverter, changes to work mode, export limit and min SoC are disabled via the inverter front panel and battery charge settings are cleared.
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8">
 
-To build strategy periods using foxesscloud.com, add the periods you require and then Enable them so they are saved to your inverter. If you navigate away from the page without enabling, the periods will be lost. When you disable the strategy periods, they are removed.
+To build schedules using foxesscloud.com, add the periods you require and then Enable them so they are saved to your inverter. If you navigate away from the page without enabling, the periods will be lost. When you disable the schedules, they may be removed.
 
 For all times / periods, you must set a value for FDSoc and FDPwr, even though these are not used. Use FDSoc = 10 and FDPwr = 0 as defaults. 
 
