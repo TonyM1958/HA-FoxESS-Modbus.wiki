@@ -69,6 +69,8 @@ Schedules, also known as strategy periods, are supported on H1/AC1 inverters fro
 
 Schedules can be enabled / disabled as a block or individually. When schedules are enabled on the inverter, changes to work mode, export limit and min SoC are disabled via the inverter front panel and battery charge settings are cleared.
 
+This page shows you how you can configure work mode schedules using foxesscloud.com. You can also configure schedules using the Fox apps and Energy Stats. In some cases, this feature is referred to as Mode Scheduler.
+
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8">
 
 To build schedules using foxesscloud.com, add the periods you require and then Enable them so they are saved to your inverter. If you navigate away from the page without enabling, the periods will be lost. When you disable the schedules, they may be removed.
