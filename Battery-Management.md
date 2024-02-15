@@ -46,6 +46,8 @@ This is a secondary setting for the minimum state of charge when grid power is p
 ## Charge Times
 Battery charge times are available in the Fox Apps and Fox Cloud, either directly from Quick Settings or under Battery Settings. The charge times allow you to set up to 2 time periods when the battery will be charged from the grid or where discharge is disabled (Force Charge). These are explained below.
 
+AS an alternative, you can use [schedules](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes#schedules) to set up to 8 work mode periods, including Force Charge and Force Discharge Work modes. It is recommended to use either charge times or strategy periods to manage your battery charge as the 2 schemes are mutually exclusive and setting one will disable the other.
+
 ## Enable Charge from Grid
 Switching 'Enable Charge from Grid' to on in the battery settings causes the inverter to charge the batteries from the grid during the associated time window e.g. Charge from grid 02.00 - 04.55. During the time window, the inverter will not supply the house load, but will instead draw power from the grid to charge the batteries. Once the battery is charged, the inverter will maintain the level of charge and will not supply the house load from the battery until the time window ends. This is useful if, for example, you wish to charge an EV, as the power will come from the grid while the batteries are held at the charge level set by Max SoC.
 
