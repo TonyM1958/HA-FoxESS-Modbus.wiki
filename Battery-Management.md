@@ -54,9 +54,8 @@ Switching 'Enable Charge from Grid' to on in the battery settings causes the inv
 ## Force Charge
 If 'Enable Charge from Grid' is off in the battery settings, and you set a time window, the inverter will not charge or discharge the batteries and the house load will be met from the grid (known as 'Force Charge'). This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV.
 
-**To disable Force Charge, you must set both time windows to 00:00 - 00:00.**
+**To disable Force Charge, set both time windows, set the start and end times to the same value e.g. 00:00 - 00:00.**
 
-_Note: the previous 'Enable Force Charge' switch has been removed from the battery settings by Fox ESS. This switch never existed in the inveter settings which just have the start and end times. When 'Enable Force Charge' was off in the app, the start and end times were set to zero._
 
 ## Force Charge / Force Discharge Work Modes
 With H1 inverter firmware v.170, there are now options to schedule work modes that provide another way to charge and discharge your batteries. See [Inverter Work Modes](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes) for more information.
