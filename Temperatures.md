@@ -6,7 +6,7 @@ Fox present a number of temperatures. It helps to understand what each of these 
 + **Inverter Temperature:** this is the temperature of the heat vanes on the back of your inverter. Normally lower than the Inner Temperature.
 + **Battery Temperature:** this is the temperature inside the BMS around the power electronics (called BMS Temperature in this integration). It is not the temperature of the battery cells.
 + **DSP Temperature, Boost Temperature, Charge Temperature:** these are specific to the internal temperature of the power electronics in different inverter models, such as 3 phase systems. They return 0 on H1 models.
-+ **Cell Temperature:** HV2600 v1, for example, has 16 cells in each battery and 8 temperature sensors, while HV2600 v2 has 16 cells and 7 temperature sensors. If you have 4 x HV2600 batteries, the BMS is collecting between 28 and 32 temperature readings. The raw cell data can be accessed via an installer account in the App or via Fox Cloud.
++ **Cell Temperature:** HV2600 v1 has 16 cells and 8 temperature sensors in each battery, while HV2600 v2 has 16 cells and 7 temperature sensors. If you have 4 x HV2600 batteries, the BMS is monitoring between 28 and 32 temperature readings. Other batteries have similar numbers of temperature sensors. The raw cell data can be accessed via an installer account in the App or via Fox Cloud.
 + **BMS Cell Temperature High / Low:** For simplicity, the BMS reports the maximum (high) and minimum (low) temperature it is seeing across all of the cells via RS485 modbus and are reported in HA.
 
 This integration presents temperatures like this:
