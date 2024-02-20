@@ -14,7 +14,7 @@ To get higher capacities, a number of batteries are connected in series, so 4 x 
 
 The BMS manages batteries to ensure are not damaged by over charging or over discharging. As a result of this, in typical use with BMS v2, the maximum energy in a battery may be around 90% to 95% of it's data sheet capacity. With 4 x HV2600, this means a maxiumum stored energy of 9.22 kWh. BMS v1 is more aggressive and can deliver 100% of the cell capacity (10.24kWh). It isn't clear which is better in terms of the long term health of the batteries.
 
-Note: from now on, when referring to battery capacity, I mean the maximum energy that can be stored, typically 90% of the data sheet capacity when the batteries are new and operating at their nominal cell temperature of around 20C.
+Note: from now on, when referring to battery capacity, I mean the maximum energy that can be stored (typically 90% to 95% of the data sheet capacity) when the batteries are new and operating at their nominal cell temperature of around 20C.
 
 ## State of Charge (SoC)
 The BMS presents the amount of energy held in the batteries, calculated as the % of battery energy divided by the current battery capacity.
