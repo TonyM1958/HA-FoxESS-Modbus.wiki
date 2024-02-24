@@ -77,7 +77,9 @@ Limiting the power used for charging can also enhance the amount of power availa
 If you want to charge your battery over a longer period of time, by reducing the maximum charge current, you need to work out the amount of energy you want to add. For example, if you want to add 6kWh to a battery, over 3 hours, you want to limit the charge power to around 2kW or 2,000 watts. If your battery voltage is 210v, the charge current needs to be 9.5A (2000w/210v). Round up to maximum charge current of 10A or 11A to make sure the battery charges in the 3 hour window.
 
 ## Cell Imbalance
-With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Each cell is approx. 3.3v and there are 16 cells in series per HV2600 battery (16 x 3.3 = 53v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
+With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. This data can also be accessed via Settings in Fox App v2.0 and via a [python script](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook).
+
+Each cell is approx. 3.3v and there are 16 cells in series per HV2600 battery (16 x 3.3 = 53v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
 
 ```
     # calculate cell imbalance as % using the difference between min and max cell voltage
@@ -98,7 +100,7 @@ When there are significant charge or discharge currents through the batteries, t
 
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell. If the batteries are too cold, the BMS will try to charge them to keep them at an optimal temperature. If the batteries are too warm or too cold, the BMS will also restrict the charge / discharge current to avoid damaging the cells.
 
-The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures.
+The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures. The lowest cell temperature is also now displayed on the Battery screen in Fox App v2.0.
 
 When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart:
 
@@ -109,7 +111,7 @@ The effect of current limiting on battery charging depends on the inverter power
 The same inverter with 2 x HV batteries has a battery voltage around 108v. The inverter has a 35A current limit. The normal charge power is now 3.78kW, even with a 5kW inverter as it is limited at 35A (108 x 35). When the lowest cell temperature drops below 20C, the current limit is reduced to 25A and the charge power drops to 2.7kW (108 x 25). When the lowest cell temperature drops below 10C, the charge power drops to 1.62kW (108 x 15). 
 
 ## Battery Life
-Most batteries are specified with a life of 6,000 cycles. The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out how many cycles are being consumed from this. This integration uses this data to calculate 2 properties:
+Most batteries are specified with a life of between 4,000 and 6,000 cycles. The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out how many cycles are being consumed from this. This integration uses this data to calculate 2 properties:
 
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
@@ -120,7 +122,9 @@ The reduction in battery capacity with age can be monitored and used to calcualt
 + **Battery SoH (State of Health):** this is the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
 
 ## Battery Diagnostics and Balancing
-If you think you have a problem with your batteries, you can do some simple diagnostics if you have a multimeter and are comfortable working with DC voltages and connecting / disconnecting the battery cables when the system is switched off.
+If you think you have a problem with your batteries, you can do some simple diagnostics if you run this [battery script](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook).
+
+You can also use a multimeter if are comfortable working with DC voltages and connecting / disconnecting the battery cables when the system is switched off.
 
 Fox ESS specifies a test as part of the installation of the batteries: measuring the overall battery voltage prior to system switch on. The expected range of the battery voltage is 52v x n +/- 10v. For example, if you have 4 x HV2600, this means a typical battery voltage of 208v with a range between 198v and 218v. If you have 6 x HV2600, the typical battery voltage is 312v with a range of 302v to 322v.
 
