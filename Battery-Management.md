@@ -77,7 +77,7 @@ Limiting the power used for charging can also enhance the amount of power availa
 If you want to charge your battery over a longer period of time, by reducing the maximum charge current, you need to work out the amount of energy you want to add. For example, if you want to add 6kWh to a battery, over 3 hours, you want to limit the charge power to around 2kW or 2,000 watts. If your battery voltage is 210v, the charge current needs to be 9.5A (2000w/210v). Round up to maximum charge current of 10A or 11A to make sure the battery charges in the 3 hour window.
 
 ## Cell Imbalance
-With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. This data can also be accessed via Settings in Fox App v2.0 and via a [python script](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook).
+With an RS485 connection to the inverter modbus, you can see BMS sensors that monitor the battery cell voltages. Cell data can also be accessed via Settings in Fox App v2.0 and via this [battey script](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook).
 
 Each cell is approx. 3.3v and there are 16 cells in series per HV2600 battery (16 x 3.3 = 53v per battery). The BMS reports the highest and lowest cell voltages (sensor.bms_cell_mv_high and sensor.bms_cell_mv_low). The values of the cell voltages vary with the level of charge but the difference between the highest and lowest cell voltages indicates how well balanced the cell (and batteries) are. To make it easier to monitor this, I calculate the cell imbalance as a % with this template:
 
