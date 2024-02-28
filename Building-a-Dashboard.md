@@ -1,4 +1,4 @@
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b96df26b-6eb8-41a8-b39d-cfc44b38d2ed" width="900">
+<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/987208d0-d0f2-4b9b-ae97-e66deb4acb2e">
 
 ## Prebuilt Dashboard
 
@@ -11,6 +11,8 @@ To create a copy of this dashboard:
 + Open the file [views.yaml](https://raw.githubusercontent.com/TonyM1958/HA-FoxESS-Modbus/main/custom_components/HA-FoxESS-Modbus/views.yaml), copy all of the contents (CTL-A, CTL-C) and paste this as the raw configuration (CTL-V).
 + Click SAVE
 + Click DONE
+
+This dashboard uses the Power Flow Plus Card add-on. Information on installing this can be found at https://github.com/flixlix/power-flow-card-plus
 
 
 ## Steps for building a dashboard
