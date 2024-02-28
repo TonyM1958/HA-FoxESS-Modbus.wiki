@@ -33,25 +33,21 @@ You will need to be able to run a terminal session, view files and edit them in 
 * Expand custom_components, HA-FoxESS-Modbus to see the files
 * HA-FoxESS-Modbus contains templates for updating configuration.yaml and secrets.yaml in your CONFIG folder
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c65b05f9-7b16-45d6-837f-a265f1f2a6ab.jpg" width="800">
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dd730510-3df0-4916-bee5-00744da66a66.jpg" width="800">
 
 
 * Open 'template_configuration.yaml'
 * Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
 * You need to select the modbus integration for your inverter model and connection method so just the line you want to use is active. To do this, alter the lines by adding # (comment out) or removing # (uncomment) the start of the relevant lines:
-  * If you have a **H1, AC or AIO inverter connected via RS485**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
-  * If you have a **KH inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
-  * If you have a **H3 inverter connected via RS485**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485.yaml'
+  * If you have a **H1, AC or AIO inverter connected via an RS485 to USB adapter**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
+  * If you have a **H1, AC or AIO connected via an RS485 to LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_RS485_LAN.yaml'
+  * If you have a **KH inverter connected via an RS485 to USB adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
+  * If you have a **KH inverter connected via an RS485 TO LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485_LAN.yaml'
+  * If you have a **H3 inverter connected via an RS485 to USB adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485.yaml'
+  * If you have a **H3 inverter connected via an RS485 to LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485_LAN.yaml'
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/594e4615-c29a-476b-ad4a-487583152b22.jpg" width="800">
-
-
-* If you are using an RS485 to LAN adapter, you need to configure your connection:
-  * Open 'modbusH1_RS485.yaml', 'modbusKH_RS485.yaml' or 'modbusH3_RS485.yaml' (depending on which one you selected above) and configure the settings for your connection type
-  * Comment out the 'USB Connection' settings (adding # to the start of each line) and uncomment the 'LAN Connection' settings (remove #) for 'type', 'host' and 'port'
-  * Save your file
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1f7f81de-4a29-4e12-a030-990d5c1dfdd1.jpg" width="800">
 
