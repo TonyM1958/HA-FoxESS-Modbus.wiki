@@ -29,7 +29,7 @@ HV2600:
 + [Fox ESS HV2600 Battery Manual.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365129/Fox.HV2600.Battery.Manual.pdf)
 
 Mira HV25:
-+ [Mira HV25 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552216/mira-hv25-datasheet.pdf)
++ [Mira HV25 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14450330/Mira.HV25.Battery.Datasheet-3.22.pdf)
 + [Mira HV25 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11552226/10-203-00254-02-Mira-HV25-User-manual.pdf)
 
 Energy Cube 2800/2900/4100/4300H/4800:
