@@ -96,6 +96,12 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 
 A range of automations that use the modbus write service to update settings on the inverter are included in the file 'automations.yaml'. These cannot be copied directly to a new instance as a system specific ID is created for each automation. To copy an automation, you will need to create a new automation on your system and copy the relevant section of yaml across from the example file. An example of how to do this is provided in [Inverter Work Modes](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes#using-automation-to-change-work-modes)
 
+To ensure automations appear under Settings, Automations, include this line in your configuration.yaml:
+
+```
+automation: !include automations.yaml
+```
+
 ## PV Output
 Optionally, you can also configure updates of your generation and consumption data to pvoutput.org. Instructions for doing this are provided [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output#daily-updates). If you have installed this integration, the file 'rest_command.yaml' already exists and there are template entries for 'configuration.yaml' and 'secrets.yaml' that you can use. You will need to create and configure the automation (described above).
 
