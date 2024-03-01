@@ -4,7 +4,7 @@ This page provides notes on batteries, parameters that control charge and discha
 Each battery has a data sheet capacity. These are probably not what you think, as the names are only an approximation to the actual capacity:
 
 * HV2600 = 2.56 kWh
-* HV2500 = 2.45 kWh
+* Mira HV25 = 2.45 kWh
 * ECS2900 = 2.88kWh
 * ECS4100 = 4.03 kWh
 * ECS4300H = 4.14 kWh
