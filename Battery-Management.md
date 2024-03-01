@@ -28,7 +28,7 @@ When connected via RS485, you can read the amount of energy in kWh the BMS think
 
 In the Fox cloud data and Energy Stats app, the same value is called Residual. In Energy Stats, tap the battery SoC % to see the battery residual kWh.
 
-## Minimum State of Change (Min Soc)
+## Minimum State of Charge (Min Soc)
 Normally set to 10%.
 
 Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Note that for 4 x HV2600 with a nominal capacity of 10.24 kWh, 90% usable and 10% minimum state of charge, the effective usable capacity is 80% or 8.34 kWh.
