@@ -26,7 +26,7 @@ H3 Series:
 ## Batteries
 HV2600:
 + [Fox ESS HV2600 Battery Datasheet.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365205/HV2600-Battery-Datasheet-3.23.pdf)
-+ [Fox ESS HV2600 Battery Manual.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365129/Fox.HV2600.Battery.Manual.pdf)
++ [Fox ESS HV2600 Battery User Manual.pdf](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14468787/10-203-00019-06.HV2600.User.Manual.pdf)
 
 Mira HV25:
 + [Mira HV25 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/14450330/Mira.HV25.Battery.Datasheet-3.22.pdf)
