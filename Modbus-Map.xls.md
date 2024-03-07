@@ -39,5 +39,25 @@ Changes log (reverse chronological order):
 20/04/2023: updated 'Bat Volt' and 'Bat Current' to 'BatVolt' and 'BatCurrent' to match current running code<br>
 
 
+## Using Modpoll to probe registers
+
+Download this file, open Studio Code Server and drop it into your CONFIG folder in Home Assistant: 
+[modpoll.tar.gz](https://github.com/TonyM1958/HA-FoxESS-Modbus/blob/main/modpoll.tar.gz)
+
+Open a terminal session and run these commands:
+
+```
+tar -xzf modpoll.tar.gz
+cd modpoll
+ls -l
+```
+
+The result should look like this:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3e1d5495-fbe0-44b8-ab2a-b13d175f298e)
+
+
+
+
 
 
