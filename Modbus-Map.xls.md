@@ -57,7 +57,47 @@ The result should look like this:
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/3e1d5495-fbe0-44b8-ab2a-b13d175f298e)
 
 
+You can navigate to the folder in Studio Code Server to view and edit the files. README.txt contains details of the command line and options available for modpoll.
 
+The files *input.sh* and *holding.sh* provide the basic commands to connect to the inverter and read input or holding register respectively.
 
+By default, the files are setup to connect to the inverter using a USB adapter configured as /dev/ttyUSB0. If you connect via a LAN adapter, open the files *input.sh* and *holding.sh* in Studio Code Server, comment out the line that runs in RTU mode and uncomment the line that runs in TCP mode. Edit the IP address to match your adapter setting. Save your changes using ctrl-S. The file should look like this after you make changes:
 
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/da276ca3-08aa-44b0-a160-618cad57f8fb)
 
+Once your connection is configured, you can run a scan in the terminal window to see if any registers are found. For example:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/890df189-01d1-4d50-a131-c64618b4bb2f)
+
+The command line for scan.sh is:
+
+```
+./scan.sh <type> <start> <add> <count>
+```
+
++ \<type\> is *input* or *holding*. Read 16-bit input or holding register and display in decimal
++ \<start\> is the modbus address to start from
++ \<add\> is how much to add to the modbus address each time
++ \<count\> is how many times to loop
+
+In the example above, the scan command reads modbus address 11000, then adds 1 to read 11001 and continues doing this 30 times.
+
+This example scans for blocks of modbus holding register addresses, starting at 30000 increasing by 1000 each time:
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fe633570-aeb5-41b0-b9c5-15d7a44cf78d)
+
+You can use this to 'block technique' to detect the start range of sets of input or holding registers and then read registers in each set to determine the number of registers that respond.
+
+Once you find a set of registers, you can also read individual or multiple registers. In some cases, the inverter will only respond when a block of registers is read with the same command. For example, this command reads 16 holding registers at modbus address 30000 and displays the data in hex. The output is the inverter model encoded with one ASCII character per register and padded with spaces to a total of 16 characters.
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c820e770-381a-47c1-a7a9-0db81daada43)
+
+The command line for *input.sh* or *holding.sh* is:
+
+```
+./input.sh <addr> <options> <modifier>
+```
+
++ \<addr\> is the modbus address to use
++ \<options\> are additional general options for modpoll (see README.TXT). For example, -c 16 tells modpoll to read a block of 16 registers
++ \<modifier\> changes the data type that is read / displayed e.g. :int (32-bits), :hex (16-bits with hex display), :float (32-bits)
