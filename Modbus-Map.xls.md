@@ -61,7 +61,7 @@ You can navigate to the folder in Studio Code Server to view and edit the files.
 
 The files *input.sh* and *holding.sh* provide the basic commands to connect to the inverter and read input or holding register respectively.
 
-By default, the files are setup to connect to the inverter using a USB adapter configured as /dev/ttyUSB0. If you connect via a LAN adapter, open the files *input.sh* and *holding.sh* in Studio Code Server, comment out the line that runs in RTU mode and uncomment the line that runs in TCP mode. Edit the IP address to match your adapter setting. Save your changes using ctrl-S. The file should look like this after you make changes:
+By default, the files are setup to connect to the inverter using a USB adapter configured as /dev/ttyUSB0. If you connect via a LAN adapter, open the files *input.sh* and *holding.sh* in Studio Code Server, comment out the line that runs in RTU mode and uncomment the line that runs in TCP mode. Edit the IP address to match your adapter setting. Save your changes using ctrl-S. The files should look like this after you make changes:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/da276ca3-08aa-44b0-a160-618cad57f8fb)
 
