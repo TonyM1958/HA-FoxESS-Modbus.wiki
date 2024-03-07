@@ -86,9 +86,9 @@ This example scans for blocks of modbus holding register addresses, starting at 
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fe633570-aeb5-41b0-b9c5-15d7a44cf78d)
 
-You can use this to 'block technique' to detect the start range of sets of input or holding registers and then read registers in each set to determine the number of registers that respond.
+You can use this to look for the start of blocks of input or holding registers and then read registers sequentially to determine the number of registers that respond in each block.
 
-Once you find a set of registers, you can also read individual or multiple registers. In some cases, the inverter will only respond when a block of registers is read with the same command. For example, this command reads 16 holding registers at modbus address 30000 and displays the data in hex. The output is the inverter model encoded with one ASCII character per register and padded with spaces to a total of 16 characters.
+Once you find a set of registers, you can also read individual or multiple registers. In some cases, the inverter will only respond when a block of registers is read with the same command. For example, this command reads 16 holding registers at modbus address 30000 and displays the data in hex. The output is the inverter model encoded with one ASCII character per register and padded with spaces to give a string 16 characters long.
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c820e770-381a-47c1-a7a9-0db81daada43)
 
