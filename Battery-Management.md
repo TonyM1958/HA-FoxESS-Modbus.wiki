@@ -21,8 +21,6 @@ The BMS presents the amount of energy held in the batteries, calculated as the %
 
 The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
-The inverse of State of Charge, State of Discharge (SoD) is also calculated. This is % of the current battery capacity that is empty.
-
 ## BMS kWh Remaining (Residual)
 When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
 
@@ -138,7 +136,7 @@ If you need to delve deeper into battery performance and capacity, you can split
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
 
 ## What happens as the battery reaches capacity?
-With Soc around 97% (SoD = 3%), the cell voltages start to rise rapdily, cell imbalance increases and cell temperatures rise as they are no longer able to absorb the energy being pushed through them:
+With Soc around 97% (state of discharge or SoD 3%), the cell voltages start to rise rapdily, cell imbalance increases and cell temperatures rise as they are no longer able to absorb the energy being pushed through them:
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a1555e76-0249-4075-a283-306f23edecd1" width="800">
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e8e4311f-876e-4839-84ff-14e1342033d7" width="800">
