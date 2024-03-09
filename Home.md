@@ -1,3 +1,5 @@
+<a href="https://www.buymeacoffee.com/tonym1958" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174" align="right"></a>
+
 Notes and information I found useful. Click on a topic on the right hand side.
 
 ## My setup
@@ -37,6 +39,7 @@ Notes and information I found useful. Click on a topic on the right hand side.
 ## Dashboard
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/987208d0-d0f2-4b9b-ae97-e66deb4acb2e">
+
 
 
 
