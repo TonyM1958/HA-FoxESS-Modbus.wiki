@@ -1,4 +1,3 @@
-<a href="https://www.buymeacoffee.com/tonym1958" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174" align="right"></a>
 
 Notes and information I found useful. Click on a topic on the right hand side.
 
