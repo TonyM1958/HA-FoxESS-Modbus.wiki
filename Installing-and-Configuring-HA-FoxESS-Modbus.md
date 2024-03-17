@@ -76,9 +76,9 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ed991af9-1941-45f5-8ff8-2e271a337ebd.jpg" width="800">
 
 * Go to Settings, Devices & Settings, Helpers
-* Find the helper named "Install Date" and update the date to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
-* Find the helper named "Battery Size" and update the number with the size of your battery. The sizes to use for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
-* Optionally, you can configure the helper CT2_handling, if you have a second inverter and CT2 is used. The values are: 0 = CT2 is not modified, 1 = CT2 is inverted, 2 = CT2 is added to Load Power, 3 = CT2 is inverted and added to Load Power
+* Find the helper named "Install Date" and set the date of your installation (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
+* Find the helper named "Battery Size" and set this to size of one of your batteries. The sizes for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
+* Optionally, you can configure the helper "CT2 Handling", if you have a second inverter and CT2 is used. The values are: 0 = CT2 is not modified, 1 = CT2 is inverted, 2 = CT2 is added to Load Power, 3 = CT2 is inverted and added to Load Power
 
 ## Build your dashboard
 
