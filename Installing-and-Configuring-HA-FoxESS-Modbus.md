@@ -37,7 +37,7 @@ You will need to be able to run a terminal session, view files and edit them in 
 
 
 * Open 'template_configuration.yaml'
-* Select the lines containing the integration settings (shown above) and copy them to the clipboard (ctl-c)
+* Select the lines containing the integration settings and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
 * You need to select the modbus integration for your inverter model and connection method so just the line you want to use is active. To do this, alter the lines by adding # (comment out) or removing # (uncomment) the start of the relevant lines:
   * If you have a **H1, AC or AIO inverter connected via an RS485 to USB adapter**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
@@ -48,40 +48,35 @@ You will need to be able to run a terminal session, view files and edit them in 
   * If you have a **H3 inverter connected via an RS485 to LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485_LAN.yaml'
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
-
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1f7f81de-4a29-4e12-a030-990d5c1dfdd1.jpg" width="800">
-
-
 * Open 'template_secrets.yaml' and copy the lines with settings to the clipboard (ctl-c)
 * Open your 'secrets.yaml' file in CONFIG (create the file if it does not exist) and paste the lines from the clipboard (ctl-v)
 * The USB adapter port and slave address are configured already but you can update the settings if they are different in your case
 * If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
 * Save your file
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/cccdb6d6-5090-4e9c-b11c-9a2adb17c91a">
-
-
-* Open 'template.yaml'
-* Find the sensor named "Install Date" and update the date in quotes to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
-* Find the sensor named "Battery Size" and update the number with the size of your battery. The sizes to use for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
-* Optionally, you can configure CT2_handling by the integration, if you have a second inverter and CT2 is used. For most installations, keep the default settings
-* Save your file
-
-
 Optionally, you may want to configure recorder to use MariaDB instead of SQLite, as this is supposed to work better as your history database size grows over time. To do this:
 
 * Go to Settings, Add-ons and find MariaDB in the Add-On Store.
 * Install and configure the add-on, creating a password for the database user. Copy your db password to the clipboard
 * Open 'secrets.yaml' and update _mariadb_url_, by pasting your db password where it says _\<your password\>_
-* Open 'recorder.yaml' and uncomment the line starting _db_url_ so that recorder will use Mariadb instead of SQLite
+* In your configuration.yaml, select the line with recorder_maria.yaml instead of recorder_ha.yaml so that recorder will use Mariadb instead of SQLite
 * save your files
-
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/af0efe40-0d4e-4ea7-878a-023571b9a037.jpg" width="800">
 
 
 * Go to Settings, Developer Tools and click CHECK CONFIGURATION to make sure your configuration is valid (if not, correct the problem)
 * Click RESTART, Restart Home Asssistant, RESTART and wait for Home Assistant to reconnect and finish starting
+
+## Configure Helpers
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/ed991af9-1941-45f5-8ff8-2e271a337ebd.jpg" width="800">
+
+* Go to Settings, Devices & Settings, Helpers
+* Find the helper named "Install Date" and update the date to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
+* Find the helper named "Battery Size" and update the number with the size of your battery. The sizes to use for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
+* Optionally, you can configure the helper CT2_handling, if you have a second inverter and CT2 is used. The values are: 0 = CT2 is not added to Load Power, 1 = CT2 is added to Load Power, 2 = CT2 is inverted but it not added to Load Power, 3 = CT2 is inverted and added to Load Power
+* Save your file
 * Go to Settings, Devices & Services, Entities and check the entities that are now available
 * Click on Status to sort and view any entities that are not available. Some statistical sensors will not be available until a number of data points are available (ignore these) but some may also not be supported by your inverter / connection type so you may want to check which ones are available / not available
 * You can also review the file home-assistant.log in CONFIG to check for any error messages
