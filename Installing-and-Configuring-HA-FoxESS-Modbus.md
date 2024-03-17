@@ -67,6 +67,9 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 
 * Go to Settings, Developer Tools and click CHECK CONFIGURATION to make sure your configuration is valid (if not, correct the problem)
 * Click RESTART, Restart Home Asssistant, RESTART and wait for Home Assistant to reconnect and finish starting
+* Go to Settings, Devices & Services, Entities and check the entities that are now available
+* Click on Status to sort and view any entities that are not available. Some statistical sensors will not be available until a number of data points are available (ignore these) but some may also not be supported by your inverter / connection type so you may want to check which ones are available / not available
+* You can also review the file home-assistant.log in CONFIG to check for any error messages
 
 ## Configure Helpers
 
@@ -75,11 +78,7 @@ Optionally, you may want to configure recorder to use MariaDB instead of SQLite,
 * Go to Settings, Devices & Settings, Helpers
 * Find the helper named "Install Date" and update the date to your installation date (dd/mm/yyyy). This is used to work out your remaining battery life by comparing the number of battery cycles used (where available) with how old your batteries are
 * Find the helper named "Battery Size" and update the number with the size of your battery. The sizes to use for various batteries are: HV2600: 2.56, MIRA HV25: 2.45, ECS2800: 2.76, ECS2900: 2.88, ECS4100: 4.03, ECS4300H: 4.14, ECS4800: 4.74
-* Optionally, you can configure the helper CT2_handling, if you have a second inverter and CT2 is used. The values are: 0 = CT2 is not added to Load Power, 1 = CT2 is added to Load Power, 2 = CT2 is inverted but it not added to Load Power, 3 = CT2 is inverted and added to Load Power
-* Save your file
-* Go to Settings, Devices & Services, Entities and check the entities that are now available
-* Click on Status to sort and view any entities that are not available. Some statistical sensors will not be available until a number of data points are available (ignore these) but some may also not be supported by your inverter / connection type so you may want to check which ones are available / not available
-* You can also review the file home-assistant.log in CONFIG to check for any error messages
+* Optionally, you can configure the helper CT2_handling, if you have a second inverter and CT2 is used. The values are: 0 = CT2 is not modified, 1 = CT2 is inverted, 2 = CT2 is added to Load Power, 3 = CT2 is inverted and added to Load Power
 
 ## Build your dashboard
 
