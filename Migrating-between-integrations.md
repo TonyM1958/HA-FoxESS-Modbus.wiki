@@ -20,6 +20,15 @@ Each entity has 3 different names / IDs:
 + Entity ID: the name used when referring to an entity in a script, such as a template
 + Unique ID: an underlying name, used to keep track of entities when changes are made to the friendly name or entity ID
 
-By default, when a sensor is created, you specify the name and unique ID. HA creates the entity ID from this - typically, changing the name to lower case and replacing spaces with dashes. For example, Battery Voltage has an entity ID 'sensor.battery_voltage'. If this name already exists under a different unique ID, HA appends _2, _3 etc until it finds a unique entity ID.
+By default, when a sensor is created, you specify the name and unique ID. HA creates the entity ID from this - typically, changing the name to lower case and replacing spaces with undescrore. For example, Battery Voltage has an entity ID 'sensor.battery_voltage'. If this name already exists under a different unique ID, HA appends _2, _3 etc until it finds a unique entity ID.
 
 During migration, if a unique ID already exists and has an associated Entity ID, Home Assistant will update the display name but retain the previous entity ID. This can lead to problems when that sensor is referenced in scripts.
+
+You can update the entity_id used by Home Assistant where a unique_id is used:
++ Go to Devices & Services, Entities
++ Find the entity that has an incorrect entity_id and click on it. A dialgoue box opens.
++ Click on the gear in the dialogue box. This opens the details for the entity
++ Edit the Entity ID and click Update.
+
+![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f096b7a1-fd7a-4a3f-ae77-9cd8c7867d8a)
+
