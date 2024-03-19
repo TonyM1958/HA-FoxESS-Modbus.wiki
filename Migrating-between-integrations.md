@@ -26,9 +26,11 @@ During migration, if a unique ID already exists and has an associated Entity ID,
 
 You can update the entity_id used by Home Assistant where a unique_id is used:
 + Go to Devices & Services, Entities
-+ Find the entity that has an incorrect entity_id and click on it. A dialgoue box opens.
-+ Click on the gear in the dialogue box. This opens the details for the entity
-+ Edit the Entity ID and click Update.
++ Find the entity that has an incorrect Entity ID and click on it. A history dialgoue box opens.
++ Click on the gear in the dialogue box. The settings for the entity appear.
++ Edit the Entity ID and click Update to save the changes.
 
-![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f096b7a1-fd7a-4a3f-ae77-9cd8c7867d8a)
+Changing the Entity ID will disconnect the database history for the old Entity ID and start adding history for the new Entity ID. If the new Entity ID previously existed, the new Entity ID will inherit the previous history.
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/f096b7a1-fd7a-4a3f-ae77-9cd8c7867d8a" width=800>
 
