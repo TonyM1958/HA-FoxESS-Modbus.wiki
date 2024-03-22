@@ -1,10 +1,10 @@
-You will need to install and edit a number of files in Home Assistant to run the modbus integration. This page describes how to do this.
+You will need to install and edit files in Home Assistant to run the modbus integration. This page describes how to do this.
 
 If you are migrating between integrations, [read this first](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Migrating-between-integrations).
 
 ## Install Add-ons for Home Assistant
 
-You will need to be able to run a terminal session, view files and edit them in HA. Various add-ons are available to do this. If you haven't installed something already, Studio Code Server can do the job and that's what is used for the example screen shots here.
+You will need to be able to view files and edit them in HA. Various add-ons are available to do this. If you haven't installed something already, Studio Code Server can do the job and that's what is used for the example screen shots here.
 
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fcfad348-839b-413a-b8be-ba1bf08d59f0">
@@ -40,18 +40,15 @@ You will need to be able to run a terminal session, view files and edit them in 
 * Select the lines containing the integration settings and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
 * You need to select the modbus integration for your inverter model and connection method so just the line you want to use is active. To do this, alter the lines by adding # (comment out) or removing # (uncomment) the start of the relevant lines:
-  * If you have a **H1, AC or AIO inverter connected via an RS485 to USB adapter**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
-  * If you have a **H1, AC or AIO connected via an RS485 to LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_RS485_LAN.yaml'
-  * If you have a **KH inverter connected via an RS485 to USB adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485.yaml'
-  * If you have a **KH inverter connected via an RS485 TO LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusKH_RS485_LAN.yaml'
-  * If you have a **H3 inverter connected via an RS485 to USB adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485.yaml'
-  * If you have a **H3 inverter connected via an RS485 to LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH3_RS485_LAN.yaml'
+  * If you have connected via an RS485 to USB adapter**, use 'modbusH1_RS485.yaml' for the integration (already selected in the template)
+  * If you have connected via an RS485 to LAN adapter**, comment out the line containing 'modbusH1_RS485.yaml' and uncomment the line containing 'modbusH1_RS485_LAN.yaml'
+  * If you have a different model inverter, replace 'H1' in the modbus filename with 'H1G2' for H1 gen 2, 'KH' for K series or H3 forc3cphase. H1 works for AC1 and AIO so you don't need to make any changes if you have one of these.
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
 * Open 'template_secrets.yaml' and copy the lines with settings to the clipboard (ctl-c)
 * Open your 'secrets.yaml' file in CONFIG (create the file if it does not exist) and paste the lines from the clipboard (ctl-v)
 * The USB adapter port and slave address are configured already but you can update the settings if they are different in your case
-* If you connect by LAN, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter or your inverter LAN port
+* If you connect via a LAN adapter, update 'fox_inv1_ip_address' with the IP address allocated to your RS-485 to LAN adapter
 * Save your file
 
 Optionally, you may want to configure recorder to use MariaDB instead of SQLite, as this is supposed to work better as your history database size grows over time. To do this:
