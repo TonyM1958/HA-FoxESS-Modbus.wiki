@@ -40,8 +40,8 @@ You will need to be able to view files and edit them in HA. Various add-ons are 
 * Select the lines containing the integration settings and copy them to the clipboard (ctl-c)
 * Open the file 'configuration.yaml' in CONFIG and paste the integration settings from the clipboard (ctl-v)
 * You need to select the modbus integration for your inverter model and connection method so just the line you want to use is active. To do this, alter the lines by adding # (comment out) or removing # (uncomment) the start of the relevant lines:
-  * If you have connected via an RS485 to USB adapter**, use 'modbusXX_RS485.yaml' for the integration (already selected in the template)
-  * If you have connected via an RS485 to LAN adapter**, comment out the line containing 'modbusXX_RS485.yaml' and uncomment the line containing 'modbusXX_RS485_LAN.yaml'
+  * If you have connected via an RS485 to USB adapter, use 'modbusXX_RS485.yaml' for the integration (already selected in the template)
+  * If you have connected via an RS485 to LAN adapter, comment out the line containing 'modbusXX_RS485.yaml' and uncomment the line containing 'modbusXX_RS485_LAN.yaml'
   * **Change XX to match your inverter**. Set XX to 'H1' for H1, AC1 or AIO, 'H1G2' for H1 gen 2, 'KH' for K series or 'H3' for H3.
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
