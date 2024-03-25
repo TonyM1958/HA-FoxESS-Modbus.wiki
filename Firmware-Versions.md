@@ -1,12 +1,12 @@
 # H1 / AC1 with HV2600 v2:
 
-These are my firmware versions, installed in September / October 2023:
+## March 2024:
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1e47ff7b-d555-48ba-9533-de3cbdb9c512">
+
+## September 2023:
 
 <img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/72e5a40e-88db-4b98-b1e3-5468f45add91">
-
-Updated in March 2024:
-
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c30b1629-f076-4de9-abdd-1a9235f4fc75">
 
 ## Problems after upgrading
 
@@ -18,3 +18,19 @@ A common problem, following an inverter firmware upgrade, is that the inverter C
 + Go to Features, Meter/CT, Set, CT
 + Enter to set
 
+
+Another issue you may see are changes in the inverter total energy counters - especially Load Energy Total but others may be affected to. For example, following a firmware update, you may find Load Energy jumps by 1-2GWh. I've also seen changes in PV Energy Total, Output Energy Total, Charge and Discharge Energy Total by between 350kWh and 700kWh. There are no known fixes for these changes.
+
+There is a work around for Load Energy Total included in this integration by setting the input number Load Correction.
+
+<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a6e6380a-f5b1-4c56-baa8-f8a05d4f5205">
+
+
+To work out the correction:
++ Find the current value of Load Energy Total e.g. 201,542,635.5
++ Multiply by 10 (2,015,426,355) and convert to Hex (0x7820F733)
++ Take the first 4 digits of the result and set the next 4 digits to 0000 (0x78200000)
++ Convert this number to decimal (2,015,363,072) and divide by 10 (201,536,307.2)
++ Set your Load Correction to this value.
+
+This will take the entity Load Energy Total and work out the entity Load Energy Correction based on this.
