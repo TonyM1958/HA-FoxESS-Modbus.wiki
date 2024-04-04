@@ -1,3 +1,10 @@
+Firmware is the systems operating software, held in non volatile memory chips. Different subsystems within the inverter have specific firmware:
+
++ Master / Slave: controls the operation of the digital signal processor (DSP) chips. These are the heart of the inverter and manage power flow inside the inverter.
++ Manager: controls the ARM processor that manages inverter settings, charge times and schedules and communicates with the outside world via the data logger and RS485 using Modbus RTU.
++ BMS: manages charge and discharge of the batteries. The BMS communicates with the inverter over the CAN data connection from the inverter.
++ Batteries: monitors the state of the batteries charge, cell voltage and temperature. Communicates with the BMS over RS485.
+
 # H1 / AC1 with HV2600 v2:
 
 ## March 2024:
