@@ -5,6 +5,8 @@ Firmware is the systems operating software, held in non volatile memory chips. D
 + BMS: manages the charging, discharging and health of the batteries. The BMS communicates with the inverter over the CAN data connection from the inverter.
 + Batteries: monitors the state of the batteries charge, cell voltage and temperature. Communicates with the BMS over an RS485 'daisy chain' from one battery to the next. The first battery connected to the BMS is Battery 1, then Battery 2 etc.
 
+Firmware versions are product specific and will be different depending on the model number of your inverter and your batteries. For example, H1 and H1-G2 and V1 and V2 batteries are completely different products.
+
 Firmware updates are normally done by your installer but may also be requested from Fox support. Some firmware updates are required to enable new features, such as Mode Scheduler and Force Discharge work mode.
 
 # H1 / AC1 with HV2600 v2:
