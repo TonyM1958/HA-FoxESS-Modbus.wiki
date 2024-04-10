@@ -65,7 +65,7 @@ You can also offset your house consumption during Force Discharge by manually se
 
 ## Schedules
 
-Schedules, also known as strategy periods, are supported on H1/AC1 inverters from Master firmware 1.68. These allow you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
+Schedules, also known as strategy periods, are supported with updated firmware on various inverter e.g. H1/AC1 Master firmware 1.68 and later and are managed using Mode Scheduler. This allows you to set up to 8 time periods where a specific work mode will be active. The work modes include: Self Use, Feed In First, Backup, Force Charge and Force Discharge. Each strategy period includes an asociated Minimim On Grid SoC setting that over-rides any battery settings.
 
 Schedules can be enabled / disabled as a block or individually. When schedules are enabled on the inverter, changes to work mode, export limit and min SoC are disabled via the inverter front panel and battery charge settings are cleared.
 
