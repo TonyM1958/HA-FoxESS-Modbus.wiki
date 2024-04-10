@@ -13,7 +13,7 @@ If the house load is being supplied from PV and there is power remaining, the in
 
 When the batteries are full, the inverter will send excess PV power to the house. If this exceeds the house load, power flows back out into the grid as export. The inverter monitors the power being exported via the CT clamp or meter on the incoming supply.
 
-If there is an export limit set and this is achieved, or if the inverter reaches it maxiumum output, and the batteries are full, it will back off the power being generated from PV (known as clipping).
+If there is an export limit set that is reached or if the inverter reaches it maxiumum output, and the batteries are full, it will reduce the power being generated from PV (known as clipping) to balance the overall power generation and consumption.
 
 ## Feed In First
 
@@ -23,11 +23,11 @@ In this mode, the inverter allocates PV power allocation as follows:
 2. Export 
 3. Battery Charging 
 
-The house load is still met first in feed in first mode because the load is a shunted across the grid supply, so the inverter cannot export without first satisfying the house load. Where there is no PV power e.g. at night, the inverter will supply the house load from the batteries and there will be no export.
+The house load is met first in feed in first mode because the load is connected across the grid supply (so the inverter cannot export without first satisfying the house load). Where there is no PV power e.g. at night, the inverter will supply the house load from the batteries and there will be no export.
 
-If there is an export limit set on the inverter, and there is still excess PV power, the inverter will use the excess to charge the batteries. Once the batteries are fully charged, the inverter will clip the PV power to match the house load and export limit.
+If there is an export limit set on the inverter, and there is still excess PV power, the inverter will use the excess to charge the batteries. Once the batteries are fully charged, the inverter will clip to balance the PV power genration to match the house load and export limit.
 
-_When you are export limited and operating in Feed In First work mode, it appears to be benfecial to have space in your batteries. The inverter stores excess solar generation in the battery and recovers this during breaks (e.g. clouds pass over), maintaining your export. This maximises your energy export and reduces the clipping that happens when your batteries are full._
+_When you are export limited and operating in Feed In First work mode, the inverter stores excess solar generation in the battery and recovers this during breaks (e.g. clouds pass over), to maximise your export. This reduces the clipping that happens when your batteries are full but can also lead to some discharging of your batteries in favour of export._
 
 ## Backup
 
@@ -41,7 +41,7 @@ The main goal of this mode is to keep the batteries charged so they can be used 
 
 PV power generated is first used for the house load and then to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be exported, up to the export limit. Above this, PV generation will be clipped. So far as PV generation is concerned, this is the same as Self Use work mode.
 
-The difference that the battery does not discharge. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the BMS runs from the batteries. Typically, this consumes around 30-40W, causing the battery SoC to drop over time.
+The difference with this mode is that the battery is not discharged. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the system runs from the batteries causing the battery SoC to drop steadily over time.
 
 ## Force Charge Work Mode
 This work mode can only be set as part of a schedule / strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
