@@ -95,6 +95,18 @@ automation: !include automations.yaml
 ## PV Output
 Optionally, you can also configure updates of your generation and consumption data to pvoutput.org. Instructions for doing this are provided [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/PV-Output#daily-updates). If you have installed this integration, the file 'rest_command.yaml' already exists and there are template entries for 'configuration.yaml' and 'secrets.yaml' that you can use. You will need to create and configure the automation (described above).
 
+## Adding your own templates
+*Advanced Users*. This integration includes templates from the file custom_components/HA-FoxESS-Modbus/template.yaml. By default, there is just one template include file. You cannot edit this file to add your own templates as any changes will be over-written during an update.
+
+You can however modify the configuration so you can add your own template files. Here is an outline of how to do this:
++ create a new folder called 'templates' under /CONFIG
++ create a symbolic link to the file ../custom_components/HA-FoxESS-Modbus/template.yaml in 'templates' (ln -s \<file\>)
++ modify configuration.yaml so the template include looks like this:
+```
+template: !include_dir_merge_list templates
+```
++ add your own yaml files containing templates into the folder 'templates' (copy the format / indentation used by the existing file)
+
 ## Alternative Integration
 
 If you want to use the original Stealthchesnut integration, you can use this command to download and install the files:
