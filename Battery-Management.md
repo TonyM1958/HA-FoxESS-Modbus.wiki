@@ -21,8 +21,6 @@ The BMS presents the amount of energy held in the batteries, calculated as the %
 
 The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
-The opposite of SoC is SoD or State of Discharge. This is simply calculated as SoD = (100% - SoC).
-
 ## BMS kWh Remaining (Residual)
 When connected via RS485, you can read the amount of energy in kWh the BMS thinks is stored in the batteries, using the sensor 'BMS kWh Remaining'. This reading allows you to understand the battery capacity better as you can see the value in kWh when the battery state of charge is reading 100%.
 
