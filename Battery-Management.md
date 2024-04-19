@@ -28,12 +28,13 @@ When connected via RS485, you can read the amount of energy in kWh the BMS think
 
 In the Fox cloud data and Energy Stats app, the same value is called Residual. In Energy Stats, tap the battery SoC % to see the battery residual kWh.
 
+## Depth of Discharge (DoD)
+The minimum amount of charge that should be retained for the health of the batteries. Fox batteries have a recommended DoD of 90%.
+
 ## Minimum State of Charge (Min Soc)
 Normally set to 10%.
 
 Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Note that for 4 x HV2600 with a nominal capacity of 10.24 kWh, 90% usable and 10% minimum state of charge, the effective usable capacity is 80% or 8.34 kWh.
-
-Related to Min SoC, Depth of Discharge (DoD) is the maximum amount the battery can be discharged without causing permanent damage. Typically, this is specified as 90%, corresponding to a Min Soc of 10%.
 
 Once the batteries get to Min Soc, the inverter will stop using the batteries. However, the BMS is powered by the batteries and draws around 30w so SoC will continue to drop over time. Once SoC gets to around 3% below the minimum you have set, the BMS will request charge from grid via the inverter to top the battery back up to Min Soc. This is perfectly normal, so do not be alarmed if you see the battery showing 6% or 7% after setting min_soc to 10%.
 
@@ -117,7 +118,7 @@ Most batteries are specified with a life of between 4,000 and 6,000 cycles. The 
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
 + **Battery Warranty Remaining:** this is calculated using the battery energy throughput to date and the energy allowance given in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Data-Sheets,-Manuals-and-Videos#batteries)
 
-The reduction in battery capacity with age can be monitored and used to calcualte:
+The reduction in battery capacity with age can be monitored and used to calculate:
 
 + **Battery SoH (State of Health):** this is the ratio of the current battery capacity divided by the battery capacity when new, expressed as %.
 
