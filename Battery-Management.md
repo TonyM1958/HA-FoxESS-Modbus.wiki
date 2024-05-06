@@ -30,7 +30,7 @@ In the Fox cloud data and Energy Stats app, the same value is called Residual. I
 The minimum amount of charge that should be retained for the health of the batteries. Fox batteries have a recommended DoD of 90%.
 
 ## Minimum State of Charge (Min Soc)
-Normally set to 10%.
+Also called System Min SoC and Normally set to 10%.
 
 Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Note that for 4 x HV2600 with a nominal capacity of 10.24 kWh, 90% usable and 10% minimum state of charge, the effective usable capacity is 80% or 8.34 kWh.
 
@@ -38,7 +38,7 @@ Once the batteries get to Min Soc, the inverter will stop using the batteries. H
 
 ## Minimum State of Charge On Grid (Min Soc On Grid)
 
-Also normally set to 10%.
+Also called Battery Reserve Capacity and normally set to 10%.
 
 This is a secondary setting for the minimum state of charge when grid power is present. For the most part, this is the setting that determines when the batteries will stop being used. Setting this higher than 10% will reserve battery power for a grid outage. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If there is a grid outage, the batteries could be used (via an EPS switch) to supply emergency power until the battery charge drops to 10%.
 
