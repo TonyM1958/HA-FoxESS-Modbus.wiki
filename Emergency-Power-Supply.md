@@ -45,7 +45,9 @@ In the UK, it is illegal to connect an off-grid power supply to any of the incom
 + a switch that links EPS N to local earth when the inverter is operating off-grid
 + a switch that disconnects grid E from EPS N when the inverter is operating off-grid
 
-An example arrangement with a 3 pole change-over switch is illustrated below:
+Some new Fox inverters (mid 2024) include an internal relay to provide EPS N and local earth bonding when off-grid. However, most older inverters require this to be provided externally as part of the switching arrangement. There are various ways that this can be done so you should consult your installer or electrician.
+
+An example arrangement with a 3 pole change-over switch is illustrated below to help you understand the functionality:
 
 ![image](https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/974c4631-961a-406d-a44c-70c65f2637e8)
 
