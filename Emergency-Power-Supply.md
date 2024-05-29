@@ -31,11 +31,11 @@ Alternatively:
 <br>
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e16b7555-0199-4d00-b710-4d50f60293cb">
 
-Internal bypass mode should not be used for hard wired EPS loads.
+Internal bypass mode should not be used for hard wired EPS loads. It is only suitable for Class 2 devices (ones that are double insulated and do not require an earth connection).
 
 ## EPS Wiring (external bypass mode)
 
-Where higher loads or whole house EPS is required, an external change-over or automatic transfer switch should be used.
+Where higher loads or whole house EPS is required with Class 1 appliances, an external change-over or automatic transfer switch should be used with an earth ground rod.
 
 The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
 
@@ -45,7 +45,7 @@ In the UK, it is illegal to connect an off-grid power supply to any of the incom
 + a switch that links EPS N to local earth when the inverter is operating off-grid
 + a switch that disconnects grid E from EPS N when the inverter is operating off-grid
 
-Some new Fox inverters (mid 2024) include an internal relay to provide EPS N and local earth bonding when off-grid. However, most older inverters require this to be provided externally as part of the switching arrangement. There are various ways that this can be done so you should consult your installer or electrician.
+Some new Fox inverters (mid 2024 onwards) include an internal relay to provide EPS N and local earth bonding when off-grid. However, most older inverters require this to be provided externally as part of the switching arrangement. There are various ways that this can be done so you should consult your installer or electrician.
 
 An example arrangement with a 3 pole change-over switch is illustrated below to help you understand the functionality:
 
