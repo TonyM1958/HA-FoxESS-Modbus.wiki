@@ -35,7 +35,7 @@ Internal bypass mode should not be used for hard wired EPS loads. It is only sui
 
 ## EPS Wiring (external bypass mode)
 
-Where higher loads or whole house EPS is required with Class 1 appliances, an external change-over or automatic transfer switch should be used with an earth ground rod.
+Where higher loads or whole house EPS is required with Class 1 appliances, an external change-over or automatic transfer switch must be used with an local earth rod.
 
 The main consideration here is how EPS N is connected to local E when the inverter is operating off-grid for Class 2 installations (where applicances are not double insulated and EPS N must be bonded to local E).
 
