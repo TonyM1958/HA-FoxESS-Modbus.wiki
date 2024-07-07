@@ -56,8 +56,7 @@ EP
 
 
 Warranty Policy:
-+ [Warranty Policy v2.8](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13417664/BATTERY.WARRANTY.UK.-V2.8.pdf)
-+ [Warranty Policy v3.0](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/13968510/BATTERY-WARRANTY.UK.-V3.0.pdf)
++ [Warranty Policy v4.1 (UK)](https://github.com/user-attachments/files/16120009/BATTERY-WARRANTY.UK.-V4.1.pdf)
 
 
 ## Data Logger / App
