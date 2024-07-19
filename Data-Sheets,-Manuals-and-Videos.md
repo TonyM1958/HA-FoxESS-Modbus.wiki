@@ -12,7 +12,7 @@ H1 / AC1 Series:
 + [Fox ESS H1/AC1 Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365139/HybridAC-Datasheet.pdf)
 + [Fox ESS H1/AC1 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11365127/Fox.Inverter.Manual.pdf)
 + [Fox ESS H1/AC1-G2-Datasheet](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/15062800/EN-H1-G2-Datasheet-V1.5-3.28.pdf)
-+ [Fox ESS H1/AC1-G2 User Manual](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/15062810/EN-H1AC1.G2.-Manual-V1.4.pdf)
++ [Fox ESS H1/AC1-G2 User Manual](https://github.com/user-attachments/files/16309588/EN-H1AC1.G2.-Manual-V1.6.pdf)
 
 
 KH / KA Series:
@@ -56,8 +56,7 @@ EP
 
 
 Warranty Policy:
-+ [Warranty Policy v4.1 (UK)](https://github.com/user-attachments/files/16120009/BATTERY-WARRANTY.UK.-V4.1.pdf)
-
++ [Warranty Policy v4.1 (UK)](https://github.com/user-attachments/files/16309605/BATTERY-WARRANTY.UK.-V4.1-.pdf)
 
 ## Data Logger / App
 + [Installation Guide](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579737/WIFI.pdf)
