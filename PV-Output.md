@@ -133,7 +133,7 @@ template:
 ```
 
 * After adding the template code, go to Developer Tools and click CHECK CONFIGURATION. IF HA reports an error, try adding (or removing) 1 level of indentation to the whole code block, save the file and check again
-* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sensor.pv_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these. If you wish to disable a sensor, add X to the end of the name so data for that sensor is not uploaded
+* Depending on which integration you are using, you may need to change the names of some of the sensors. For example, if your integration presents 'sesnor.pv_energy_today' or 'sensor.solar_energy_today', 'sensor.feed_in_energy_today', 'sensor.load_energy_today' and 'sensor.grid_consumption_energy_today', it is recommended you use these. If you wish to disable a sensor, add X to the end of the name so data for that sensor is not uploaded
 * Go to Settings, Automations and CREATE a new AUTOMATION, click the three dots and select Edit in YAML and paste the following code, replacing the default yaml:
 
 ```
