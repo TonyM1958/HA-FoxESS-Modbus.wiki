@@ -113,6 +113,8 @@ When the cell temperature is too high or too low, the BMS will limit the charge 
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/675328fc-0548-4312-b730-882beb42c11a">
 
+<i>This chart was produced in 2023 and there is evidence to suggest that it has been updated with the latest BMS firmware. It looks like the cell temperatures have been raised so the current de-rating is now higher than this as we are seeing de-rating to 15A with a cell temperature below 21C.</i>
+
 The effect of current limiting on battery charging depends on the inverter power rating and the number of batteries. For example, if you have a 5kW inverter and 4 x HV batteries, the battery voltage is around 212v. The normal charge power is 4.85kW and the charge current is 22A (97% of 5kW / 212v). The battery charge rate will not be reduced until the lowest cell temperature drops below 10C, when the charge power will be reduced to 3.18kW (212 x 15)
 
 The same inverter with 2 x HV batteries has a battery voltage around 108v. The inverter has a 35A current limit. The normal charge power is now 3.78kW, even with a 5kW inverter as it is limited at 35A (108 x 35). When the lowest cell temperature drops below 20C, the current limit is reduced to 25A and the charge power drops to 2.7kW (108 x 25). When the lowest cell temperature drops below 10C, the charge power drops to 1.62kW (108 x 15). 
