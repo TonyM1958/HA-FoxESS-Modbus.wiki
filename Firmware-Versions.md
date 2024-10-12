@@ -9,17 +9,32 @@ Firmware versions are product specific and will be different depending on the mo
 
 Firmware updates are normally done by your installer but may also be requested from Fox support. Some firmware updates are required to enable new features, such as Mode Scheduler and Force Discharge work mode.
 
-# H1 / AC1 with HV2600 v2:
+## H1 / AC1:
 
-## March 2024:
+Mode Scheduler is supported from Manager 1.68. Force Discharge requires Manager 1.70 or later.
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/1e47ff7b-d555-48ba-9533-de3cbdb9c512">
+```
+Manager: 1.74
+Master:  1.65
+Slave:   1.02
+```
 
-## September 2023:
+## HV2600 v2:
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/72e5a40e-88db-4b98-b1e3-5468f45add91">
+```
+Master: M00.01.014
+Slave:  Snn.00.01.10
+```
 
-## Problems after upgrading
+## H1-G2 / AC1-G2:
+
+```
+Manager: 1.44
+Master:  1.27
+Slave:   1.02
+```
+
+# Problems after upgrading
 
 A common problem, following an inverter firmware upgrade, is that the inverter CT clamp is disabled. It isn't clear why this happens, but its possible this is done as part of the upgrade to effectively put the inverter into a passive mode. If the inverter does not output power to your house following a firmware update:
 
