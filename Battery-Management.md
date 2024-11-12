@@ -1,8 +1,8 @@
 This page provides notes on batteries, parameters that control charge and discharge and maintenance.
 
-## Battery Capacity
+## Battery Rated Capacity
 
-Each battery has a data sheet capacity. These are probably not what you think, as the names are only an approximation to the actual capacity:
+Each battery has a rated capacity, given in the data sheet. The names are only an approximation to the actual rated capacity:
 
 * HV2600 = 2.56 kWh
 * Mira HV25 = 2.45 kWh
@@ -11,15 +11,19 @@ Each battery has a data sheet capacity. These are probably not what you think, a
 * ECS4300H = 4.14 kWh
 * ECS4800 = 4.66 kWh
 
-To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh.
+To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification.
+
+## Battery Current Capacity
+
+The capacity of a battery reduces with use so the current capacity is always the same or less than the rated capacity. The ratio of current capacity to rated capacity is called the State of Health (SoH - see below).
 
 ## Depth of Discharge (DoD)
 
-The minimum amount of charge that should be retained for the health of the batteries. Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Fox batteries have a recommended DoD of 90%, meaning that 90% of the capacity is available and 10% is reserved. 
+The minimum amount of charge that should be retained for the health of the batteries. Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Fox batteries have a recommended DoD of 90%, meaning that 90% of the current capacity is available and 10% is reserved. 
 
 ## State of Charge (SoC)
 
-SoC shows the amount of energy held in the batteries, calculated as the % of current battery energy divided by the battery capacity.
+SoC shows the amount of energy held in the batteries, calculated as the % of current battery energy divided by the current capacity.
 
 The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
@@ -97,11 +101,13 @@ Most batteries are specified with a life of between 4,000 and 6,000 cycles. The 
 
 ## Battery SoH
 
-Battery SoH or State of Health shows how much the battery capacity degrades over time. When the battery is new, this value should be 100% but it will reduce with the amount of charge and discharge energy passed through the battery (Energy Throughput).
+Battery SoH or State of Health shows how much the battery capacity degrades over time, referred to as Calendar Ageing. When the battery is new, this value should be 100% but it will reduce with the amount of charge and discharge energy passed through the battery (Energy Throughput).
 
 SoH = Residual Capacity in kWh / Battery Specification in kwH x 100
 
 Fox provides a battery performance warranty. This varies across products but typically the SoH is guaranteed to be 70% or more after 10 years, subject to a maximum Energy Throughput.
+
+Although calendar ageing implies a linear reduction in capacity over time, this is not the case. The capacity of a new battery falls in relation to Energy Throughput. The rate of decline is highest in the first 12 months and tends to flatten after this. The rate of decline is also determined by the size and the way the battery is used. A small battery that is fully charged and discharged every day has a higher relative energy throughput than a larger battery that is only partially charged and discharged every day. The regular use of Force Discharge also accelerates the fall in SoH as it directly adds to the Energy Throughput.
 
 ## Battery Temperature
 
