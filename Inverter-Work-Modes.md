@@ -31,7 +31,7 @@ _When you are export limited and operating in Feed In First work mode, the inver
 
 ## Backup
 
-In this mode, the inverter allocates PV power generation as follows:
+This work mode is available on some inverters. In this mode, the inverter allocates PV power generation as follows:
 
 1. House Load
 2. Battery Charging
@@ -42,6 +42,15 @@ The main goal of this mode is to keep the batteries charged so they can be used 
 PV power generated is first used for the house load and then to charge the batteries. When the batteries reach 100% or the limit set for charge current, excess PV power will be exported, up to the export limit. Above this, PV generation will be clipped. So far as PV generation is concerned, this is the same as Self Use work mode.
 
 The difference with this mode is that the battery is not discharged. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the system runs from the batteries causing the battery SoC to drop steadily over time.
+
+##Peak Shaving Mode
+This work mode is available on some inverters. This mode allows you to limit your peak grid import by setting a threshold SoC and a power limit. When the battery SoC is greater than the threshold SoC you have set, the inverter operates in Self Use mode, using the battery to supply your consumption, reducing your import.
+
+When the battery SoC is at, or below the threshold SoC, your consumption is supplied by the grid as long as this consumption is below the power limit. If your consumption goes above the set power limit, the inverter steps in to supply the difference between your consumption and the power limit. This reduces the peaks in your consumption and is used in regions where there is a penalty if your peak import exceeds your allocated power limit.
+
+When the battery SoC is below the threshold SoC and your consumption is less than the power limit, the inverter will consume grid power to recharge the battery back up to your threshold SoC. In this way, the inverter maintains the battery charge to allow it to continue peak shaving.
+
+If the battery drops to Min SoC (on grid), the inverter stops peak shaving and all of your consumption is drawn from the grid.
 
 ## Force Charge Work Mode
 This work mode can only be set as part of a schedule / strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
