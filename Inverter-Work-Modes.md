@@ -43,7 +43,7 @@ PV power generated is first used for the house load and then to charge the batte
 
 The difference with this mode is that the battery is not discharged. When PV power is less than the house load (including at night, when there is no PV generation) the remainder of the house load is drawn from the grid. Although this conserves the battery, some charge will still be consumed as the system runs from the batteries causing the battery SoC to drop steadily over time.
 
-## Peak Shaving Mode
+## Peak Shaving
 This work mode is available on some inverters. This mode allows you to limit your peak grid import by setting a threshold SoC and a power limit. When the battery SoC is greater than the threshold SoC you have set, the inverter operates in Self Use mode, using the battery to supply your consumption, reducing your import.
 
 When the battery SoC is at, or below the threshold SoC, your consumption is supplied by the grid as long as this consumption is below the power limit. If your consumption goes above the set power limit, the inverter steps in to supply the difference between your consumption and the power limit. This reduces the peaks in your consumption and is used in regions where there is a penalty if your peak import exceeds your allocated power limit.
