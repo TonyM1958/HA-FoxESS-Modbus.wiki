@@ -1,8 +1,8 @@
 EPS or Emergency Power Supply is an option with Fox ESS inverters. It is a separate output from the inverter that is generated using the batteries when grid power is lost.
 
-## EPS Connection
+## EPS Port
 
-You need to specifically wire the inverter EPS output to loads that you want to power when the grid is lost. You cannot use EPS to power your whole house through your grid connection / consumer unit. You should note that:
+You need to specifically wire the inverter EPS output port to loads that you want to power when the grid is lost. You should note that:
 
 * EPS output is limited to the power rating of your inverter
 * Inductive loads, such as motors, can cause the EPS circuit to trip
