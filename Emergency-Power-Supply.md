@@ -11,10 +11,14 @@ More detail on the configuration, type of loads and switching that is required a
 
 ### Internal Bypass mode:
 
+Internal bypass mode is also known as UPS mode with later inverter firmware. This is because the EPS port on the inverter is powered from the grid when grod power is available and is powered by the inverter when grid power is not available. Although it is called UPS mode, there is a switch over time of up to 1 second so this mode may not keep devices powered as it switches. For sensitive devices (such as a computer or router) that you don't want to reboot during switch over, you may need to use an external UPS.
+
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/c73b8444-8909-4455-bc7f-96c53a928f5b">
 
 
 ### External Bypass mode:
+
+External bypass mode uses a separate (external) switch to connect the EPS circuits to grid power when available and to the inverter EPS port when grid power is not available.
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/fba5fb18-9bfd-482a-b387-02c68dfa25e7">
 
