@@ -41,6 +41,6 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/987208d0-d0f2-4b9b-ae97-e66deb4acb2e">
 
-
+If you want to setup Home Assistant, how I did this is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Installing-Home-Assistant-on-a-USFF-PC).
 
 
