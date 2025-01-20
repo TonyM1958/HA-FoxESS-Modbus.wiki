@@ -1,4 +1,11 @@
-## Hardware
+
+## Wire up the Modbus RS-485 Adapter
+
+Various adapters can be used to connect to your inverter Modbus. I use a simple USB adapter as described [here](https://github.com/nathanmarlor/foxess_modbus/wiki/RUNCCI-YUN-USB-to-RS485-Converter).
+
+Other adapter and integration options are also described [here](https://github.com/nathanmarlor/foxess_modbus/wiki).
+
+## Host Hardware
 I use a Dell Optiplex 7010 USFF PC as my HA host. This has a core i5 processor, 8GB of RAM and a 128GB SSD 2.5 inch SATA drive. Running with 30 days of history, it looks like this using system monitor:
 
 <img src="https://user-images.githubusercontent.com/63789168/236686415-80ff36d9-2478-49bd-a4d5-8ec859cd8883.png">
@@ -22,6 +29,7 @@ You need to ensure the following are configured in the PC BIOS:
 + Secure boot is disabled
 
 Connect the SATA disk to the PC and power on. It should boot HAOS and display the MAC address and IP address it gets from DHCP on the screen. You should configure a DHCP reserved address so your HA host keeps the same address. You should now be able to connect to [Home Assistant](http://homeassistant.local:8123) from your PC browser and finish configuring Home Assistant.
+
 
 ## Installing HA-FoxESS-Modbus
 
