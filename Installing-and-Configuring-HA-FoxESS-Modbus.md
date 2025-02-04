@@ -33,7 +33,8 @@ You will need to be able to view files and edit them in HA. Various add-ons are 
 * Expand custom_components, HA-FoxESS-Modbus to see the files
 * HA-FoxESS-Modbus contains templates for updating configuration.yaml and secrets.yaml in your CONFIG folder
 
-<img src="https://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/98d1f45a-14e8-4cb7-9591-09e4f6d46cf4">
+![image](https://github.com/user-attachments/assets/e2f2585d-f6aa-4421-b011-061dd7847ee6)
+
 
 * Open 'template_configuration.yaml'
 * Select the lines containing the integration settings and copy them to the clipboard (ctl-c)
