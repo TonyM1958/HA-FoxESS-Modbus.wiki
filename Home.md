@@ -35,11 +35,9 @@ Notes and information I found useful. Click on a topic on the right hand side.
 
 <img src="http://user-images.githubusercontent.com/63789168/235322881-bb601ca8-175a-495f-b7b9-12465ad87643.jpg" height="200">
 
-
-
 ## Dashboard
 
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/987208d0-d0f2-4b9b-ae97-e66deb4acb2e">
+![image](https://github.com/user-attachments/assets/7f541aff-6ce1-4502-8a7f-3c54d7f7ba19)
 
 If you want to setup Home Assistant, how I did this is described [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Installing-Home-Assistant-on-a-USFF-PC).
 
