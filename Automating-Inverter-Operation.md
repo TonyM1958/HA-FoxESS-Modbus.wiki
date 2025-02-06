@@ -141,7 +141,7 @@ remote_power:
   step: 0.1
 ```
 
-'Remote Enable' is a button to turn remote control ON and OFF is an Input Boolean:
+'Remote Enable' is a button to turn remote control ON and OFF and is an Input Boolean:
 
 ```
 remote_enable:
