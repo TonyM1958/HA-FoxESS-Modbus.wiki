@@ -56,7 +56,7 @@ The integration includes a facility to manually trigger Force Charge or Force Di
 
 ![image](https://github.com/user-attachments/assets/63fee540-61f3-4331-b010-d2eb9c0f3e4e)
 
-You set the Time and Power values and simply flip the Remote Enable to ON to start or OFF to stop the command. This section describes how to this up.
+You set the Time and Power values and simply flip the Remote Enable to ON to start or OFF to stop the command. This section describes how to set this up.
 
 This uses the inverter remote control Modbus registers:
 
