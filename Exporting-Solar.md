@@ -27,7 +27,7 @@ Once you have the relevant documents, you can apply to an energy supply company 
 When everything is setup, your energy supplier will pay you for each kWh you export, normally by crediting your energy account.
 
 ## 10 minute Grid Volt Fault
-Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed, or you may get Error Code 27 or 27 (Grid Voltage / Frequency fault). The inverter may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
+Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed (or you may get Error Code 26 or 27, Grid Voltage / Frequency fault). The inverter may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
 
 In the UK, the grid voltage specification is 230v AC -6% + 10% and 50Hz +/- 0.5%, giving a voltage range of between 216.2v and 253.0v and a frequency range of between 49.75Hz and 50.25Hz. To export power to the grid, the inverter has to increase it's output voltage to push power back down your supply cable into the grid. There is a small but significant resistance in the inverter wiring, circuit breakers, meters, fuses and the grid supply cable that runs to your house that the inverter has to overcome.
 
