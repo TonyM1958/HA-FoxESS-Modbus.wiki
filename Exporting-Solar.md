@@ -27,19 +27,19 @@ Once you have the relevant documents, you can apply to an energy supply company 
 When everything is setup, your energy supplier will pay you for each kWh you export, normally by crediting your energy account.
 
 ## 10 minute Grid Volt Fault
-Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed. It may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
+Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed, or you may get Error Code 27 or 27 (Grid Voltage / Frequency fault). The inverter may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
 
-In the UK, the grid voltage specification is 230v AC 50Hz RMS, -6% + 10%, giving a voltage range of between 216.2v and 253.0v. To export power to the grid, the inverter has to increase it's output voltage to push power back down your supply cable into the grid. There is a small but significant resistance in the inverter wiring, circuit breakers, meters, fuses and the grid supply cable that runs to your house that the inverter has to overcome.
+In the UK, the grid voltage specification is 230v AC -6% + 10% and 50Hz +/- 0.5%, giving a voltage range of between 216.2v and 253.0v and a frequency range of between 49.75Hz and 50.25Hz. To export power to the grid, the inverter has to increase it's output voltage to push power back down your supply cable into the grid. There is a small but significant resistance in the inverter wiring, circuit breakers, meters, fuses and the grid supply cable that runs to your house that the inverter has to overcome.
 
 So, for example, if your normal grid supply voltage is at the upper limit of 250v, the inverter will need to generate a higher voltage than this. The more power you export, the higher the voltage needs to be. This can also be made worse on sunny days if other houses in your street have solar as the sun shines on all your houses at the same time and this makes the grid voltage in your shared supply cable rise even further.
 
 Your inverter constantly monitors the grid voltage via it's connection, including the voltage it generates. For safety reasons, if this voltage exceeds a threshold, the inverter shuts down. There are many reasons for this, for example, if your grid supply cable developed a fault, the inverter might generate a dangerously high voltage that would damage the appliances in your house.
 
-A 10 minute grid voltage fault occurs when the inverter detects the average AC grid voltage is higher than allowed. It disconnects itself from the grid for 10 minutes and then tries to reconnect again. However, often the cause of the high voltage is the inverter itself pushing up the local voltage to deliver export power.
+A grid voltage fault occurs when the inverter detects the average AC grid voltage is higher than allowed. It disconnects itself from the grid for 10 minutes and then tries to reconnect again. However, often the cause of the high voltage is the inverter itself pushing up the local voltage to deliver export power.
 
 If this happens, there are number of things you can do:
 
-+ Go to [foxesscloud](http://foxesscloud.com), Devices, Inverter, More Options and check the history for RVolt. Look for peaks and troughs outside the range 220v to 250v
++ Go to [foxesscloud](http://foxesscloud.com), Devices, Inverter, More Options and check the history for RVolt. Look for peaks and troughs outside the range 220v to 250v. You can also access this data via Energy Stats using the Parameters tab.
 + Get the cables to your inverter checked to ensure they are properly connected and tightened down
 + Contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v.
 + Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para, Vac 10min Avg. Do not exceed 262v.
