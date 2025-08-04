@@ -78,7 +78,7 @@ Schedules, also known as strategy periods, are supported with updated firmware o
 
 Schedules can be enabled / disabled as a block or individually. When schedules are enabled on the inverter, changes to work mode, export limit and min SoC are disabled via the inverter front panel and battery charge settings are cleared.
 
-<b><i>If there are gaps in your schedule periods, the settings from the last active period will be retained. When you disable Mode Scheduler, the last active settings will also be retained until you change them manually - this includes your work mode and Min SoC</b></i>
+<b><i>If there are gaps in your schedule periods, the work mode will default to Self Use work mode with the Min SoC from the last active period. When you disable Mode Scheduler, the last active work mode and Min SoC setting will be retained until you change them manually.</b></i>
 
 This page shows you how you can configure work mode schedules using foxesscloud.com. You can also configure schedules using the Fox apps and Energy Stats. In some cases, this feature is referred to as Mode Scheduler.
 
