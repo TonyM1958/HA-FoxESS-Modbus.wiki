@@ -78,6 +78,8 @@ Schedules, also known as strategy periods, are supported with updated firmware o
 
 Schedules can be enabled / disabled as a block or individually. When schedules are enabled on the inverter, changes to work mode, export limit and min SoC are disabled via the inverter front panel and battery charge settings are cleared.
 
+<b><i>If there are gaps in your schedule periods, the settings from the last active period will be retained. When you disable Mode Scheduler, the last active settings will also be retained until you change them manually - this includes your work mode and Min SoC</b></i>
+
 This page shows you how you can configure work mode schedules using foxesscloud.com. You can also configure schedules using the Fox apps and Energy Stats. In some cases, this feature is referred to as Mode Scheduler.
 
 <img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/b6a6b90b-1afa-4520-9185-ab219e2179d8">
@@ -96,7 +98,7 @@ When setting times, the end time must come after the start time, so you cannot s
 
 When setting Force Charge work mode, do not set Min SoC to 100% as your battery will be unable to discharge after it charges. Just use your normal Min SoC value e.g. 10%.
 
-If you want to charge your battery to a set level, you can use a strategy period with a higher Min Soc setting in Self Use work mode instead of Force Charge. If your battery is higher than this, it will discharge until you get down to Min Soc and then you will run from the grid. If you battery is lower, you will run from the grid and the BMS will request charge and your battery Soc will drift up until it reaches Min Soc. This charges at a reduced rate so you may need to set the period to cover the full time of your cheap rate in order to achieve your target Min Soc.
+If you want to charge your battery to a set level, you can use a strategy period with a higher Min Soc setting instead of Force Charge. If your battery is higher than this, it will discharge until you get down to Min Soc and then you will run from the grid. If you battery is lower, you will run from the grid and the BMS will request charge and your battery Soc will drift up until it reaches Min Soc. This charges at a reduced rate so you may need to set the period to cover the full time of your cheap rate in order to achieve your target Min Soc.
 
 To activate a template, go to the tab 'Template', select your template and Enable it:
 
