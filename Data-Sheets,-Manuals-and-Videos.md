@@ -57,6 +57,7 @@ EP
 
 Warranty Policy:
 + [Warranty Policy v4.1 (UK)](https://github.com/user-attachments/files/16309605/BATTERY-WARRANTY.UK.-V4.1-.pdf)
++ [Warranty Policy v4.2 (UK)](https://github.com/user-attachments/files/22027562/BATTERY-WARRANTY.UK.-V4.2-20250313.pdf)
 
 ## Data Logger / App
 + [Installation Guide](https://github.com/TonyM1958/HA-FoxESS-Modbus/files/11579737/WIFI.pdf)
