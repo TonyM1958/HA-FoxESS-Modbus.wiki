@@ -52,16 +52,22 @@ When the battery SoC is below the threshold SoC and your consumption is less tha
 
 If the battery drops to Min SoC (on grid), the inverter stops peak shaving and all of your consumption is drawn from the grid.
 
-## Force Charge Work Mode
-This work mode can only be set as part of a schedule / strategy period (see below) and charges the battery from the grid using your max inverter power or max charge current, charging up to your Max SoC setting. Force Charge work mode differs from the 'Charge from Grid' battery setting in that, PV generation remains available when charging from grid (reducing the power drawn from the grid), but it is disabled in Force Charge Work Mode so all charge power is drawn from the grid.
+## Force Charge
+This work mode can only be set as part of a schedule / strategy period (see below) and charges the battery from the grid using PV or grid power up to your inverter rating or max charge current (whichever is lower), charging up to your Max SoC setting.
 
-There is no way to set 'Force Charge' (where the batteries do not discharge) using strategy periods. Instead, set a period where the work mode is Backup if you need to preserve the battery charge.
+Force Charge is available on H1/AC1 inverters from Master firmware v1.68.
 
-Force Charge work mode is available on H1/AC1 inverters from Master firmware v1.68. When setting this mode, you also need to set values for fdPwr and FdSoC, even those these values do not appear to do anything. The default values are fdPwr=0 and fdSoC=10.
+You should set the following values (where they are available):
+
++ Max SoC: is the SoC to charge the battery up to. To fully charge the battery set this value to 100%. Note that, where PV generation is available, the battery will be charged to 100% SoC as Max Soc only affects charging from the grid and not from PV.
++ FDPwr: sets the input power level to be delivered to the battery. Charge power is taken from the grid up to this value (less any available PV power).
++ FDSoc: it is recommended to set this to the same value as Max SoC as there are reports that this also limits charging if set lower.
+
+The availability of these settings depends on the inverter model and firmware. Older model inverters / firmware may not support setting fdPwr or fdSoc.
 
 ## Force Discharge
 
-This work mode can only be set as part of a schedule / strategy period (see below). This mode discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
+This work mode can only be set as part of a schedule / strategy period (see below). This discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
 
 + FDSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
 + FDPwr: is the output power level to be delivered, including your house load and grid export.
