@@ -41,6 +41,16 @@ Also called Battery Reserve Capacity and normally set to 10% unless you have EPS
 
 This is a secondary setting for the minimum state of charge when grid power is present. For the most part, this is the setting that determines when the batteries will stop being used. Setting this higher than Min SoC will reserve battery power for a grid outage. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If there is a grid outage, the batteries will be used (via EPS) to supply emergency power until the battery charge drops to 10%. At 10%, the inverter will cut off the EPS power.
 
+## Float Charge
+
+Damage to LFP battery cells occurs if the battery is discharged too low. The battery looses it's ability to hold charge and may not be able to charge at all. To avoid this, the BMS will monitor the battery and request the inverter to charge from the grid if the SoC falls too low. With current firmware, this happens when the battery SoC falls 4% below the Min SoC setting and requests a 4A charge until Min SoC is restored. This is called a float charge (think of it as bailing water out to keep the ship afloat).
+
+The float charge is necessary as the BMS runs directly from the battery and, without this, the BMS itself will discharge the battery and damage it. The only time this does not happen is if the battery is physically turned off.
+
+This leads to an important point about setting Min SoC: if you set your Min SoC too low (below 4%), the float charge may not kick in and the battery may be damaged as it will discharge below 0%. It is also important to maintain some charge in the battery in case there is an inverter fault: in a fault condition, the inverter may not be able to provide a float charge and the battery will just discharge completely and be damaged. Keeping some charge in the battery is an important precaution to safeguard the battery health as you may not become aware of an inverter fault for some time and is the main reason why Fox ESS recommends a Min Soc of 10%.
+
+**If your inverter gets into a permanent fault condition, you need to physically turn off the battery to avoid it becoming damaged until the fault can be rectified.**
+
 ## Charge Times
 
 Battery charge times are available in the Fox Apps and Fox Cloud, either directly from Quick Settings or under Battery Settings. The charge times allow you to set up to 2 time periods when the battery will be charged from the grid or where discharge is disabled (Force Charge). These are explained below.
