@@ -43,7 +43,7 @@ This is a secondary setting for the minimum state of charge when grid power is p
 
 ## Float Charge
 
-Damage to LFP battery cells occurs if the battery is discharged too low. The battery looses it's ability to hold charge and may not be able to charge at all. To avoid this, the BMS will monitor the battery and request the inverter to charge from the grid if the SoC falls too low. With current firmware, this happens when the battery SoC falls 4% below the Min SoC setting and requests a 4A charge until Min SoC is restored. This is called a float charge (think of it as bailing water out to keep the ship afloat).
+Damage to LFP battery cells occurs if the battery is discharged too low. The battery looses it's ability to hold charge and may not be able to charge at all. To avoid this, the BMS will monitor the battery and request the inverter to charge from the grid if the SoC falls too low. With current firmware, this happens when the battery SoC falls 4% below the Min SoC setting and requests a 4A charge until Min SoC is restored. This is called a float charge (think of your SoC as a cork floating in a glass of water. The glass has a hole in the bottom and water (charge) is needed to keep the cork afloat. No water = no battery).
 
 The float charge is necessary as the BMS runs directly from the battery and, without this, the BMS itself will discharge the battery and damage it. The only time this does not happen is if the battery is physically turned off.
 
