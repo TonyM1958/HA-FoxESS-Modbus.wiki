@@ -6,10 +6,10 @@ Each battery has a rated capacity, given in the data sheet, also known as Nomina
 
 * HV2600 = 2.56 kWh
 * Mira HV25 = 2.45 kWh
-* ECS2900 = 2.88 kWh
-* ECS4100 = 4.03 kWh
-* ECS4300H = 4.14 kWh
-* ECS4800 = 4.66 kWh
+* ECS/EQ2900 = 2.88 kWh
+* ECS/EQ4100 = 4.03 kWh
+* ECS/EQ4300H = 4.14 kWh
+* ECS/EQ4800 = 4.66 kWh
 
 To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification.
 
@@ -133,6 +133,8 @@ Although calendar ageing implies a linear reduction in capacity over time, this 
 ## Battery Temperature
 
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell. If the batteries are too cold, the BMS will try to charge them to keep them at an optimal temperature. If the batteries are too warm or too cold, the BMS will also restrict the charge / discharge current to avoid damaging the cells.
+
+Some newer batteries, in the EP range, include a heater that can warm the battery when gets too cold.
 
 The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures. **The lowest cell temperature is now displayed on the Battery screen in Fox App v2.0**.
 
