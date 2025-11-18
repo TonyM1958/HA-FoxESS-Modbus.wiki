@@ -2,16 +2,26 @@ This page provides notes on batteries, parameters that control charge and discha
 
 ## Battery Rated Capacity
 
-Each battery has a rated capacity, given in the data sheet. The names are only an approximation to the actual rated capacity:
+Each battery has a rated capacity, given in the data sheet, also known as Nominal Energy. The product names are an approximation to the actual rated capacity:
 
 * HV2600 = 2.56 kWh
 * Mira HV25 = 2.45 kWh
-* ECS2900 = 2.88kWh
+* ECS2900 = 2.88 kWh
 * ECS4100 = 4.03 kWh
 * ECS4300H = 4.14 kWh
 * ECS4800 = 4.66 kWh
 
 To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification.
+
+The newer range of batteries are connected in parallel:
+
+* EP5 = 5.18 kWh
+* EP6 = 5.76 kWh
+* EP11 = 10.36 kWh
+* EP12 = 11.52 kWh
+
+Up to 4 batteries can be connected in parallel via a junction box. The first battery operates as the Master BMS.
+
 
 ## Battery Remaining Capacity
 
