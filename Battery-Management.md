@@ -43,13 +43,14 @@ This is a secondary setting for the minimum state of charge when grid power is p
 
 ## Float Charge
 
-Damage to LFP battery cells occurs if the battery is discharged too low. The battery looses it's ability to hold charge and may not be able to charge at all. To avoid this, the BMS will monitor the battery and request the inverter to charge from the grid if the SoC falls too low. With current firmware, this happens when the battery SoC falls 4% below the Min SoC setting and requests a 4A charge until Min SoC is restored. This is called a float charge (think of your SoC as a cork floating in a glass of water. The glass has a hole in the bottom and water (charge) is needed to keep the cork afloat. If all the water runs out, the battery is damaged).
+Damage to LFP battery cells occurs if the battery is fully discharged. The battery looses it's ability to hold charge and may not be able to charge at all. To avoid this, the BMS will monitor the battery and request the inverter to charge from the grid if the SoC falls too low. With current firmware, this happens when the battery SoC falls 4% below the Min SoC setting and requests a 4A charge until Min SoC is restored. This is called a float charge.
 
-The float charge is necessary as the BMS runs directly from the battery and, without this, the BMS itself will discharge the battery and damage it. The only time this does not happen is if the battery is physically turned off.
+The float charge is needed as the BMS runs directly from the battery and, without this, the BMS itself will discharge the battery and damage it. The only time this does not happen is when the battery is turned off.
 
-This leads to an important point about setting Min SoC: if you set your Min SoC too low (below 4%), the float charge may not kick in and the battery may be damaged as it will discharge below 0%. It is also important to maintain some charge in the battery in case there is an inverter fault: in a fault condition, the inverter may not be able to provide a float charge and the battery will just discharge completely and be damaged. Keeping some charge in the battery is an important precaution to safeguard the battery health as you may not become aware of an inverter fault for some time and is the main reason why Fox ESS recommends a Min Soc of 10%.
+This leads to an important point about setting Min SoC: if you set your Min SoC too low, the float charge may not kick in and the battery may be damaged as it will discharge below 0%. It is important to maintain some charge in the battery in case there is an inverter fault: in a fault condition, the inverter may not be able to provide a float charge and the battery will discharge completely and be damaged. Keeping some charge in the battery is an important safeguard for the battery health as you may not be aware of an inverter fault for some time
+ This is the main reason why Fox ESS recommends a Min Soc of 10%.
 
-**If your inverter gets into a permanent fault condition, you need to physically turn off the battery to avoid it becoming damaged until the fault can be rectified.**
+**If your inverter gets into a permanent fault condition, you need to turn off the battery to avoid it being damaged until the fault can be rectified.**
 
 ## Charge Times
 
