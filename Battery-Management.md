@@ -13,9 +13,9 @@ Each battery has a rated capacity, given in the data sheet. The names are only a
 
 To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification.
 
-## Battery Current Capacity
+## Battery Remaining Capacity
 
-The capacity of a battery reduces with use so the current capacity is always the same or less than the rated capacity. The ratio of current capacity to rated capacity is called the State of Health (SoH - see below).
+The capacity of a battery reduces with use so the current capacity is always the same or less than the rated capacity. The ratio of remaining or current capacity to rated capacity is called the State of Health (SoH - see below).
 
 ## Depth of Discharge (DoD)
 
@@ -96,11 +96,11 @@ If you want to charge your battery over a longer period of time, by reducing the
 
 ## Residual
 
-The BMS tracks the amount of energy in the battery, known as Residual. Exactly what this provides depends on the BMS firmware. With older firmware, this value is the Residual Energy in the battery i.e. the amount of energy stored now. With newer firmware, this value is the Residual Capacity of the battery i.e. the maximum amount of energy that can be stored. This value is available in the Fox cloud data and via Modbus for some inverter models.
+The BMS tracks the amount of energy in the battery, known as the Residual or Remaining Energy and the Fox app now displays this as part of the battery details. In Home Assistant integrations, this is called 'BMS kWh Remaining'. In Energy Stats, tap the battery SoC % to see the Residual kWh.
 
-In Home Assistant integrations, this is called 'BMS kWh Remaining'. In Energy Stats, tap the battery SoC % to see the Residual kWh.
+What the Home Assistant sensor and API returns depends on the BMS firmware. With older firmware, this value is the Remaining Energy in the battery i.e. the amount of energy stored now. With newer firmware, this value is the Remaining Capacity of the battery i.e. the maximum amount of energy that can be stored. This value is available in the Fox cloud data and via Modbus for some inverter models.
 
-In this integration, there is a setting 'Residual Handling' that sets how Residual should be managed. If the BMS returns Residual Energy, set this value to 1. If the BMS returns Residual Capacity, set this value to 2. The integration will then adjust the Battery Capacity and Battery Energy values appropriately.
+In this integration, there is a setting 'Residual Handling' that sets how Residual should be managed. If the BMS returns Remaining Energy, set this value to 1. If the BMS returns Remaining Capacity, set this value to 2. The integration will then adjust the Battery Capacity and Battery Energy values appropriately.
 
 ## Battery Life
 
