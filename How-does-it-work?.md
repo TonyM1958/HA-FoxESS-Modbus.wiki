@@ -35,6 +35,14 @@ When discharging the battery:
 
 This is the model used to determine the system performance when using [charge_needed()](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)
 
+## Grid Balance
+
+The grid CT clamp is used to determine how much power the inverter will output. When you are importing from the grid, the inverter will ramp up it's output current to reduce the current flowing through the grid CT clamp to 0A to remove your grid import. To do this, the inverter will react to changes in your load and increase or decrease it's output power but this takes a few seconds. During changes in load, you may draw from the grid when a load switches on, until the inverter output increases to balance the new load. On the flip side, when a load switches off, the inverter will export to the grid until it reduces it's output power to bring the system back into balance. This chart shows this happening:
+
+![image](https://github.com/user-attachments/assets/712b7b69-e580-4b04-842e-932202bd062b)
+
+How often your loads change will determine how much import and export leakage occurs over time. Typically, this results in up to 0.5kWh of import and export each day. This is not a sign of a problem with the system. You may be able to influence the amount of static import and export by adjusting the Meter Compensation on the inverter (if you have one) but you will never be able to trim out the leakage caused by your load swt
+
 ## Battery Losses
 
 Batery losses are modelled using an ideal battery with an internal resistance that results in power loss both when charging and discharging the battery. Typically, the internal resistance of a battery is around 0.072 ohms (basd on HV2600). So, if you have 2 batteries in series, the total resistance is 0.144 ohms. 6 batteries is 0.432 ohms etc.
