@@ -45,7 +45,9 @@ This diagram shows this happening, with an import spike when the load switches o
 
 ![image](https://github.com/user-attachments/assets/712b7b69-e580-4b04-842e-932202bd062b)
 
-How often your loads change will determine how much import and export leakage occurs over time. Typically, this results in up to 0.5kWh of import and export each day. This is not a sign of a problem with the system. You may be able to influence the amount of static import and export by adjusting the Meter Compensation on the inverter (if you have one) but you will never be able to trim out the leakage caused by your load swt
+How often your loads change will determine how much of this import and export 'leakage' occurs. Typically, this results in up to 0.5kWh of import and export each day. This is not a sign of a problem with the system.
+
+You may be able to influence the static import and export by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may only increase your export leakage and not reduce your import leakage.
 
 ## Battery Losses
 
