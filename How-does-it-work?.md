@@ -37,7 +37,11 @@ This is the model used to determine the system performance when using [charge_ne
 
 ## Grid Balance
 
-The grid CT clamp is used to determine how much power the inverter will output. When you are importing from the grid, the inverter will ramp up it's output current to reduce the current flowing through the grid CT clamp to 0A to remove your grid import. To do this, the inverter will react to changes in your load and increase or decrease it's output power but this takes a few seconds. During changes in load, you may draw from the grid when a load switches on, until the inverter output increases to balance the new load. On the flip side, when a load switches off, the inverter will export to the grid until it reduces it's output power to bring the system back into balance. This chart shows this happening:
+The grid CT clamp is used to determine how much power the inverter will output. When you are importing from the grid, the inverter will ramp up it's output current to reduce the current flowing through the grid CT clamp to 0A to remove your grid import.
+
+To do this, the inverter will react to changes in your load and increase or decrease it's output power but this takes a few seconds. During changes in load, you may draw from the grid when a load switches on, until the inverter output increases to balance the new load. On the flip side, when a load switches off, the inverter will export to the grid until it reduces it's output power to bring the system back into balance.
+
+This diagram shows this happening, with an import spike when the load switches on and an export spike when it switches off. This is based on 10s sampling of data. In practice, its very difficult to capture these spikes as they are only 1 second in duration:
 
 ![image](https://github.com/user-attachments/assets/712b7b69-e580-4b04-842e-932202bd062b)
 
