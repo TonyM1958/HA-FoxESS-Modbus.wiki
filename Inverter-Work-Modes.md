@@ -60,23 +60,23 @@ Force Charge is available on H1/AC1 inverters from Master firmware v1.68.
 You should set the following values (where they are available):
 
 + Max SoC: is the SoC to charge the battery up to. To fully charge the battery set this value to 100%. Note that, where PV generation is available, the battery will be charged to 100% SoC as Max Soc only affects charging from the grid and not from PV.
-+ FDPwr: sets the input power level to be delivered to the battery. Charge power is taken from the grid up to this value (less any available PV power).
-+ FDSoc: it is recommended to set this to the same value as Max SoC as there are reports that this also limits charging if set lower.
++ FcPwr: sets the input power level to be delivered to the battery. Charge power is taken from the grid up to this value (less any available PV power).
++ FcSoc: set to the same value as Max SoC as this also limits charging if set lower.
 
-The availability of these settings depends on the inverter model and firmware. Older model inverters / firmware may not support setting fdPwr or fdSoc.
+The availability of these settings depends on the inverter model and firmware. Older model inverters / firmware may not support setting fcPwr or fcSoc.
 
 ## Force Discharge
 
 This work mode can only be set as part of a schedule / strategy period (see below). This discharges the battery to the inverter output, delivering power to your house load and grid export. There are 2 additional settings for this mode:
 
-+ FDSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. If the battery discharges to your Minimum On Grid SoC, the inverter will stop delivering power and your house load will draw from the grid.
-+ FDPwr: is the output power level to be delivered, including your house load and grid export.
++ FdSoc: is the minimum battery state of charge for Force Discharge. When the battery reaches this level, discharging will stop and the inverter will resume normal operation delivering sufficient power for your house load. Set this higher than Min SoC on grid. If the battery discharges to your Min SoC On Grid, the inverter will stop delivering power and your house load will draw from the grid.
++ FdPwr: is the output power level to be delivered, including your house load and grid export.
 
 Force Discharge work mode is available on H1/AC1 inverters from Master firmware v1.70.
 
 Before using Force Discharge, assuming you want to export to the grid, make sure you disable any solar diverters, such as water heaters or EV chargers that consume excess solar. If you don't, they will draw power to consume your power and reduced your export to zero.
 
-You can also offset your house consumption during Force Discharge by manually setting an export limit. With this, the lower of FDPwr and your export limit will apply so, for example, if you set FDPwr to 6000 (6kW) and your export limit to 3680 (3.68kW), your inverter will adjust its output power to maintain 3.68kW export power, leaving up to 2.3kW head room for house consumption.
+You can also offset your house consumption during Force Discharge by manually setting an export limit. With this, the lower of FdPwr and your export limit will apply so, for example, if you set FdPwr to 6000 (6kW) and your export limit to 3680 (3.68kW), your inverter will adjust its output power to maintain 3.68kW export power, leaving up to 2.3kW head room for house consumption.
 
 ## Schedules
 
