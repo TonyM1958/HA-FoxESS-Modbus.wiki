@@ -5,7 +5,7 @@ This integration uses the inverter Modbus remote control registers to manually t
 + Remote Power (44002): power in watts. This is a 16-bit register. A positive value will discharge the battery with the AC output power. A negative value will charge the battery using the AC input power.
 + Remote Countdown (44004): counts down the current command execution.
 
-The Modbus addresses may vary with the inverter model and firmware version. These are the known working addresses for classic H1. There are other registers associated with remote control that I won't describe here. You can perform battery charging and discharging just using these.
+The Modbus addresses may vary with the inverter model and firmware version. These are the known working 16-bit registers for classic H1 inverters (and other models). There are other registers associated with remote control that aren't described here. You can perform battery charging and discharging just using these.
 
 The time and power values to use are configured as input numbers and remote enable is an input boolean. A template consolidates the time and power into an easy to use dashboard indicator.
 <br><br>
