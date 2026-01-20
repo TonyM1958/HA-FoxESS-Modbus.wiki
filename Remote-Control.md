@@ -1,7 +1,7 @@
-This integration makes use of the inverter remote control registers to manually trigger battery charge or discharge. The registers are:
+This integration uses the inverter Modbus remote control registers to manually trigger battery charge or discharge. The registers are:
 
-+ Remote Enable (44000): 0 = stop remote control command. 1 = start remote control command.
-+ Remote Timeout (44001): number of minutes that the command will run for.
++ Remote Enable (44000): 1 = start remote control command. 0 = stop remote control command.
++ Remote Timeout (44001): number of seconds that the command will run for.
 + Remote Power (44002): power in watts. This is a 16-bit register. A positive value will discharge the battery with the AC output power. A negative value will charge the battery using the AC input power.
 
 There are other registers associated with remote control but you can perform battery charging and discharging just using these.
