@@ -7,7 +7,9 @@ This integration makes use of the inverter remote control registers to manually 
 There are other registers associated with remote control but you can perform battery charging and discharging just using these.
 
 The time and power values to use are configured as input numbers and remote enable is an input boolean. A template consolidates the time and power into an easy to use dashboard indicator.
-
+<br><br>
 <img width="434" height="82" alt="image" src="https://github.com/user-attachments/assets/ba43da17-0b50-43fc-9867-0f8f7ee8ed74" />
-
+<br><br>
 The parameters you want to use are setup via the inputs and you then toggle Remote Enable to On to start the command. The command will end after the time period or if you manually toggle Remote Enable to Off.
+
+For details of the configuration used, view the files 'input_boolean.yaml', 'input_number.yaml', 'template.yaml' and 'automations.yaml'.
