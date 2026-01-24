@@ -14,24 +14,16 @@ Firmware updates are normally done by your installer but may also be requested f
 Mode Scheduler is supported from Manager 1.68. Force Discharge requires Manager 1.70 or later.
 
 ```
-Manager: 1.74
-Master:  1.65
+Manager: 1.78
+Master:  1.70
 Slave:   1.02
 ```
 
 ## HV2600 v2:
 
 ```
-Master: M00.01.014
-Slave:  Snn.00.01.10
-```
-
-## H1-G2 / AC1-G2:
-
-```
-Manager: 1.44
-Master:  1.27
-Slave:   1.02
+Master: M00.02.011
+Slave:  Snn.00.01.15
 ```
 
 # Problems after upgrading
