@@ -128,7 +128,7 @@ template:
         {% set con = '' if con < 0 else con | int | string %}
         {% set imp = states('sensor.grid_daily') | float(default=-1) * 1000 %}
         {% set imp = '' if imp < 0 else imp | int | string %}
-        {% set result = dat + ',' + gen + ',' + exp + ',,,,,,,0,' + imp + ',0,0,' + con + ',,,,' %}
+        {% set result = dat + ',' + gen + ',,,,,,,,0,' + imp + ',0,0,' + con + ',0,0,' + exp + ',0' %}
         {{ result }}
 ```
 
