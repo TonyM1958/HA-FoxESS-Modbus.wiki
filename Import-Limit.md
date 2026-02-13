@@ -22,4 +22,4 @@ Both settings can be checked on the inverter front panel via Settings, 0000, On 
 
 The Import Current Limit is important as this will limit the power that can be drawn to charge your battery if it is set too low. This should be set by your installer at a level below your supply fuse rating after allowing for any hidden EV charger.
 
-For example, if you have an 80A supply fuse, the value should be less than 80A. But, if you have a 7.2kW EV charger that is hidden, this would be reduce by 33A to 47A.
+For example, if you have an 80A supply fuse, the value should be less than 80A. But, if you have a 7.2kW EV charger that is hidden, this would be reduce by 33A, so the value would be less than 47A.
