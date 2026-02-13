@@ -23,3 +23,6 @@ Both settings can be checked on the inverter front panel via Settings, 0000, On 
 The Import Current Limit is important as this will limit the power that can be drawn to charge your battery if it is set too low. This should be set by your installer at a level below your supply fuse rating after allowing for any hidden EV charger.
 
 For example, if you have an 80A supply fuse, the value should be less than 80A. But, if you have a 7.2kW EV charger that is hidden, this would be reduce by 33A, so the value would be less than 47A.
+
+## G100 State 3
+If your import limit is set lower than your house load (without the house battery charging but possibly with your EV charging), your inverter may stop with the fault G100 State 3. This happens when the import limit is exceeded and the inverter is unable to reduce it's power consumption to correct this.
