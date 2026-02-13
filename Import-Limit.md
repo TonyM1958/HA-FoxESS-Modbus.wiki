@@ -1,13 +1,13 @@
 Updated firmware on newer inverters now allows you to set import limits on the inverter. This works by measuring the current and power at the grid CT clamp (CT1) and limiting the power used by the inverter when charging the battery.
 
-These settings are provided so you don't blow your supply fuse when charging your battery. Blowing your fuse is bad as you won't have any grid power and won't be able to restore power without calling out an engineer from your network supplier (DNO).
+These settings are provided so you don't blow your supply fuse when charging your battery and running your normal house loads. Blowing your fuse is bad as you won't have any grid power and won't be able to restore power without calling out an engineer from your network supplier (DNO).
 
 ## Adjusting the Import Power Limit
 To understand how to set your import limit, you need to know a couple of things:
 
 * Your grid supply fuse rating. This is usually stamped on the fuse, where the supply cable enters. Common ratings are 60A, 80A or 100A. ENA are in the process of standardising installations at 80A. If you are not sure what your fuse rating is, you should assume it is 60A.
 
-* What loads, if any, may be hidden from your inverter. Typically, this would mean an EV charger that has been wired up so it does not use your house battery when charging your car. This is important because your inverter does not know if your EV charger is active so you need to set your import limit lower to avoid blowing your supply fuse.
+* What loads, if any, may be hidden from your inverter. Typically, this would mean an EV charger that has been wired up so it does not drain your house battery when charging your car. This is important because your inverter does not know if your EV charger is active so you need to set your import limit lower to avoid blowing your supply fuse.
 
 The table below provides some guidance on what you might set for your import limit, based on your supply fuse, any hidden loads and how close to your fuse rating you want to run:
 <br><br>
@@ -20,4 +20,6 @@ On most inverters, there are 2 settings that control the import limit - current 
 
 Both settings can be checked on the inverter front panel via Settings, 0000, On Grid, Export Control, ImportLimitCurrent / ImportLimitPower.
 
-The Import Current Limit is important as this will limit the power that can be drawn to charge your battery if it is set too low. This should be set by your installer
+The Import Current Limit is important as this will limit the power that can be drawn to charge your battery if it is set too low. This should be set by your installer at a level below your supply fuse rating after allowing for any hidden EV charger.
+
+For example, if you have an 80A supply fuse, the value should be less than 80A. But, if you have a 7.2kW EV charger that is hidden, this would be reduce by 33A to 47A.
