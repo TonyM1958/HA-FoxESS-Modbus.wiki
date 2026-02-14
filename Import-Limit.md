@@ -1,4 +1,4 @@
-Updated firmware on newer inverters now allows you to set import limits on the inverter. This works by measuring the current and power at the grid CT clamp (CT1) and limiting the power used by the inverter when charging the battery.
+Updated firmware on newer inverters now allows you to set import limits on the inverter. This works by measuring the current and power at the grid CT clamp (Meter1 / CT1) and limiting the power used by the inverter when charging the battery.
 
 These settings are provided so you don't blow your supply fuse when charging your battery and running your normal house loads. Blowing your fuse is bad as you won't have any grid power and won't be able to restore power without calling out an engineer from your network supplier (DNO).
 
