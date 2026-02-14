@@ -11,9 +11,11 @@ To understand how to set your import limit, you need to know a couple of things:
 
 The table below provides some guidance on what you might set for your import limit, based on your supply fuse, any hidden loads and how close to your fuse rating you want to run:
 <br><br>
-<img width="474" height="175" alt="image" src="https://github.com/user-attachments/assets/0390bed9-8697-404f-9ec7-6f397955f8d2" />
+<img width="600" height="183" alt="image" src="https://github.com/user-attachments/assets/c9bc88be-1917-4e60-b0ec-9f010213f362" />
 <br><br>
-This is based on a supply of 220v because your supply voltage will drop when you draw maximum power and this increases the current for a given power. The de-rating correspond to a maxmimum of 95%, 90% and 85% of your supply fuse rating.
+This is based on a supply of 220v because your supply voltage will drop when you draw maximum power and this increases the current for a given power. The use corresponds to a maxmimum current of 100%, 95%, 90% or 85% of your supply fuse rating. Lower values will reduce the stress on your fuse - if you expect sustained higher power draws, you should lower the maximum use to protect your supply fuse.
+
+There are no values given for using an EV charger with a 60A supply. You can use a granny charger but you will need to get your supply upgraded to at least 80A before installation of a wall mounted 7kW EV charger.
 
 ## Adjusting the Import Current Limit
 On most inverters, there are 2 settings that control the import limit - current and power. These work together so the lowest setting will apply. With the latest Fox app, end users can adjust the Import Power Limit, while the Import Current Limit remains an installer only option.
