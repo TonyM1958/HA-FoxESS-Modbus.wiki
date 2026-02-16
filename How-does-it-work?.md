@@ -45,7 +45,7 @@ The grid CT clamp is used to determine how much current (power) the inverter wil
 
 The reason you see very small amounts of constant import and export is due to control loop hysteresis. Here's a simple hysteresis curve to illustrate how the system settles around the system 'null' point, where the grid CT (input) current = 0:
 <br><br>
-<img width="320" height="250" alt="simple hysteresis curve" src="https://github.com/user-attachments/assets/24ffca72-41d8-488f-b228-5e08a6e6e0ff" />
+<img width="480" height="320" alt="simple hysteresis curve" src="https://github.com/user-attachments/assets/24ffca72-41d8-488f-b228-5e08a6e6e0ff" />
 <br><br>
 This a common (and desirable) characteristic of system control loops that helps system stability and noise immunity. It produces a small memory effect or 'deadband' around the 'null' point with some import and export leakage, often of the order of 10 to 20 watts. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
 
