@@ -55,7 +55,7 @@ The control loop of the inverter adjusts dynamically to different loads. The con
 
 To keep the system stable, hysterisis is used. This results in a memory effect and  a small 'deadband' at the centre of the control loop where the inverter doesn't react to small input changes. This also results in some import and export leakage.
 
-
+Meter compensation aims to bias the control loop hysterisis more towards import (+ve) or export (-ve).
 
 ## Battery Losses
 
