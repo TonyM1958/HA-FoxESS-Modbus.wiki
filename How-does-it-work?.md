@@ -47,9 +47,9 @@ The reason you see very small amounts of constant import and export is due to co
 <br><br>
 <img width="320" height="250" alt="simple hysteresis curve" src="https://github.com/user-attachments/assets/24ffca72-41d8-488f-b228-5e08a6e6e0ff" />
 <br><br>
-This a common characteristic of system control loops that helps system stability and noise immunity, resulting in a small memory effect or 'deadband' around the 'null' point that results in some import and export leakage - often of the order of a 10 to 20 watts. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
+This a common (and desirable) characteristic of system control loops that helps system stability and noise immunity. It produces a small memory effect or 'deadband' around the 'null' point with some import and export leakage, often of the order of 10 to 20 watts. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
 
-Meter compensation aims to offset the control loop hysterisis more towards import (+ve) or export (-ve).
+Meter compensation aims to offset the control loop hysterisis towards import (+ve) or export (-ve).
 
 ## Control Loop Dynamics
 
