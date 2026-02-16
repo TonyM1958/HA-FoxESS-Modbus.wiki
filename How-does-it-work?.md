@@ -35,6 +35,18 @@ When discharging the battery:
 
 This is the model used to determine the system performance when using [charge_needed()](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)
 
+## Why am I drawing from the Grid
+
+This is a common question when small amounts of power are being drawn from or sent to the grid. A common answer is that the inverter needs to 'sample' the grid. This is not correct - the inverter is able to work without drawing or sending any power to the grid. Technically, the inverter senses the grid voltage and frequency and operates as an AC current source. The inverter can measure the grid voltage and frequency without drawing any current.
+
+The inverter dynamically adjusts it's output current based on the current passing through the CT clamp, with the goal of reducing the current to 0. The reason you see small amounts of import and export is due to control loop hysteresis. Here's a simple hysteresis curve:
+<br><br>
+<img width="320" height="250" alt="simple hysteresis curve" src="https://github.com/user-attachments/assets/24ffca72-41d8-488f-b228-5e08a6e6e0ff" />
+<br><br>
+This a common characteristic of system control loops that helps system stability and noise immunity, resulting in a small memory effect or 'deadband' around the 'null' point that results in some import and export leakage. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
+
+Meter compensation aims to offset the control loop hysterisis more towards import (+ve) or export (-ve).
+
 ## Grid Balance
 
 The grid CT clamp is used to determine how much power the inverter will output. When you are importing from the grid, the inverter will ramp up it's output current to reduce the current flowing through the grid CT clamp to 0A to remove your grid import.
@@ -48,14 +60,6 @@ This diagram shows this happening, with an import spike when the load switches o
 How often your loads change will determine how much of this import and export 'leakage' occurs. Typically, this results in up to 0.5kWh of import and export each day. This is not a sign of a problem with the system.
 
 You may be able to influence the static import and export by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may only increase your export leakage and not reduce your import leakage.
-
-## Control Loop Hysterisis
-
-The control loop of the inverter adjusts dynamically to different loads. The control loop depends on sampling the CT data, which introduces a lag between reading values and changing outputs. This and noise (unwanted signals superimposed on the CT) can result in instability.
-
-To keep the system stable, hysterisis is used. This results in a memory effect and  a small 'deadband' at the centre of the control loop where the inverter doesn't react to small input changes. This also results in some import and export leakage.
-
-Meter compensation aims to bias the control loop hysterisis more towards import (+ve) or export (-ve).
 
 ## Battery Losses
 
