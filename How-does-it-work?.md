@@ -39,11 +39,11 @@ This is the model used to determine the system performance when using [charge_ne
 
 A common question is "why am I drawing from the grid?" and a common answer is that the inverter needs to 'sample' the grid.
 
-This is not correct. The inverter is able to work without drawing or sending any power to the grid. Technically, the inverter sees the grid voltage and frequency and operates as an AC current source (i.e. it 'senses' the grid voltage and frequency without drawing any current or power).
+This is not correct. The inverter is able to work without drawing or sending any significant power to the grid. Technically, the inverter measures the grid voltage and frequency but operates as an AC current source.
 
-The grid CT clamp is used to determine how much power (current) the inverter will output. When you are importing from the grid, the inverter increases it's output current to reduce the current flowing through the grid CT clamp to balance out your grid import. When you are exporting to the grid, the inverter pushes current into the grid. The inverter is constantly measuring the grid current and adjusting it's output current according to changes in your loads.
+The grid CT clamp is used to determine how much current (power) the inverter will output. When you are importing from the grid, the inverter increases it's output current to reduce the current flowing through the grid CT clamp to balance out your grid import. When you are exporting to the grid, the inverter pushes current into the grid. The inverter is constantly measuring the grid current and adjusting it's output current to offset changes in your loads.
 
-The reason you see very small amounts of constant import and export is due to control loop hysteresis. Here's a simple hysteresis curve to illustrate how the system settles around the system 'null' point:
+The reason you see very small amounts of constant import and export is due to control loop hysteresis. Here's a simple hysteresis curve to illustrate how the system settles around the system 'null' point, where the grid CT (input) current = 0:
 <br><br>
 <img width="320" height="250" alt="simple hysteresis curve" src="https://github.com/user-attachments/assets/24ffca72-41d8-488f-b228-5e08a6e6e0ff" />
 <br><br>
