@@ -49,6 +49,14 @@ How often your loads change will determine how much of this import and export 'l
 
 You may be able to influence the static import and export by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may only increase your export leakage and not reduce your import leakage.
 
+## Control Loop Hysterisis
+
+The control loop of the inverter adjusts dynamically to different loads. The control loop depends on sampling the CT data, which introduces a lag between reading values and changing outputs. This and noise (unwanted signals superimposed on the CT) can result in instability.
+
+To keep the system stable, hysterisis is used. This results in a memory effect and  a small 'deadband' at the centre of the control loop where the inverter doesn't react to small input changes. This also results in some import and export leakage.
+
+
+
 ## Battery Losses
 
 Batery losses are modelled using an ideal battery with an internal resistance that results in power loss both when charging and discharging the battery. Typically, the internal resistance of a battery is around 0.072 ohms (basd on HV2600). So, if you have 2 batteries in series, the total resistance is 0.144 ohms. 6 batteries is 0.432 ohms etc.
