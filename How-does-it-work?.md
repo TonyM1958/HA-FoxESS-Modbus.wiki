@@ -39,29 +39,27 @@ This is the model used to determine the system performance when using [charge_ne
 
 A common question is "why am I drawing from the grid?" and a common answer is that the inverter needs to 'sample' the grid.
 
-This is not correct. The inverter is able to work without drawing or sending any power to the grid. Technically, the inverter senses the grid voltage and frequency and operates as an AC current source. The inverter can measure the grid voltage and frequency without drawing any current.
+This is not correct. The inverter is able to work without drawing or sending any power to the grid. Technically, the inverter sees the grid voltage and frequency and operates as an AC current source (i.e. it 'senses' the grid voltage and frequency without drawing any current or power).
 
-The grid CT clamp is used to determine how much power (current) the inverter will output. When you are importing from the grid, the inverter increases it's output current to reduce the current flowing through the grid CT clamp to remove your grid import. When you are exporting to the grid, the inverter pushes current into the grid. The inverter is constantly measuring the grid current and adjusting it's output current according to changes in your loads.
+The grid CT clamp is used to determine how much power (current) the inverter will output. When you are importing from the grid, the inverter increases it's output current to reduce the current flowing through the grid CT clamp to balance out your grid import. When you are exporting to the grid, the inverter pushes current into the grid. The inverter is constantly measuring the grid current and adjusting it's output current according to changes in your loads.
 
-The reason you see small amounts of import and export is due to control loop hysteresis. Here's a simple hysteresis curve:
+The reason you see very small amounts of constant import and export is due to control loop hysteresis. Here's a simple hysteresis curve to illustrate how the system settles around the system 'null' point:
 <br><br>
 <img width="320" height="250" alt="simple hysteresis curve" src="https://github.com/user-attachments/assets/24ffca72-41d8-488f-b228-5e08a6e6e0ff" />
 <br><br>
-This a common characteristic of system control loops that helps system stability and noise immunity, resulting in a small memory effect or 'deadband' around the 'null' point that results in some import and export leakage. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
+This a common characteristic of system control loops that helps system stability and noise immunity, resulting in a small memory effect or 'deadband' around the 'null' point that results in some import and export leakage - often of the order of a 10 to 20 watts. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
 
 Meter compensation aims to offset the control loop hysterisis more towards import (+ve) or export (-ve).
 
 ## Control Loop Dynamics
 
-With changes in load, you may draw from the grid when a load switches on, until the inverter output increases to balance the new load. On the flip side, when a load switches off, the inverter will export to the grid until it reduces it's output power to bring the system back into balance.
+With changes in load, you draw from the grid when a load switches on, until the inverter output increases to balance the new load. On the flip side, when a load switches off, the inverter exports to the grid until it reduces it's output power to bring the system back into balance. This effect is determined by the size of the step changes in your loads and how fast they switch on and off (larger loads = bigger steps, more frequent switching = more steps).
 
-This diagram shows this happening, with an import spike when the load switches on and an export spike when it switches off. This is based on 10s sampling of data. In practice, its very difficult to capture these spikes as they are only 1 second in duration:
+This diagram shows this happening, with an import spike when a load switches on and an export spike when it switches off. This is based on 10s sampling of data. In practice, its very difficult to capture these spikes as they are only 1 second in duration:
 
 ![image](https://github.com/user-attachments/assets/712b7b69-e580-4b04-842e-932202bd062b)
 
-How often your loads change will determine how much of this import and export 'leakage' occurs. Typically, this results in up to 0.5kWh of import and export each day. This is not a sign of a problem with the system.
-
-You may be able to influence the static import and export by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
+You may be able to influence the static import and export (due to hysteresis) by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
 
 ## Battery Losses
 
