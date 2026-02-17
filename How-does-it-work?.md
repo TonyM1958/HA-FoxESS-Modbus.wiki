@@ -37,7 +37,7 @@ This is the model used to determine the system performance when using [charge_ne
 
 ## Grid Balance
 
-A common question is "why am I drawing from the grid?" and a common answer is that the inverter needs to 'sample' the grid.
+A common question is "why am I drawing from the grid?" and a common answer is that the inverter needs this to 'sample' or 'sync' with the grid.
 
 This is not correct. The inverter is able to work without drawing or sending any significant power to the grid. Technically, the inverter measures the grid voltage and frequency but operates as an AC current source.
 
