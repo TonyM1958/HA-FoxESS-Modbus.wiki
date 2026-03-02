@@ -182,16 +182,3 @@ If you need to delve deeper into battery performance and capacity, you can split
 + Once the batteries all measure the same voltage, you can rebuild the stack and charge / discharge them together.
 
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
-
-## What happens as the battery reaches capacity?
-The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When charging, the BMS will start to limit the charge current when the SoC reaches 70%:
-<br><br>
-<img width="800" alt="charge" src="https://github.com/user-attachments/assets/b38b3cff-6d20-474d-a0bf-c6d4c1c67e83" />
-<br><br>
-The charge current is set at 50A (maxmimum) up to 70% SoC. It then drops to 25A. Whether you see a change in charge power due to this will depend on your battery voltage if, for example, the battery is charging at 15A, these changes will not affect the rate of charging.
-
-As the battery gets over 90% SoC, the battery voltage starts to peak and the BMS progressively reduces the charge current to stop the battery going into an over voltage fault. It continues to taper down the charge current until it drops to 0A at 100% SoC.
-
-The max charge current then remains at 0A while the battery voltage stabilises and balances until the battery SoC drops below 97%, when charging can resume.
-
-If the battery is charging from solar, you will often see the inverter start to export excess generation around 90% SoC as the power that can be sent to the battery drops.
