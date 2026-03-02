@@ -139,11 +139,9 @@ Some newer batteries, in the EP range, include a heater that can warm the batter
 The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures. **The lowest cell temperature is now displayed on the Battery screen in Fox App v2.0**.
 
 When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart:
-
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/675328fc-0548-4312-b730-882beb42c11a">
-
-<i>This chart was produced in 2023 and there is evidence to suggest that it has been updated with the latest BMS firmware. It looks like the cell temperatures have been raised. We are now seeing de-rating to 15A when the cell temperature is below 21C.</i>
-
+<br><br>
+<img width="640" alt="Cell Temp" src="https://github.com/user-attachments/assets/4fd3c896-44ad-4b53-9ed8-4968ceb23744" />
+<br><br>
 The effect of current limiting on battery charging depends on the inverter power rating and the number of batteries. For example, if you have a 5kW inverter and 4 x HV batteries, the battery voltage is around 212v. The normal charge power is 4.85kW and the charge current is 22A (97% of 5kW / 212v). The battery charge rate will be reduced when the lowest cell temperature drops below 21C and the charge power will be reduced to 3.18kW (212 x 15)
 
 The same inverter with 2 x HV batteries has a battery voltage around 108v. The inverter has a 35A current limit, so the 'normal' charge power is 3.78kW  (108 x 35). When the lowest cell temperature drops below 21C, the current limit is reduced to 15A and the charge power drops to 1.6kW (108 x 15). 
@@ -186,15 +184,14 @@ If you need to delve deeper into battery performance and capacity, you can split
 Each time you make a change, it may take a while for the BMS SoC to recalibrate as it works out the capacity of the attached batteries. Monitoring the battery current can help you work out when the BMS is charging the batteries.
 
 ## What happens as the battery reaches capacity?
-With Soc around 97% (state of discharge or SoD 3%), the cell voltages start to rise rapdily, cell imbalance increases and cell temperatures rise as they are no longer able to absorb the energy being pushed through them:
+The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When charging, the BMS will start to limit the charge current when the SoC reaches 70%:
+<br><br>
+<img width="800" alt="charge" src="https://github.com/user-attachments/assets/b38b3cff-6d20-474d-a0bf-c6d4c1c67e83" />
+<br><br>
+The charge current is set at 50A (maxmimum) up to 70% SoC. It then drops to 25A. Whether you see a change in charge power due to this will depend on your battery voltage if, for example, the battery is charging at 15A, these changes will not affect the rate of charging.
 
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/a1555e76-0249-4075-a283-306f23edecd1" width="800">
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/e8e4311f-876e-4839-84ff-14e1342033d7" width="800">
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/dc825285-35f4-401d-9701-e0b13d218aa5" width="800">
+As the battery gets over 90% SoC, the battery voltage starts to peak and the BMS progressively reduces the charge current to stop the battery going into an over voltage fault. It continues to taper down the charge current until it drops to 0A at 100% SoC.
 
+The max charge current then remains at 0A while the battery voltage stabilises and balances until the battery SoC drops below 97%, when charging can resume.
 
-The BMS controls the current coming from the inverter, progressively reducing the charge current until this goes to zero:
-
-<img src="http://github.com/TonyM1958/HA-FoxESS-Modbus/assets/63789168/8f381b62-e232-4ff7-b6c1-087e2a8c9cdb" width="800">
-
-After reaching 100% SoC, the BMS draws a small current from the cells and cell imbalance reduces.
+If the battery is charging from solar, you will often see the inverter start to export excess generation around 90% SoC as the power that can be sent to the battery drops.
