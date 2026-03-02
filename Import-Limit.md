@@ -29,4 +29,4 @@ For example, if you have an 80A supply fuse, the current limit should be less th
 ## G100 State 3
 If your import limit is set lower than your house load (without the house battery charging but possibly with your EV charging), your inverter may stop with the fault G100 State 3. This happens when the import limit is exceeded and the inverter is unable to reduce it's power consumption to correct this.
 
-If you get this error and your import limits look ok, you should make sure your firmware is up to date.
+If you get this error and your import limits look ok, make sure your inverter firmware is up to date.
