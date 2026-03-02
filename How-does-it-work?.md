@@ -61,6 +61,22 @@ This diagram shows this happening, with an import spike when a load switches on 
 
 You may be able to influence the static import and export (due to hysteresis) by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
 
+## What happens as the battery reaches capacity?
+The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When charging, the BMS will start to limit the charge current when the SoC reaches 70%:
+<br><br>
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/ab341a7e-104f-41f9-a9fd-d009670a3c1e" />
+<br><br>
+Here, a charge current up to 50A is allowed up to 70% SoC, when the maximum drops to 25A (whether you see a change in charge power due to this will depend on your battery voltage if, for example, the battery is charging at 15A, these changes will not affect the rate of charging).
+
+If the battery is charging from solar, you may see the inverter start to export excess generation as the charge power that can be sent to the battery drops.
+
+As the SoC rises over 90%, the battery voltage starts to rise quickly becasue the cells are full and can no longer accept as much charge. The BMS reacts to this by reducing the maximum charge current to stop the battery going into an over voltage fault. It progressively tapers down the charge current to 0A when the battery is completely full at 100% SoC.
+<br><br>
+<img width="750" alt="image" src="https://github.com/user-attachments/assets/f47f31c3-fe2e-4459-b157-5b6acdb2af0e" />
+<br><br>
+The max charge current then remains at 0A while the battery voltage stabilises and the cells balance. Charging does not resume until the SoC drops below 97%. This often results in questions about why the battery sits at 97% or 98% and doesn't charge - it is because it already charged to 100% and can only discharge while it is waiting for the SoC to drop below 97% before charging can start again.
+
+
 ## Battery Losses
 
 Batery losses are modelled using an ideal battery with an internal resistance that results in power loss both when charging and discharging the battery. Typically, the internal resistance of a battery is around 0.072 ohms (basd on HV2600). So, if you have 2 batteries in series, the total resistance is 0.144 ohms. 6 batteries is 0.432 ohms etc.
