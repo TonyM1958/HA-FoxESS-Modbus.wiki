@@ -26,6 +26,11 @@ Once you have the relevant documents, you can apply to an energy supply company 
 
 When everything is setup, your energy supplier will pay you for each kWh you export, normally by crediting your energy account.
 
+## Export Limit
+You may be able to see and adjust your export limit in the Fox app. This will allow you to reduce the amount that you export but should not be used to incrase your export over any limit you have been given by your grid network provider.
+
+There is another, installer configured, setting that limits the export current and also the power rating of your inverter. Either of these will limit your export if you increase your export limit above this.
+
 ## 10 minute Grid Volt Fault
 Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed (or you may get Error Code 26 or 27, Grid Voltage / Frequency fault). The inverter may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
 
@@ -54,3 +59,5 @@ Because your inverter sits on top of all your supply stuff, the internal voltage
 If you contact your DNO, they are likely to tell you they will not do anything unless you have already set your inverter to 262v. In effect, they are allowing 10v headroom for export.
 
 This is higher than the grid supply specification that your DNO has to meet when delivering power to you but only your inverter sees this. By the time it gets to your appliances, the voltage will have dropped a bit and by the time it gets to other grid users, it will have dropped even further.
+
+If your export pushes your voltage too high, it's your house and your appliances where you will see the problems or premature failures. There are a number of cases already where this has caused failures in EV chargers, for example. Its in your best interest to ensure your exports remain within your allowed limits.
