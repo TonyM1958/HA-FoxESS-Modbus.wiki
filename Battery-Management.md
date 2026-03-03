@@ -14,9 +14,11 @@ Each battery has a rated capacity, given in the data sheet, also known as Nomina
 * CQ7 = 7.02kWh
 * CQ16 = 16.07kWh
 
-To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification.
+To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification. With older batteries, the maximum number you can stack is between 7 and 9 (depending on battery and inverter battery voltage ratings).
 
-The newer range of batteries are connected in parallel:
+<b>With CQ, you can now stack up to 14 batteries but this requires requires an inverter with a higher maximum battery voltage rating.</b>
+
+This range of batteries are connected in parallel instead of series:
 
 * EP5 = 5.18 kWh
 * EP6 = 5.76 kWh
