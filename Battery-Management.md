@@ -39,17 +39,17 @@ The BMS monitors the batteries and tracks the maximum and current energy stored 
 
 ## Minimum State of Charge (Min Soc)
 
-Also called 'System Min SoC'. This is normally set to the minimum value of 10% to provide 90% depth of discharge. If you system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
+Also called 'Backup Min SoC' as this value is only used when you are operating off grid (in EPS Mode). This is normally set to the minimum value of 10% to provide 90% depth of discharge. If you system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
 
-Once the batteries get to Min Soc, the inverter will stop discharging the batteries. However, the BMS is powered by the batteries and draws up to 50w so SoC will continue to drop over time. When SoC gets to around 4% below the minimum, the BMS will request a 'float charge' from grid to top the battery back up to Min Soc. This is perfectly normal, so do not be alarmed if you see the battery showing 6% or 7% after setting min_soc to 10%.
-
-If your inverter is off-grid or has a fault for a period of time, the BMS can completely discharge the batteries and damage them. If you have a fault, turn off the BMS to preserve the minimum charge level in the batteries.
+Once the batteries get to Min Soc, the inverter will stop discharging the batteries and EPS power will not be available.
 
 ## Minimum State of Charge On Grid (Min Soc On Grid)
 
-Also called Battery Reserve Capacity and normally set to 10% unless you have EPS.
+Also called 'System Min SoC' and normally set to 10%. This is the main setting for the minimum state of charge when grid power is present and you are operating in a basic operating mode. For the most part, this setting determines when the batteries will stop being used.
 
-This is a secondary setting for the minimum state of charge when grid power is present. For the most part, this is the setting that determines when the batteries will stop being used. Setting this higher than Min SoC will reserve battery power for a grid outage. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If there is a grid outage, the batteries will be used (via EPS) to supply emergency power until the battery charge drops to 10%. At 10%, the inverter will cut off the EPS power.
+Setting this higher than Backup Min SoC will reserve battery power for a grid outage. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If there is a grid outage, the batteries will be used to supply emergency power (via EPS) until the battery charge drops to 10%. At 10%, the inverter will cut off the EPS power.
+
+<b>If you are using Mode Scheduler, this setting is not used and the Min SoC set within your schedule time periods will be used.</b>
 
 ## Float Charge
 
@@ -62,23 +62,21 @@ This leads to an important point about setting Min SoC: if you set your Min SoC 
 
 **If your inverter gets into a permanent fault condition, you need to turn off the battery to avoid it being damaged until the fault can be rectified.**
 
-## Charge Times
+## Grid Charge Times
 
-Battery charge times are available in the Fox Apps and Fox Cloud, either directly from Quick Settings or under Battery Settings. The charge times allow you to set up to 2 time periods when the battery will be charged from the grid or where discharge is disabled (Force Charge). These are explained below.
+Battery charge times are available in the Fox Cloud from Quick Settings. The charge times allow you to set up to 2 time periods when the battery will be charged from the grid or where discharge is disabled (Force Charge). These are explained below.
 
-As an alternative, you can use [schedules](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes#schedules) to set up to 8 time periods, including Force Charge and Force Discharge Work modes. Use either charge times or schedules to manage your battery charge as the 2 schemes are mutually exclusive and setting one will disable the other. If you try to set Charge times when schedules are enabled, you will get the error 'unsupported function code'.
+As an alternative, you can use [schedules](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes#schedules) to set up to multiple time periods, including Force Charge and Force Discharge Work modes.
+
+<b>Using schedules will disable any grid charge times you have set.</b>
 
 ## Enable Charge from Grid
 
-Switching 'Enable Charge from Grid' to on in the battery settings causes the inverter to charge the batteries from the grid during the associated time window e.g. Charge from grid 02.00 - 04.55. During the time window, the inverter will not supply the house load, but will instead draw power from the grid to charge the batteries. Once the battery is charged, the inverter will maintain the level of charge and will not supply the house load from the battery until the time window ends. This is useful if, for example, you wish to charge an EV, as the power will come from the grid while the batteries are held at the charge level set by Max SoC.
+Switching 'Enable Charge from Grid' on in the battery settings causes the inverter to charge the batteries from the grid during the associated time window e.g. Charge from grid 02.00 - 04.55. During the time window, the inverter will not supply the house load, but will instead draw power from the grid to charge the batteries. Once the battery is charged, the inverter will maintain the level of charge and will not supply the house load from the battery until the time window ends. This is useful if, for example, you wish to charge an EV, as the power will come from the grid while the batteries are held at the charge level set by Max SoC.
 
 ## Battery Hold
 
 If 'Enable Charge from Grid' is off in the battery settings, and you set a time window, the inverter will not charge or discharge the batteries and the house load will be met from the grid. This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV.
-
-**To disable this, set both time windows start and end times to the same value e.g. 00:00 - 00:00.**
-
-Note that in Fox App v2, the way you configure Charge Times has changed and you can also enable / disable a time period. How to set the times is explained [here](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Fox-App-v2#force-charge-times)
 
 ## Force Charge / Force Discharge Work Modes
 
@@ -86,11 +84,10 @@ With newer inverter firmware (H1 v1.70 and later, for example), there are option
 
 ## Maximum State of Charge (Max Soc)
 
-This setting can be changed via the inverter front panel or, with newer inverter firmware, as part of a schedule.
+Also called System Max SoC. This setting controls charging from grid when using grid charge times only. If you use Mode Scheduler for charging from the grid, the Max SoC is set within the time period using either Max SoC or Cut off SoC (FC SoC), depending on your inverter model.
 
-This probably should be called Max Soc On Grid, as this sets the maxiumum state of charge when the batteries are being charged from the grid. Normally, this is set to 100% so that, when you charge from grid, the batteries are charged to 100%. Lowering this value allows you to part charge the batteries to reduce the amount of grid power you consume, such as during summer, leaving space to top your battery to 100% from solar.
+On newer gen 2 inverters (KH, H3 Smart), there are now 2 settings in the installer menus - Max SoC and Max SoC On Grid. Some users have reported that System Max SoC controls charging from solar (depending on the firmware you have). If you do reduce use this setting and limit charging from solar, remember that the BMS requires regular charging to 100% SoC to maintain its calibration.
 
-_Note: it seems that lowering this value from 100% may also allow the battery to discharge down to Max SoC when the battery is on hold. In order to hold the batteries at Max Soc over a time period, enable charge from grid._
 
 ## Charge Current
 
