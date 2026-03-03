@@ -10,6 +10,9 @@ Each battery has a rated capacity, given in the data sheet, also known as Nomina
 * ECS/EQ4100 = 4.03 kWh
 * ECS/EQ4300H = 4.14 kWh
 * ECS/EQ4800 = 4.66 kWh
+* CQ6 = 5.99kWh
+* CQ7 = 7.02kWh
+* CQ16 = 16.07kWh
 
 To get higher capacities, a number of batteries are connected in series, so 4 x HV2600 = 4 x 2.56 = 10.24 kWh. This integration calls this the Battery Specification.
 
