@@ -49,7 +49,7 @@ The reason you see very small amounts of constant import and export is due to co
 <br><br>
 This a common (and desirable) characteristic of system control loops that helps system stability and noise immunity. It produces a small memory effect or 'deadband' around the 'null' point with some import and export leakage, often of the order of 10 to 20 watts. As loads switch on and off, the null point will move between import and export and the longer term average will be close to zero.
 
-Meter compensation aims to offset the control loop hysterisis towards import (+ve) or export (-ve).
+Meter compensation aims to offset the control loop hysterisis towards import (+ve) or export (-ve). This is installer settings that can be adjusted on request. Note that this setting does not affect the data shown by the app so you will need to confirm any changes by checking the grid power readings on your energy supplier smart meter.
 
 ## Control Loop Dynamics
 
