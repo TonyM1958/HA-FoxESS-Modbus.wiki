@@ -31,6 +31,8 @@ You may be able to see and adjust your export limit in the Fox app. This will al
 
 There is another, installer configured, setting that limits the export current and also the power rating of your inverter. Either of these will limit your export if you increase your export limit above this.
 
+If you have an AC coupled (solar) inverter as well as a hybrid, your hybrid export limit will be applied to the total amount being generated. For example, if you are generating 5kW from an AC coupled source and your hybrid inverter export limit is set to 10kW, export from the hybrid inverter will be reduced to 5kW to keep your overall export within your set limit.
+
 ## 10 minute Grid Volt Fault
 Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed (or you may get Error Code 26 or 27, Grid Voltage / Frequency fault). The inverter may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
 
