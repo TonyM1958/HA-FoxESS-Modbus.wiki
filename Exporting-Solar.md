@@ -27,9 +27,7 @@ Once you have the relevant documents, you can apply to an energy supply company 
 When everything is setup, your energy supplier will pay you for each kWh you export, normally by crediting your energy account.
 
 ## Export Limit
-You may be able to see and adjust your export limit in the Fox app. This will allow you to reduce the amount that you export but should not be used to incrase your export over any limit you have been given by your grid network provider.
-
-There is another, installer configured, setting that limits the export current and also the power rating of your inverter. Either of these will limit your export if you increase your export limit above this.
+You may be able to see and adjust your export limit in the Fox app in some circumstances. This may allow you to reduce the amount that you export.
 
 If you have an AC coupled (solar) inverter as well as a hybrid, your hybrid export limit will be applied to the total amount being generated. For example, if you are generating 5kW from an AC coupled source and your hybrid inverter export limit is set to 10kW, export from the hybrid inverter will be reduced to 5kW to keep your overall export within your set limit.
 
