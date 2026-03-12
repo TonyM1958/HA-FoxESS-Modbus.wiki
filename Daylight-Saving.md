@@ -23,14 +23,16 @@ It is possible to setup charts that show the data correctly. The Energy Stats ap
 
 ## What happens on the day
 
-If you have a schedule period or charge time that starts before the clocks go changes and ends after the clocks change, the duration of the time period is unchanged. For example, suppose you have a charge time set for 00:30-05:30, 5 hours in total - you will still get a time period of 5 hours duration:
+If you have a schedule period or charge time that starts before the clocks changes and ends after the clocks change, the duration of the time period is normally preserved. For example, suppose you have a charge time set for 00:30-05:30, 5 hours in total - you will still get a time period of 5 hours duration:
 
-* When the clocks go forward, this charge time will start at 00:30 GMT and end at 05:30 GMT (which is now 06:30 BST) so it will look like the charge time over-ran by 1 hour.
+* When the clocks go forward, this charge time will start at 00:30 GMT and end at 05:30 GMT (which is now 06:30 BST), so it may look like the charge time over-ran by 1 hour.
 
-* When the clocks go back, the charge time will start at 00:30 BST and end at 05:30 BST, whihc is not 04:30 GMT so it will look like the charge time under-ran by 1 hour.
+* When the clocks go back, the charge time will start at 00:30 BST and end at 05:30 BST (which is now 04:30 GMT), so it may look like the charge time under-ran by 1 hour.
 
-After the clocks have changed, any time periods will normally run at local time, once the inverter clock has updated.
+The day after the clocks changed, your time periods will run normally at local time (once the inverter clock has updated).
 
 ## Will my inverter update its time
 
-The inverter clock does not change immediately when the clocks change but does usually update a few hours later, possibly related to what scheduler time periods it is processing. This may lead some people to look at the inverter early in the morning after the change and conclude that the time is wrong so they manually change it. However, if you do nothing, the clock generally does seem to update itself sometime between 2am and 11am.
+The inverter clock does not change immediately when the clocks change but does usually update a few hours later, possibly related to what schedule or time periods it is processing. This may lead some people to look at the inverter early in the morning after the change and conclude that the time is wrong so they manually change it. However, if you do nothing, the clock generally does seem to update itself sometime between 2am and 11am.
+
+<i>The recent addition of the remaining time period covering 00:00-23:59 in the app may throw a spanner in the works as it covers the whole day. We will only know what affect this has after the day light saving change happens.</i>
