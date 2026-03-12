@@ -1,10 +1,10 @@
 Daylight saving is when the clocks go forward in the Spring and back in the Autumn. In the UK, this happens on the last Sunday in March (1 hour forward at 1am) and October (1 hour back at 2am).
 
-This is actually a change in the time zone for the region. In the UK, we change from using Greenwich Mean Time (Time) to British Summer Time (BST). Here's what you see in the inverter data when the clocks go forward:
+This is actually a change in the time zone for the region. In the UK, we change from using Greenwich Mean Time (GMT) to British Summer Time (BST). Here's what you see in the inverter data when the clocks go forward:
 <br><br>
 <img width="400" alt="daylight saving change" src="https://github.com/user-attachments/assets/42e17958-5eda-4a45-8c08-2829780ee20f" />
 <br><br>
-Data uploaded from the inverter shows the local time and time zone. At midnight, the time zone is GMT but this changes at 1am to BST. BST+0100 is showing that the time zone is now 1 hour ahead of GMT. GMT is also known as UTC (co-ordinated universal time) and is the way computers keep track of time. When the time zone is BST, it adds 1 hour to the computer time when showing the current local time.
+Data uploaded from the inverter shows the local time and time zone. At midnight, the time zone is GMT but this changes at 1am to BST. BST+0100 is showing that the time zone is now 1 hour ahead of GMT. GMT is also known as UTC (co-ordinated universal time) and is the way computers keep track of time. When the time zone is BST, your devices add 1 hour to the internal time to show you the current local time.
 
 ## How does it affect my inverter
 
