@@ -1,6 +1,6 @@
-Daylight saving is when the clocks go forward in the Spring and back in the Autumn. In the UK, this happens on the last Sunday in March (1 hour forward at 1am) and October (1 hour back at 2am).
+Daylight saving is when the clocks go forward in Spring and back in Autumn. In the UK, this happens on the last Sunday in March (1 hour forward at 1am) and October (1 hour back at 2am). This changes the time zone we use and, in the UK, we switch to Greenwich Mean Time (GMT) in Autumn and to British Summer Time (BST) in Spring.
 
-This changes the time zone for the region. In the UK, we switch from Greenwich Mean Time (GMT) to British Summer Time (BST). Here's what you see in the inverter data time stamps when the clocks go forward:
+Here's what you see in the inverter data time stamps when the clocks go forward:
 <br><br>
 <img width="400" alt="daylight saving change" src="https://github.com/user-attachments/assets/42e17958-5eda-4a45-8c08-2829780ee20f" />
 <br><br>
@@ -10,7 +10,9 @@ Data uploaded from the inverter shows the local time and time zone. At midnight,
 
 ## How does it affect my inverter
 
-The inverter clock doesn't use time zones and always runs in local time (except for a few hours when the clocks change - more about that later). This means when you configure Grid Charge Times and Schedules, the inverter runs these using local time. So a charge time of 02:00-05:00 is always this time. In Winter, this is 02:00-05:00 GMT and in Summer, it is 02:00-05:00 BST. The upshot of this is that there is normally no need to amend your charge times or schedules when the clocks go forward or backwards if you are on a Smart tariff.
+The inverter clock doesn't use time zones. It runs in 'local' time. SO, when you configure Grid Charge Times and Schedules, the times you set are independent of your time zone and are run at your inverter 'local' time.
+
+For example, a charge time of 02:00-05:00 runs at 02:00-05:00 GMT in Winter and at 02:00-05:00 BST in Summer. The upshot of this is that there is normally no need to amend your charge times or schedules when the clocks go forward or backwards because your peak and cheap rate hours stay the same if you are on a Smart tariff.
 
 <i>The exception that you may need to check is if you are on an Economy 7 tariff. For some suppliers, cheap rates for Economy 7 are always GMT so you may need to alter your charge times so they are an hour earlier in the Summer.</i>
 
