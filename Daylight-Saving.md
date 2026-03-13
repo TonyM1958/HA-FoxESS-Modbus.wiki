@@ -18,7 +18,7 @@ For example, a charge time of 02:00-05:00 runs at 02:00-05:00 GMT in Winter and 
 
 ## How does it affect the app
 
-When the clock changes, the days are either 23 or 25 hours long so you may see some data that doesn't look right in the app or web site (there are usually a number of FB posts about this). For example, this chart overlays two sets of data between 1am (when the battery was charging) and 2am (when the battery wasn't charging) and alternates the data points producing a block pattern:
+When the clocks change, the days are either 23 or 25 hours long so you may see some data that doesn't look right in the app or web site (there are usually a number of FB posts about this). For example, this chart overlays two sets of data between 1am (when the battery was charging) and 2am (when the battery wasn't charging) and alternates the data points producing a block pattern:
 <br><br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/cf64fbc9-fce9-485f-b57f-614348b8ffcd" />
 <br><br>
@@ -27,16 +27,16 @@ It is possible to setup charts that show the data correctly. The Energy Stats ap
 
 ## What happens on the day
 
-If you have a schedule period or charge time that starts before the clocks changes and ends after the clocks change, the duration of the time period is normally preserved. For example, suppose you have a charge time set for 00:30-05:30, 5 hours in total - you will still get a time period of 5 hours duration:
+If you have a schedule period or charge time that starts before the clocks changes and ends after the clocks change, the duration of the time period is normally preserved. For example, if you set a charge time for 00:30-05:30:
 
-* When the clocks go forward, this charge time will start at 00:30 GMT and end at 05:30 GMT (which is now 06:30 BST), so it may look like the charge time over-ran by 1 hour.
+* When the clocks go forward, the charge time will start at 00:30 GMT and end at 06:30 BST (05:30 GMT). It may look like the charge time over-ran by 1 hour but the duration is 5 hours so it charges the battery for the time you set.
 
-* When the clocks go back, the charge time will start at 00:30 BST and end at 05:30 BST (which is now 04:30 GMT), so it may look like the charge time under-ran by 1 hour.
+* When the clocks go back, the charge time will start at 00:30 BST and end at 04:30 GMT (05:30 BST). It may look like the charge time under-ran by 1 hour but the duration is 5 hours so it charges the battery for the time you set.
 
-The day after the clocks changed, your time periods will run normally at local time (once the inverter clock has updated).
+After the clocks changed, your time periods will run normally at local time (once the inverter clock has updated).
 
 ## Will my inverter update its time
 
-The inverter clock does not change immediately when the clocks change but does usually update a few hours later, possibly related to what schedule or time periods it is processing. This may lead some people to look at the inverter early in the morning after the change and conclude that the time is wrong so they manually change it. However, if you do nothing, the clock generally does seem to update itself sometime between 2am and 11am.
+The inverter clock does not change immediately when the clocks change but does usually update a few hours later (possibly related to what schedule or time periods it is processing?). Some people look at the inverter early in the morning after the clocks change and conclude that the time is wrong so they manually change it. However, if you do nothing, the clock generally does update itself sometime between 2am and 11am.
 
 <i>The recent addition of the remaining time period covering 00:00-23:59 in the app may throw a spanner in the works as it covers the whole day. We will only know what affect this has after the day light saving change happens.</i>
