@@ -10,7 +10,7 @@ Data uploaded from the inverter shows the local time and time zone. At midnight,
 
 ## How does it affect my inverter
 
-The inverter clock doesn't use time zones. It runs in 'local' time. SO, when you configure Grid Charge Times and Schedules, the times you set are independent of your time zone and are run at your inverter 'local' time.
+The inverter clock doesn't use time zones. It runs in 'local' time. So, when you configure Grid Charge Times and Schedules, the times you set are independent of your time zone and run at your inverter 'local' time.
 
 For example, a charge time of 02:00-05:00 runs at 02:00-05:00 GMT in Winter and at 02:00-05:00 BST in Summer. The upshot of this is that there is normally no need to amend your charge times or schedules when the clocks go forward or backwards because your peak and cheap rate hours stay the same if you are on a Smart tariff.
 
@@ -18,12 +18,12 @@ For example, a charge time of 02:00-05:00 runs at 02:00-05:00 GMT in Winter and 
 
 ## How does it affect the app
 
-When the clock changes, the local time will have a 1 hour gap or loop back 1 hour. You may see this when looking at charts in the app where you see a gap or values that don't look right. For example, this chart overlays two sets of data between 1am (when the battery was charging) and 2am (when the battery wasn't charging) and alternates the data points producing a block pattern:
+When the clock changes, the days are either 23 or 25 hours long so you may see some data that doesn't look right when when looking in the app or web site. For example, this chart overlays two sets of data between 1am (when the battery was charging) and 2am (when the battery wasn't charging) and alternates the data points producing a block pattern:
 <br><br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/cf64fbc9-fce9-485f-b57f-614348b8ffcd" />
 <br><br>
 
-It is possible to setup charts that show the data correctly. The Energy Stats app, for example, handles charts that cross day light saving changes.
+It is possible to setup charts that show the data correctly. The Energy Stats app, for example, handles charts that cross day light saving changes correctly.
 
 ## What happens on the day
 
