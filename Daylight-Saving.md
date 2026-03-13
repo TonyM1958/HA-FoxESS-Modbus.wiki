@@ -18,7 +18,7 @@ For example, a charge time of 02:00-05:00 runs at 02:00-05:00 GMT in Winter and 
 
 ## How does it affect the app
 
-When the clock changes, the days are either 23 or 25 hours long so you may see some data that doesn't look right in the app or web site (and there are usually a number of posts asking about this). For example, this chart overlays two sets of data between 1am (when the battery was charging) and 2am (when the battery wasn't charging) and alternates the data points producing a block pattern:
+When the clock changes, the days are either 23 or 25 hours long so you may see some data that doesn't look right in the app or web site (there are usually a number of FB posts about this). For example, this chart overlays two sets of data between 1am (when the battery was charging) and 2am (when the battery wasn't charging) and alternates the data points producing a block pattern:
 <br><br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/cf64fbc9-fce9-485f-b57f-614348b8ffcd" />
 <br><br>
