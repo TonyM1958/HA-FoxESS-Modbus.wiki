@@ -6,7 +6,7 @@ This changes the time zone for the region. In the UK, we switch from Greenwich M
 <br><br>
 Data uploaded from the inverter shows the local time and time zone. At midnight, the time zone is GMT and this changes at 1am to BST. 
 
-<i>These times are based on UTC (co-ordinated universal time, this the way computers keep track of time). UTC is the same time as GMT, so GMT has an offset of 00:00. When the time zone changes to BST, the offset is +01:00 and your devices add 1 hour to UTC to show you the current local time. Its useful to understand how these offsets work as that makes it easier to keep track of what is happening as time zones change.</i>
+<i>The times are based on UTC (co-ordinated universal time, this the way computers keep track of time). UTC is the same time as GMT, so GMT has an offset of 00:00. When the time zone changes to BST, the offset is +01:00 and your devices add 1 hour to UTC to show you the current local time. Although this is quite technical, it's useful to understand how offsets work to keep track of what is happening when your time zone changes.</i>
 
 ## How does it affect my inverter
 
