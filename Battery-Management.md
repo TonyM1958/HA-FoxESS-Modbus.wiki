@@ -54,7 +54,7 @@ Also called 'System Min SoC' and normally set to 10%. This is the main setting f
 
 Setting this higher than Backup Min SoC will reserve battery power for a grid outage. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If there is a grid outage, the batteries will be used to supply emergency power (via EPS) until the battery charge drops to 10%. At 10%, the inverter will cut off the EPS power.
 
-<b>If you are using Mode Scheduler, this setting is not used. The Min SoC set within each of your schedule time periods will be used.</b>
+<b>If you are using Mode Scheduler, this setting is not used. The Min SoC set within each of your schedule time periods will be used.</b> Read about how setting Min SoC works [here](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Fox-App-v2).
 
 ## Float Charge
 
