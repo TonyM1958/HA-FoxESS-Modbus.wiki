@@ -34,7 +34,9 @@ The capacity of a battery reduces with use so the current capacity is always the
 
 ## Depth of Discharge (DoD)
 
-The minimum amount of charge that should be retained for the health of the batteries. Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Fox batteries have a recommended DoD of 90%, meaning that 90% of the current capacity is available and 10% is reserved. 
+The minimum amount of charge that should be retained for the health of the batteries. Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Fox batteries have a recommended DoD of 90%, meaning that 90% of the current capacity is available and 10% is reserved.
+
+Some regions (e.g. Australia) have regulations that require batteries to be sold with 100% DoD. In this case, a larger base battery means they still maintain a healthy reserve.
 
 ## State of Charge (SoC)
 
@@ -44,13 +46,17 @@ The BMS monitors the batteries and tracks the maximum and current energy stored 
 
 ## Minimum State of Charge (Min Soc)
 
-Also called 'Backup Min SoC' as this value is only used when you are operating off grid (in EPS Mode). This is normally set to the minimum value of 10% to provide 90% depth of discharge. If you system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
+Also called 'Backup Min SoC' as this value is only used when you are operating off grid (in EPS Mode). This is normally set to the minimum value of 10% with 90% depth of discharge. If your system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
 
 Once the batteries get to Min Soc, the inverter will stop discharging the batteries and EPS power will not be available.
 
+<i>If your battery is specified with a depth of discharge of 100%, you may decide to set Backup Min SoC to less than 10% but also check 'Float Charge' below for more information</i>
+
 ## Minimum State of Charge On Grid (Min Soc On Grid)
 
-Also called 'System Min SoC' and normally set to 10%. This is the main setting for the minimum state of charge when grid power is present and you are operating in a basic operating mode. For the most part, this setting determines when the batteries will stop being used.
+Also called 'System Min SoC' and normally set to 10% (the same or <b>more</b> than Backup Min SoC).
+
+This is the main setting for the minimum state of charge when grid power is present and you are operating in a basic operating mode. For the most part, this setting determines when the batteries will stop being used.
 
 Setting this higher than Backup Min SoC will reserve battery power for a grid outage. For example, if you set Min Soc On Grid to 20%, the inverter will stop supplying power from the batteries at 20% and the house load will be supplied from the grid. If there is a grid outage, the batteries will be used to supply emergency power (via EPS) until the battery charge drops to 10%. At 10%, the inverter will cut off the EPS power.
 
