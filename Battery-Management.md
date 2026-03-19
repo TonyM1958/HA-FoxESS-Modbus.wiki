@@ -146,7 +146,7 @@ Some newer batteries, in the EP range, include a heater that can warm the batter
 
 The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures. **The lowest cell temperature is now displayed on the Battery screen in Fox App v2.0**.
 
-When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart:
+When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart, it seems:
 <br><br>
 <img width="640" alt="Cell Temp" src="https://github.com/user-attachments/assets/4fd3c896-44ad-4b53-9ed8-4968ceb23744" />
 <br><br>
