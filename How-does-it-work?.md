@@ -62,13 +62,13 @@ This diagram shows this happening, with an import spike when a load switches on 
 You may be able to influence the static import and export (due to hysteresis) by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
 
 ## What happens as the battery reaches capacity?
-The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When charging, the BMS will start to limit the charge current when the SoC reaches 70%:
+The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When the battery cell temperature falls below 21C, the charge current is progressively limited to 15A at 20C, 10A at 15C, 5A at 10C and 0A at 5C.
+
+When charging, as long as the battery cell temperature is 21C or higher, the BMS will allow the max charge current until the SoC reaches 70%. At this point, the charge current is reduced to 25A at 70% and then 10A at 96%, 2A at 98% and 0A at 100%:
 <br><br>
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/ab341a7e-104f-41f9-a9fd-d009670a3c1e" />
 <br><br>
-Here, a charge current up to 50A is allowed up to 70% SoC, when the maximum drops to 25A (whether you see a change in charge power due to this will depend on your battery voltage if, for example, the battery is charging at 15A, these changes will not affect the rate of charging).
-
-If the battery is charging from solar, you may see the inverter start to export excess generation as the charge power that can be sent to the battery drops.
+If the battery is charging from solar and battery charging is being limited, you may see the inverter start to export excess generation.
 
 As the SoC rises over 90%, the battery voltage starts to rise quickly becasue the cells are full and can no longer accept as much charge. The BMS reacts to this by reducing the maximum charge current to stop the battery going into an over voltage fault. It progressively tapers down the charge current to 0A when the battery is completely full at 100% SoC.
 <br><br>
