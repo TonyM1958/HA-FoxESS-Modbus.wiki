@@ -56,24 +56,24 @@ Meter compensation aims to offset the control loop hysterisis towards import (+v
 With changes in load, you draw from the grid when a load switches on, until the inverter output increases to balance the new load. On the flip side, when a load switches off, the inverter exports to the grid until it reduces it's output power to bring the system back into balance. This effect is determined by the size of the step changes in your loads and how fast they switch on and off (larger loads = bigger steps, more frequent switching = more steps).
 
 This diagram shows this happening, with an import spike when a load switches on and an export spike when it switches off. This is based on 10s sampling of data. In practice, its very difficult to capture these spikes as they are only 1 second in duration:
-
-![image](https://github.com/user-attachments/assets/712b7b69-e580-4b04-842e-932202bd062b)
-
+<br><br>
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/a29d97d1-1bf5-452c-babe-5b701fc599b9" />
+<br><br>
 You may be able to influence the static import and export (due to hysteresis) by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
 
 ## What happens as the battery reaches capacity?
-The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When the battery cell temperature falls below 21C, the charge current is progressively limited to 15A at 20C, 10A at 15C, 5A at 10C and 0A at 5C.
+The BMS controls the maximum battery charge current and varies this according to the temperature and battery SoC. When the battery cell temperature falls below 21C, the charge current is progressively limited to 15A at 20C, 10A at 15C, 5A at 10C and 0A at 5C as explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature).
 
-When charging, as long as the battery cell temperature is 21C or higher, the BMS will allow the max charge current until the SoC reaches 70%. At this point, the charge current is reduced to 25A at 70%.
+When charging, as long as the battery cell temperature is 21C or higher, the BMS will allow the max charge current (typically 50A) until the battery SoC reaches 70%. At this point, the charge current is progressively reduced from 25A at 70% down to 0A at 100%.
 
 <i>If the battery is charging from solar and battery charging is being limited, you may see the inverter start to export excess generation.</i>
 <br><br>
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/ab341a7e-104f-41f9-a9fd-d009670a3c1e" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/ab341a7e-104f-41f9-a9fd-d009670a3c1e" />
 <br><br>
 
 As the SoC rises over 90%, the battery voltage starts to rise quickly becasue the cells are full and can no longer accept as much charge. The BMS reacts to this by reducing the maximum charge current to stop the battery going into an over voltage fault. It progressively tapers down the charge current to 0A when the battery is completely full at 100% SoC.
 <br><br>
-<img width="750" alt="image" src="https://github.com/user-attachments/assets/f47f31c3-fe2e-4459-b157-5b6acdb2af0e" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/f47f31c3-fe2e-4459-b157-5b6acdb2af0e" />
 <br><br>
 The max charge current then remains at 0A while the battery voltage stabilises and the cells balance. Charging does not resume until the SoC drops below 97%. This often results in questions about why the battery sits at 97% or 98% and doesn't charge - it is because it already charged to 100% and can only discharge while it is waiting for the SoC to drop below 97% before charging can start again.
 
