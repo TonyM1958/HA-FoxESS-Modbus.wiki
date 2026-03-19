@@ -64,17 +64,22 @@ You may be able to influence the static import and export (due to hysteresis) by
 ## What happens as the battery reaches capacity?
 The BMS controls the maximum battery charge current and varies this according the temperature and battery SoC. When the battery cell temperature falls below 21C, the charge current is progressively limited to 15A at 20C, 10A at 15C, 5A at 10C and 0A at 5C.
 
-When charging, as long as the battery cell temperature is 21C or higher, the BMS will allow the max charge current until the SoC reaches 70%. At this point, the charge current is reduced to 25A at 70% and then 10A at 96%, 2A at 98% and 0A at 100%:
+When charging, as long as the battery cell temperature is 21C or higher, the BMS will allow the max charge current until the SoC reaches 70%. At this point, the charge current is reduced to 25A at 70%.
+
+<i>If the battery is charging from solar and battery charging is being limited, you may see the inverter start to export excess generation.</i>
 <br><br>
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/ab341a7e-104f-41f9-a9fd-d009670a3c1e" />
 <br><br>
-If the battery is charging from solar and battery charging is being limited, you may see the inverter start to export excess generation.
 
 As the SoC rises over 90%, the battery voltage starts to rise quickly becasue the cells are full and can no longer accept as much charge. The BMS reacts to this by reducing the maximum charge current to stop the battery going into an over voltage fault. It progressively tapers down the charge current to 0A when the battery is completely full at 100% SoC.
 <br><br>
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/f47f31c3-fe2e-4459-b157-5b6acdb2af0e" />
 <br><br>
 The max charge current then remains at 0A while the battery voltage stabilises and the cells balance. Charging does not resume until the SoC drops below 97%. This often results in questions about why the battery sits at 97% or 98% and doesn't charge - it is because it already charged to 100% and can only discharge while it is waiting for the SoC to drop below 97% before charging can start again.
+
+<i>If you have the Energy Stats app, you can go to Settings, Battery and tick 'Show battery max charge current' to see the BMS Max Charge Current on your home page.</i>
+
+<img width="176" alt="max charge currebnt" src="https://github.com/user-attachments/assets/b1326a53-e093-45ef-a766-a45d6863b1bb" />
 
 
 ## Battery Losses
