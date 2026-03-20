@@ -167,7 +167,7 @@ Enabling the battery heating consists of setting a start and end temperature and
 <br><br>
 When the battery is warming using the grid, it works like battery charging but the battery does not charge or discharge. It's important not to set the battery end temperature too high, or the battery won't be available and may never reach the temperature you set. For many people, keeping the battery above 11C will work.
 
-Although the battery warm up will help, on cold days, there is no real substitue for using some insulation boards (e.g. Kinspan) in the Winter to keep the battery temperature up and reduce any time spent with the heaters on.
+Although the battery warm up will help, on cold days, there is no real substitue for using some insulation boards (e.g. Kinspan) in the Winter to keep the battery temperature up and reduce the time spent with the heaters on.
 
 ## Cell Imbalance
 
