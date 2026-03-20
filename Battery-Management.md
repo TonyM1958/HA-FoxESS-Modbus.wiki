@@ -140,7 +140,11 @@ Although calendar ageing implies a linear reduction in capacity over time, this 
 
 ## Battery Temperature
 
-Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell. If the batteries are too cold, the BMS will try to charge them to keep them at an optimal temperature. If the batteries are too warm or too cold, the BMS will also restrict the charge / discharge current to avoid damaging the cells.
+Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in app as an icon on the home page and a temperature reading under the battery details:
+<br><br>
+<img width="320" alt="cold battery" src="https://github.com/user-attachments/assets/5b72aae1-bdd3-42d9-ae26-bda5c6fb9f95" />
+<br><br>
+If the batteries are too cold, the BMS will try to charge to keep them at an optimal temperature. If the batteries are too warm or too cold, the BMS will also restrict the charge / discharge current to avoid damaging the cells.
 
 Some newer batteries, in the EP range, include a heater that can warm the battery when gets too cold.
 
@@ -157,6 +161,17 @@ The same inverter with 2 x HV batteries has a battery voltage around 108v. The i
 <i>If you have the Energy Stats app, you can go to Settings, Battery and tick 'Show battery max charge current' to see the BMS Max Charge Current on your home page.</i>
 
 <img width="176" alt="max charge currebnt" src="https://github.com/user-attachments/assets/b1326a53-e093-45ef-a766-a45d6863b1bb" />
+
+## Battery Heating
+Some batteries have built-in heaters to enable them to work in lower temperatures. If you have these, you may have a sticker that says WARM on the battery or the battery model may have a suffix of H or (W). The heater settings should appear in the app under Quick Settings. If you don't see an option for battery warm up, you may need to ask your installer to update your inverter and battery firmware.
+
+Enabling the battery heating consists of setting a start and end temperature and optional time to warm from the grid (similar to charging from the grid). If the battery SoC is over 40%, the battery can warm itself but under 40%, it must use the grid or solar.
+<br><br>
+<img width="320" alt="battery warmup" src="https://github.com/user-attachments/assets/cc2d53df-65f7-4c73-a360-f3abc87c3970" />
+<br><br>
+When the battery is warming using the grid, it works like battery charging but the battery does not charge or discharge. It's important not to set the battery end temperature too high, or the battery won't be available and may never reach the temperature you set. For many people, keeping the battery above 11C will work.
+
+Although the battery warm up will help, on cold days, there is no real substitue for using some insulation boards (e.g. Kinspan) in the Winter to keep the battery temperature up and reduce any time spent with the heaters on.
 
 ## Cell Imbalance
 
