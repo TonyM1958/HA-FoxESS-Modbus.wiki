@@ -140,23 +140,19 @@ Although calendar ageing implies a linear reduction in capacity over time, this 
 
 ## Battery Temperature
 
-Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in app as an icon on the home page and a temperature reading under the battery details:
+Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
 <br><br>
 <img width="320" alt="cold battery" src="https://github.com/user-attachments/assets/5b72aae1-bdd3-42d9-ae26-bda5c6fb9f95" />
 <br><br>
-If the batteries are too cold, the BMS will try to charge to keep them at an optimal temperature. If the batteries are too warm or too cold, the BMS will also restrict the charge / discharge current to avoid damaging the cells.
-
-Some newer batteries, in the EP range, include a heater that can warm the battery when gets too cold.
-
-The BMS reports the temperature of each cell and the maximum and minimum temperatures. The cell temperatures should not be confused with the BMS electronics temperature (incorrectly called Battery Temperature by Fox). This integration calculates the average cell temperature and the temperature imbalance from the maximum and minimum temperatures. **The lowest cell temperature is now displayed on the Battery screen in Fox App v2.0**.
+When the batteries are very cold, the BMS will try to charge to keep them at an optimal temperature. If the batteries are too warm or too cold, the BMS will also restrict the charge / discharge current to avoid damaging the cells.
 
 When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart, it seems:
 <br><br>
 <img width="640" alt="Cell Temp" src="https://github.com/user-attachments/assets/4fd3c896-44ad-4b53-9ed8-4968ceb23744" />
 <br><br>
-The effect of current limiting on battery charging depends on the inverter power rating and the number of batteries. For example, if you have a 5kW inverter and 4 x HV batteries, the battery voltage is around 212v. The normal charge power is 4.85kW and the charge current is 22A (97% of 5kW / 212v). The battery charge rate will be reduced when the lowest cell temperature drops below 21C and the charge power will be reduced to 3.18kW (212 x 15)
+The effect of current limiting on battery charging depends on the inverter power rating and the number of batteries. For example, if you have a 5kW inverter and your battery voltage is around 212v: the normal charge power is 4.85kW and the charge current is 22A (97% of 5kW / 212v). The battery charge rate will be reduced when the lowest cell temperature drops below 21C and the charge power will be reduced to 3.18kW (212 x 15)
 
-The same inverter with 2 x HV batteries has a battery voltage around 108v. The inverter has a 35A current limit, so the 'normal' charge power is 3.78kW  (108 x 35). When the lowest cell temperature drops below 21C, the current limit is reduced to 15A and the charge power drops to 1.6kW (108 x 15). 
+If the same inverter has a battery voltage around 108v: the inverter has a 35A current limit, so the 'normal' charge power is 3.78kW  (108 x 35). When the lowest cell temperature drops below 21C, the current limit is reduced to 15A and the charge power drops to 1.6kW (108 x 15). 
 
 <i>If you have the Energy Stats app, you can go to Settings, Battery and tick 'Show battery max charge current' to see the BMS Max Charge Current on your home page.</i>
 
