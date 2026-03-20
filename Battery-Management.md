@@ -154,6 +154,10 @@ The effect of current limiting on battery charging depends on the inverter power
 
 The same inverter with 2 x HV batteries has a battery voltage around 108v. The inverter has a 35A current limit, so the 'normal' charge power is 3.78kW  (108 x 35). When the lowest cell temperature drops below 21C, the current limit is reduced to 15A and the charge power drops to 1.6kW (108 x 15). 
 
+<i>If you have the Energy Stats app, you can go to Settings, Battery and tick 'Show battery max charge current' to see the BMS Max Charge Current on your home page.</i>
+
+<img width="176" alt="max charge currebnt" src="https://github.com/user-attachments/assets/b1326a53-e093-45ef-a766-a45d6863b1bb" />
+
 ## Cell Imbalance
 
 With a Modbus connection to the inverter, you can see BMS sensors that monitor the battery cell voltages and temperatures. Cell data can also be accessed via Advanced / Remote Settings in Fox App v2.0 and web site via this [battey script](https://github.com/TonyM1958/FoxESS-Cloud/wiki/Using-Jupyter-Notebook).
