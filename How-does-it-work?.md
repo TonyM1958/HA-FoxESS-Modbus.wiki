@@ -30,7 +30,7 @@ When discharging the battery:
 + DC power is taken from the battery. Battery discharge losses also heat the battery and the energy available is around 96% of the residual energy that is removed.
 + The BMS takes 30W from the battery power and makes the remainder available to the inverter via the BAT connection.
 + The inverter converts the DC power to AC via the Main DC-AC converter, with an efficiency of around 97%.
-+ The inverter consumes 120W of the power generated.
++ The inverter consumes 120W of the power generated (H1 or H1-G2, KH is up to 170W and H3 is up to 300W)
 + The remainder is provided via the AC connection and generation meter to power your main load and/or to export to the grid via your Smart Meter.
 
 This is the model used to determine the system performance when using [charge_needed()](https://github.com/TonyM1958/FoxESS-Cloud#charge-needed)
