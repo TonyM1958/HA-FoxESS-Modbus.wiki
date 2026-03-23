@@ -1,3 +1,6 @@
+
+<img width="799" alt="spring" src="https://github.com/user-attachments/assets/a5c1ac5a-7281-405d-a30f-2c4e04454957" />
+<br><br>
 Daylight saving is when the clocks go forward in Spring and back in Autumn. In the UK, this happens on the last Sunday in March (1 hour forward at 1am) and October (1 hour back at 2am). This changes the time zone we use and, in the UK, we switch to Greenwich Mean Time (GMT) in Autumn and to British Summer Time (BST) in Spring.
 
 Here's what you see in the inverter data time stamps when the clocks go forward:
