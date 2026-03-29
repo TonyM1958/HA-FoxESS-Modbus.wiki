@@ -61,6 +61,17 @@ This diagram shows this happening, with an import spike when a load switches on 
 <br><br>
 You may be able to influence the static import and export (due to hysteresis) by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
 
+## Three Phase Grid Balance
+The way the inverter balances your consumption is different for 3 phase system compared to single phase. This is because, with 3 phase, you can import and export on different phases at the same time. A 3 phase inverter can operate in 2 diferent modes, where the inverter output is balanced or unbalanced. This affects how power flows across the 3 phases.
+<br><br>
+<img width="520" alt="three phase" src="https://github.com/user-attachments/assets/062ff667-45a6-4d56-ba11-9829b41feec9" />
+<br><br>
+In the situation where the inverter output is balanced, it will produce a power equivalent to the load and rely on 'net metering' to reduce the total imported or exported power to 0W. For example, if you have a 12kW 3 phase inverter, each phase can output 4kW. Suppose you have unbalanced loads, where L1 load = 6kW, L2 load = 2kW and l3 Load = 1kW. The total load is 9kW (less than the inverter). In this case, the inverter will balance the load by outputting 3kW per phase (3 x 3kW = 9kW). As a result of this, L1 will import 3kW from the grid (6kW - 3kW), L2 will export 1kW to the grid (2kW - 3kW) and L3 will export 2kW to the grid (1kW - 3kW). The net imported / exported grid power is 3kW - 1kW - 2kW = 0kW and the energy cost will be zero.
+<br><br>
+Conversely, if the inverter output is in unbalanced mode, each phase will produce a power to match the load. In this case, the max per phase output is 4kW. So, with the example above, L1 will import 2kW from the grid (6kW - 4kW) while L2 and L3 will import nothing from the grid (2kW - 2kW, 1kW - 1kW). The net imported / exported from the grid is 2kW + 0kW + 0kW) and the energy cost will be non-zero.
+<br><br>
+Operating the inverter is unbalanced output mode is intended for us in regions that do not operate net metering and will be charged for all import. The inverter should be operated in balanced output mode where net metering is available so you can run unbalanced loads up to the power rating of the inverter.
+
 ## What happens as the battery reaches capacity?
 The BMS controls the maximum battery charge current and varies this according to the temperature and battery SoC. When the battery cell temperature falls below 21C, the charge current is progressively limited to 15A at 20C, 10A at 15C, 5A at 10C and 0A at 5C as explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature).
 
