@@ -66,10 +66,21 @@ The way the inverter balances your consumption is different for 3 phase system c
 <br><br>
 <img width="520" alt="three phase" src="https://github.com/user-attachments/assets/062ff667-45a6-4d56-ba11-9829b41feec9" />
 <br><br>
-In the situation where the inverter output is balanced, it will produce a power equivalent to the load and rely on 'net metering' to reduce the total imported or exported power to 0W. For example, if you have a 12kW 3 phase inverter, each phase can output 4kW. Suppose you have unbalanced loads, where L1 load = 6kW, L2 load = 2kW and l3 Load = 1kW. The total load is 9kW (less than the inverter). In this case, the inverter will balance the load by outputting 3kW per phase (3 x 3kW = 9kW). As a result of this, L1 will import 3kW from the grid (6kW - 3kW), L2 will export 1kW to the grid (2kW - 3kW) and L3 will export 2kW to the grid (1kW - 3kW). The net imported / exported grid power is 3kW - 1kW - 2kW = 0kW and the energy cost will be zero.
-<br><br>
-Conversely, if the inverter output is in unbalanced mode, each phase will produce a power to match the load. In this case, the max per phase output is 4kW. So, with the example above, L1 will import 2kW from the grid (6kW - 4kW) while L2 and L3 will import nothing from the grid (2kW - 2kW, 1kW - 1kW). The net imported / exported from the grid is 2kW + 0kW + 0kW) and the energy cost will be non-zero.
-<br><br>
+In the situation where the inverter output is balanced, it will produce a power equivalent to the load to reduce the total imported or exported power to 0W. For example:
+
++ if you have a 12kW 3 phase inverter, each phase can output 4kW
++ you have unbalanced loads, where L1 load = 6kW, L2 load = 2kW and l3 Load = 1kW
++ the total load is 9kW (less than the inverter). In this case, the inverter will balance the load by outputting 3kW per phase (3 x 3kW = 9kW)
++ L1 will import 3kW from the grid (6kW - 3kW), L2 will export 1kW to the grid (2kW - 3kW) and L3 will export 2kW to the grid (1kW - 3kW)
++ the net imported / exported grid power is 3kW - 1kW - 2kW = 0kW
++ the energy cost will be zero.
+
+Conversely, if the inverter output is in unbalanced mode, each phase will produce a power to match the load. In this case, the max per phase output is 4kW. So, with the example above:
++ L1 will import 2kW from the grid (6kW - 4kW)
++ L2 and L3 will import nothing from the grid (2kW - 2kW, 1kW - 1kW)
++ net imported / exported from the grid is 2kW + 0kW + 0kW)
++ the energy cost will be non-zero.
+
 Operating the inverter is unbalanced output mode is intended for us in regions that do not operate net metering and will be charged for all import. The inverter should be operated in balanced output mode where net metering is available so you can run unbalanced loads up to the power rating of the inverter.
 
 ## What happens as the battery reaches capacity?
