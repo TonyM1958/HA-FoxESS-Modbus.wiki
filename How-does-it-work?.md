@@ -82,6 +82,8 @@ If the inverter output is unbalanced, each phase will produce a power to match t
 
 Operating the inverter is unbalanced output mode is intended for us in regions that do not operate net metering and will be charged for all import. The inverter should be operated in balanced output mode where net metering is available so you can run unbalanced loads up to the power rating of the inverter.
 
+<i>The inverter uses unbalanced outputs in EPS mode to match the load on each phase as it cannot import or export from the grid. In the example above, the load per phase is limited to 4kW. Exceeding 4kW on any phase will result in an overload fault.</i>
+
 ## What happens as the battery reaches capacity?
 The BMS controls the maximum battery charge current and varies this according to the temperature and battery SoC. When the battery cell temperature falls below 21C, the charge current is progressively limited to 15A at 20C, 10A at 15C, 5A at 10C and 0A at 5C as explained [here](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Battery-Management#battery-temperature).
 
