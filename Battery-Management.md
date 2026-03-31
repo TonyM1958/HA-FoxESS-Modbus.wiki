@@ -40,11 +40,11 @@ Some regions (e.g. Australia) have regulations that require batteries to be sold
 
 ## State of Charge (SoC)
 
-SoC shows the amount of energy held in the batteries, calculated as the % of current battery energy divided by the current capacity.
+SoC shows the amount of energy held in the batteries, calculated as the % of current battery energy divided by the current available capacity.
 
 The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
-*Third party web sites (and AI) will talk about LFP batteries in terms of 'absolute'  SoC (ASoC). This isn't the same as the SoC reported by the BMS. The BMS includes in-built reserves at the top and bottom of the range that protects the battery health and reports 'relative' SoC (RSoC)*
+*Third party web sites (and AI) will talk about LFP batteries in terms of 'absolute'  SoC (ASoC). This isn't the same as the SoC reported by the BMS. The BMS includes reserves that protects the battery health and reports 'relative' SoC (RSoC) that also takes account of battery degradation over time (SoH)*
 
 ## Minimum State of Charge (Min Soc)
 
