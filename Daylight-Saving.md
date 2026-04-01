@@ -28,7 +28,7 @@ When the clocks change, the days are either 23 or 25 hours long so you may see s
 You may also see some unusual numbers for battery charge and discharge, going from kWh to MWh that only affect the day when the clocks changed. The Energy Stats app is not affected in the same way, if you need to check any of these values:
 <br><br>
 <img width="480" alt="kwh" src="https://github.com/user-attachments/assets/85c25626-8e3d-483b-a8af-7e39f8c4d224" />
-
+<br><br>The values shown for the day appear to be the Total Charged and Discharged Energy since the system was installed.
 
 ## What happens on the day
 
