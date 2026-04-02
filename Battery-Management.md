@@ -92,18 +92,15 @@ Switching 'Enable Charge from Grid' on in the battery settings causes the invert
 If 'Enable Charge from Grid' is off in the battery settings, and you set a time window, the inverter will not charge or discharge the batteries and the house load will be met from the grid. This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV.
 
 ## Force Charge / Force Discharge Work Modes
-
 With newer inverter firmware (H1 v1.70 and later, for example), there are options to schedule work modes that provide another way to charge and discharge your batteries. See [Inverter Work Modes](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes) for more information.
 
 ## Maximum State of Charge (Max Soc)
-
 Also called System Max SoC. This setting controls charging from grid when using grid charge times only. If you use Mode Scheduler for charging from the grid, the Max SoC is set within the time period using either Max SoC or Cut off SoC (FC SoC), depending on your inverter model.
 
 On newer gen 2 inverters (KH, H3 Smart), there are now 2 settings in the installer menus - Max SoC and Max SoC On Grid. Some users have reported that System Max SoC controls charging from solar (depending on the firmware you have). If you do reduce use this setting and limit charging from solar, remember that the BMS requires regular charging to 100% SoC to maintain its calibration.
 
 
 ## Charge Current
-
 By default, the battery charge current will be set to allow the inverter to deliver it's maximum power output when charging the batteries. For example, with a 6kW inverter and 4 x HV2600 with a nominal battery voltage of 52v, the overall battery voltage is 208v and the charge current is around 28A (208v x 28A = 5.8kW). This means the battery will add around 5.8kWh per hour of charging.
 
 The maximum charge current can be changed via the inverter front panel or Modbus. Reducing this limits the current (and hence power) that the inverter is allowed to use when charging the batteries. Charging the batteries at maximum current may lead to cell imbalance, higher temperatures (which means greater losses) and a reduction in battery capacity and performance. Limiting the battery charge current means the batteries get a more gentle charge (referred to as trickle charging).
@@ -115,7 +112,6 @@ Limiting the power used for charging can also enhance the amount of power availa
 If you want to charge your battery over a longer period of time, by reducing the maximum charge current, you need to work out the amount of energy you want to add. For example, if you want to add 6kWh to a battery, over 3 hours, you want to limit the charge power to around 2kW or 2,000 watts. If your battery voltage is 210v, the charge current needs to be 9.5A (2000w/210v). Round up to maximum charge current of 10A or 11A to make sure the battery charges in the 3 hour window.
 
 ## Residual
-
 The BMS tracks the amount of energy in the battery, known as the Residual or Remaining Energy and the Fox app now displays this as part of the battery details. In Home Assistant integrations, this is called 'BMS kWh Remaining'. In Energy Stats, tap the battery SoC % to see the Residual kWh.
 
 What the Home Assistant sensor and API returns depends on the BMS firmware. With older firmware, this value is the Remaining Energy in the battery i.e. the amount of energy stored now. With newer firmware, this value is the Remaining Capacity of the battery i.e. the maximum amount of energy that can be stored. This value is available in the Fox cloud data and via Modbus for some inverter models.
@@ -123,7 +119,6 @@ What the Home Assistant sensor and API returns depends on the BMS firmware. With
 In this integration, there is a setting 'Residual Handling' that sets how Residual should be managed. If the BMS returns Remaining Energy, set this value to 1. If the BMS returns Remaining Capacity, set this value to 2. The integration will then adjust the Battery Capacity and Battery Energy values appropriately.
 
 ## Battery Life
-
 Most batteries are specified with a life of between 4,000 and 6,000 cycles. The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out how many cycles are being consumed from this. This integration uses this data to calculate 2 properties:
 
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
@@ -141,7 +136,6 @@ Fox provides a battery performance warranty. This varies across products but typ
 Although calendar ageing implies a linear reduction in capacity over time, this is not the case. The capacity of a new battery falls in relation to Energy Throughput. The rate of decline is highest in the first 12 months and tends to flatten after this. The rate of decline is also determined by the size and the way the battery is used. A small battery that is fully charged and discharged every day has a higher relative energy throughput than a larger battery that is only partially charged and discharged every day. The regular use of Force Discharge also accelerates the fall in SoH as it directly adds to the Energy Throughput.
 
 ## Battery Temperature
-
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
 <br><br>
 <img width="320" alt="cold battery" src="https://github.com/user-attachments/assets/5b72aae1-bdd3-42d9-ae26-bda5c6fb9f95" />
@@ -150,7 +144,7 @@ When the batteries are very cold, the BMS will try to charge to keep them at an 
 
 When the cell temperature is too high or too low, the BMS will limit the charge rate (current) according to this chart, it seems:
 <br><br>
-<img width="640" alt="Cell Temp" src="https://github.com/user-attachments/assets/4fd3c896-44ad-4b53-9ed8-4968ceb23744" />
+<img width="800" alt="derating" src="https://github.com/user-attachments/assets/8aef0953-b3e8-4188-8195-6657db15fa9e" />
 <br><br>
 The effect of current limiting on battery charging depends on the inverter power rating and the number of batteries. For example, if you have a 5kW inverter and your battery voltage is around 212v: the normal charge power is 4.85kW and the charge current is 22A (97% of 5kW / 212v). The battery charge rate will be reduced when the lowest cell temperature drops below 21C and the charge power will be reduced to 3.18kW (212 x 15)
 
