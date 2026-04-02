@@ -29,6 +29,8 @@ If there is an export limit set on the inverter, and there is still excess PV po
 
 _When you are export limited and operating in Feed In First work mode, the inverter stores excess solar generation in the battery and recovers this during breaks (e.g. clouds pass over), to maximise your export. This reduces the clipping that happens when your batteries are full but can also lead to some discharging of your batteries in favour of export._
 
+Note: users report current KH and H1-G2 inverters leak charge to the battery in feedin mode, causing the battery to charge to 100%. The only known work around is to set the max charge current to 0A during the day.
+
 ## Backup
 
 This work mode is available on some inverters. In this mode, the inverter allocates PV power generation as follows:
