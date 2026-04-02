@@ -120,13 +120,14 @@ What the Home Assistant sensor and API returns depends on the BMS firmware. With
 
 In this integration, there is a setting 'Residual Handling' that sets how Residual should be managed. If the BMS returns Remaining Energy, set this value to 1. If the BMS returns Remaining Capacity, set this value to 2. The integration will then adjust the Battery Capacity and Battery Energy values appropriately.
 
-## Energy Throughput
-The BMS tracks the total charged and discharged energy for the battery and shows this in the battery details in the app. The battery energy throughput is the Total Charged Energy + Total Discharged Energy and is used to determine the level of battery wear in the warranty terms and conditions.
-
-<i>Some people argue energy throughput should just be the amount charged but this is not correct. For example, if you drove to work each day, a distance of 10 miles, your car mileage goes up by 20 miles a day not 10 miles. Battery wear occurs both when the battery is charged and when it is discharged.</i>
-
 ## Battery Life
-Most batteries are specified with a life of between 4,000 and 6,000 cycles. The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out how many cycles are being consumed from this. This integration uses this data to calculate these properties:
+The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out:
++ how many battery cycles have been used
++ the total battery energy throughput
+
+<i>The battery energy throughput is the Total Charged Energy + Total Discharged Energy (see battery details in the app). This is used to determine the level of battery wear in the warranty terms and conditions. Some people argue energy throughput should just be the amount charged but this is not correct. For example, if you drove to work each day, a distance of 10 miles, your car mileage goes up by 20 miles a day not 10 miles. Battery wear occurs both when the battery is charged and when it is discharged.</i>
+
+This integration uses this data to calculate these properties:
 
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
 + **Battery Warranty Remaining:** this is calculated using the Energy Throughput to date and the energy allowance given in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Data-Sheets,-Manuals-and-Videos#batteries)
