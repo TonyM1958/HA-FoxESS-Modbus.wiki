@@ -125,7 +125,7 @@ The BMS keeps track of the amount of charge and discharge energy passing through
 + how many battery cycles have been used
 + the total battery energy throughput
 
-<i>The battery energy throughput is the Total Charged Energy + Total Discharged Energy (see battery details in the app). This is used to determine the level of battery wear in the warranty terms and conditions. Some people argue energy throughput should just be the amount charged but this is not correct. For example, if you drove to work each day, a distance of 10 miles, your car mileage goes up by 20 miles a day not 10 miles. Battery wear occurs both when the battery is charged and when it is discharged.</i>
+<i>The battery energy throughput is the Total Charged Energy + Total Discharged Energy (see battery details in the app). This is used to determine the level of battery wear in the warranty terms and conditions. Some people argue energy throughput should just be the amount charged but this is not correct. For example, if you drove to work each day, a distance of 10 miles, your car mileage goes up by 20 miles a day (not 10 miles). Battery wear occurs because a current is flowing, regardless of the direction.</i>
 
 This integration uses this data to calculate these properties:
 
