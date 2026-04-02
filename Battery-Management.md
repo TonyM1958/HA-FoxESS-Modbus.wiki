@@ -45,6 +45,8 @@ SoC shows the amount of energy held in the batteries, calculated as the % of cur
 The BMS monitors the batteries and tracks the maximum and current energy stored in order to calculate SoC. As this calculation depends on both values, the BMS periodically updates it's view of the current energy stored and capacity, a process referred to as recalibration. Normally, this results in small changes, but larger changes can happen, especially if the batteries are subject to temperature swings as well.
 
 *Third party web sites (and AI) will talk about LFP batteries in terms of 'absolute'  SoC (ASoC). This isn't the same as the SoC reported by the BMS. The BMS includes reserves that protects the battery health and reports 'relative' SoC (RSoC) that also takes account of battery degradation over time (SoH)*
+<br><br>
+<img width="640" alt="SoC" src="https://github.com/user-attachments/assets/f2407af4-a329-432b-91da-541cab18a3ad" />
 
 ## Minimum State of Charge (Min Soc)
 
