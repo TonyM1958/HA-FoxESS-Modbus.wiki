@@ -34,9 +34,13 @@ If you have an AC coupled (solar) inverter as well as a hybrid, your hybrid expo
 ## 10 minute Grid Volt Fault
 Once you are setup for export, you may find your inverter stops for 10 minutes with "10 Minute Grid Voltage Fault" displayed (or you may get Error Code 26 or 27, Grid Voltage / Frequency fault). The inverter may then reconnect but drop off again a few minutes later and keep repeating this. Why does this happen?
 
-In the UK, the grid voltage specification is 230v AC -6% + 10% and 50Hz +/- 0.5%, giving a voltage range of between 216.2v and 253.0v and a frequency range of between 49.75Hz and 50.25Hz. To export power to the grid, the inverter has to increase it's output voltage to push power back down your supply cable into the grid. There is a small but significant resistance in the inverter wiring, circuit breakers, meters, fuses and the grid supply cable that runs to your house that the inverter has to overcome.
+In the UK, the grid voltage specification is 230v AC -6% + 10% and 50Hz +/- 0.5%, giving a voltage range of between 216.2v and 253.0v and a frequency range of between 49.75Hz and 50.25Hz. In practice, many supplies still deliver 240v.
 
-So, for example, if your normal grid supply voltage is at the upper limit of 250v, the inverter will need to generate a higher voltage than this. The more power you export, the higher the voltage needs to be. This can also be made worse on sunny days if other houses in your street have solar as the sun shines on all your houses at the same time and this makes the grid voltage in your shared supply cable rise even further.
+To export power to the grid, the inverter has to push power back down your supply cable into the grid by increasing the voltage output by the inverter. There is a small but significant resistance in the inverter wiring, circuit breakers, meters, fuses and the grid supply cable that runs to your house that the inverter has to overcome.
+
+So, for example, if your normal grid supply voltage is at the upper limit of 250v, the inverter will need to generate a higher voltage than this. The more power you export, the higher the voltage needs to be.
+
+This can also be made worse on sunny days if other houses in your street have solar as the sun shines on all your houses at the same time and this makes the grid voltage in your shared supply cable rise even further.
 
 Your inverter constantly monitors the grid voltage via it's connection, including the voltage it generates. For safety reasons, if this voltage exceeds a threshold, the inverter shuts down. There are many reasons for this, for example, if your grid supply cable developed a fault, the inverter might generate a dangerously high voltage that would damage the appliances in your house.
 
@@ -44,20 +48,20 @@ A grid voltage fault occurs when the inverter detects the average AC grid voltag
 
 If this happens, there are number of things you can do:
 
-+ Go to [foxesscloud](http://foxesscloud.com), Devices, Inverter, More Options and check the history for RVolt. Look for peaks and troughs outside the range 220v to 250v. You can also access this data via Energy Stats using the Parameters tab.
++ Go to [foxesscloud](http://www.foxesscloud.com/v2/login), Devices, Inverter and use the analysis filter to check the history for RVolt. Look for peaks and troughs outside the range 220v to 250v. You can also access this data via Energy Stats using the Parameters tab.
 + Get the cables to your inverter checked to ensure they are properly connected and tightened down
-+ Contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v.
++ Contact your DNO and ask them to check your supply voltage. Ideally, this should be between 230v and 240v with no grid current.
 + Change the settings on your inverter so it tolerates a higher grid voltage: Settings, On-Grid, Grid Para, Vac 10min Avg. Do not exceed 262v.
 + Set a limit on the export power the inverter is allowed to generate: Settings, On-Grid, Export Control
 
 ## Should I increase my inverter output voltage?
 
-When you export, your inverter has to push the export power back into the grid. In order to do this, it has to get the power from inside your inverter, through you isolators, circuit breakers / RCDs, generation meter, henley block, supply meter, main fuse and back down your supply cable. All of these items add resistance to your export path and mean the inverter has to crank up the voltage above your incoming grid voltage to reverse the power flow.
+When you export, your inverter has to push power back into the grid. In order to do this, it has to get the power from inside your inverter, through you isolators, circuit breakers / RCDs, generation meter, henley block, supply meter, main fuse and back down your supply cable. All of these items add resistance to your export path and mean the inverter has to crank up the voltage above your incoming grid voltage to reverse the power flow.
 
 Because your inverter sits on top of all your supply stuff, the internal voltage that it senses when exporting is higher than your grid voltage and this is what leads to the 10 minute grid volt fault. In practice this means, if your grid voltage is the upper end of the range, around 252v, your inverter has to go higher than this.
 
-If you contact your DNO, they are likely to tell you they will not do anything unless you have already set your inverter to 262v. In effect, they are allowing 10v headroom for export.
+If you contact your DNO, they are likely to tell you they will not do anything unless you have already set your inverter to 262v. In effect, they are allowing 10v headroom from your inverter to your supply point for export.
 
 This is higher than the grid supply specification that your DNO has to meet when delivering power to you but only your inverter sees this. By the time it gets to your appliances, the voltage will have dropped a bit and by the time it gets to other grid users, it will have dropped even further.
 
-If your export pushes your voltage too high, it's your house and your appliances where you will see the problems or premature failures. There are a number of cases already where this has caused failures in EV chargers, for example. Its in your best interest to ensure your exports remain within your allowed limits.
+If your export pushes your voltage too high, it's your house and your appliances where you will see the problems or premature failures. There are a number of cases already where this has caused failures in EV chargers, for example. Its in your best interest to ensure your exports remain within your allowed limits and, in many cases, you will be better served by reducing your export limit to avoid over voltage situations.
