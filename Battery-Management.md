@@ -48,6 +48,11 @@ The BMS monitors the batteries and tracks the maximum and current energy stored 
 <br><br>
 <img width="640" alt="SoC" src="https://github.com/user-attachments/assets/f2407af4-a329-432b-91da-541cab18a3ad" />
 
+To monitor absolute instead of relative SoC, you need to look at the cell voltage range. Here, you see the range between 10% and 100% relative SoC. Note how the BMS does not hold the cells at 100% Absolute SoC once they charge but bleeds off the charge, while still showing a Relative SoC of 100%:
+
+<img width="640" alt="cell volts" src="https://github.com/user-attachments/assets/a1d16182-58be-434d-8e32-71106b69f97c" />
+
+
 ## Minimum State of Charge (Min Soc)
 
 Also called 'Backup Min SoC' as this value is only used when you are operating off grid (in EPS Mode). This is normally set to the minimum value of 10% with 90% depth of discharge. If your system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
