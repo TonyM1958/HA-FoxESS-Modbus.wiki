@@ -36,7 +36,7 @@ The capacity of a battery reduces with use so the current capacity is always the
 
 The minimum amount of charge that should be retained for the health of the batteries. Completely discharging the batteries can lead to damage and render the battery unusable. So, there is a nominal level or minimum state of charge where the batteries stop being used / discharged. Fox batteries have a recommended DoD of 90%, meaning that 90% of the current capacity is available and 10% is reserved.
 
-Some regions (e.g. Australia) have regulations that require batteries to be sold with 100% DoD. In this case, a larger base battery means they still maintain a healthy reserve.
+Some regions (e.g. Australia) have batteries with 100% DoD. In this case, a larger base battery means they still maintain a healthy reserve.
 
 ## State of Charge (SoC)
 
