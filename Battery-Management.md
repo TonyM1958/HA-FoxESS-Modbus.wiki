@@ -125,7 +125,7 @@ What the Home Assistant sensor and API returns depends on the BMS firmware. With
 
 In this integration, there is a setting 'Residual Handling' that sets how Residual should be managed. If the BMS returns Remaining Energy, set this value to 1. If the BMS returns Remaining Capacity, set this value to 2. The integration will then adjust the Battery Capacity and Battery Energy values appropriately.
 
-## Battery Life
+## Battery Usage
 The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out:
 + how many battery cycles have been used
 + the total battery energy throughput
@@ -138,6 +138,8 @@ This integration uses this data to calculate these properties:
 + **Battery Warranty Remaining:** this is calculated using the Energy Throughput to date and the energy allowance given in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Data-Sheets,-Manuals-and-Videos#batteries)
 + **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
 
+Energy Throughput and BMS cycles are related as they basically measure the same thing. As a rough approximation: Energy Throughput = Battery rated capacity x 1.52 x Cycles.
+
 ## Battery SoH
 
 Battery SoH or State of Health shows how much the battery capacity degrades over time, referred to as Calendar Ageing. When the battery is new, this value should be 100% but it will reduce with the amount of charge and discharge energy passed through the battery (Energy Throughput).
@@ -146,7 +148,14 @@ SoH = Residual Capacity in kWh / Battery Specification in kwH x 100
 
 Fox provides a battery performance warranty. This varies across products but typically the SoH is guaranteed to be 70% or more after 10 years, subject to a maximum Energy Throughput.
 
-Although calendar ageing implies a linear reduction in capacity over time, this is not the case. The capacity of a new battery falls in relation to Energy Throughput. The rate of decline is highest in the first 12 months and tends to flatten after this. The rate of decline is also determined by the size and the way the battery is used. A small battery that is fully charged and discharged every day has a higher relative energy throughput than a larger battery that is only partially charged and discharged every day. The regular use of Force Discharge also accelerates the fall in SoH as it directly adds to the Energy Throughput.
+Although calendar ageing implies a linear reduction in capacity over time, this is not the case. The capacity of a new battery falls in relation to Energy Throughput. Plotting the reduction in SoH against the number of cycles produces a curve like this:
+
+<img width="500" alt="soh reduction" src="https://github.com/user-attachments/assets/908763f2-7448-4a58-8bfb-7aa5d2ced302" />
+
+The trend line indicates that the relationship between Energy Throughput / BMS Cycles and SoH is probably a logarithmic decay with the formula SoH = 138 - 7.3 x ln(Cycles). This formula predicts that the rate of degradation of the battery capacity may be as follows: 
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/c905fe90-f126-4552-aa5f-dd9330d51f11" />
+
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
