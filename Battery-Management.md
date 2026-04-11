@@ -141,13 +141,13 @@ This integration uses this data to calculate these properties:
 
 ## Battery SoH
 
-Battery SoH or State of Health shows how much the battery capacity degrades over time, referred to as Calendar Ageing. When the battery is new, this value should be 100% but it will reduce with the amount of charge and discharge energy passed through the battery (Energy Throughput).
+Battery SoH or State of Health shows how much the battery capacity degrades over time. When the battery is new, this value is 100% but it will reduce with the amount of charge and discharge energy passed through the battery (Energy Throughput).
 
 SoH = Residual Capacity in kWh / Battery Specification in kwH x 100
 
 Fox provides a battery performance warranty. This varies across products but typically the SoH is guaranteed to be 70% or more after 10 years, subject to a maximum Energy Throughput.
 
-Although calendar ageing implies a linear reduction in capacity over time, this is not the case. The capacity of a new battery falls in relation to Energy Throughput / Cycle count. Plotting the reduction in SoH against the number of cycles (or Energy Throughput) produces a curve like this:
+Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput / Cycle count. Plotting the reduction in SoH against the number of cycles (or Energy Throughput) for my battery produces a curve like this:
 
 <img width="582" alt="image" src="https://github.com/user-attachments/assets/567a4f3f-a828-4b2c-8423-c19e3b778640" />
 
