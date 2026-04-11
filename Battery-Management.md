@@ -151,7 +151,7 @@ Some people refer to this as calendar ageing, which implies a linear reduction i
 
 <img width="582" alt="image" src="https://github.com/user-attachments/assets/567a4f3f-a828-4b2c-8423-c19e3b778640" />
 
-The trend line indicates that the relationship between Energy Throughput / BMS Cycles and SoH is <i>probably</i> a <b>logarithmic decay</b> with the formula SoH = 138 - 7.3 x ln(Cycles). This formula predicts that the rate of degradation of the battery capacity <i>may</i> be as follows: 
+Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 138 - 7.3 x ln(Cycles)). This formula predicts future SoH with increasing Cycles <i>might</i> look like this: 
 
 <img width="584" alt="image" src="https://github.com/user-attachments/assets/2f24a56d-1f2a-4d1c-8eee-e12a0d7ca9f3" />
 
