@@ -136,8 +136,8 @@ Total Energy Throughput and Cycles are related as they measure the same thing. A
 
 This integration uses this data to calculate these properties:
 
-+ **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
-+ **Battery Warranty Remaining:** this is calculated using the Energy Throughput to date and the energy allowance given in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Data-Sheets,-Manuals-and-Videos#batteries)
++ **Battery Life Remaining:** this is calculated using the date your system was installed and the Cycle count to estimate the number of years of battery life remaining. It extrapolates the days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
++ **Battery Warranty Remaining:** this is extrapolated using the current Energy Throughput and the energy throughput allowed in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Data-Sheets,-Manuals-and-Videos#batteries)
 
 ## Battery SoH
 
