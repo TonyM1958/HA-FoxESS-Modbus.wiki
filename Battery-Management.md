@@ -127,18 +127,17 @@ In this integration, there is a setting 'Residual Handling' that sets how Residu
 
 ## Battery Usage
 The BMS keeps track of the amount of charge and discharge energy passing through the batteries and works out:
-+ how many battery cycles have been used
-+ the total battery energy throughput
++ how many Cycles have been used. Expected battery life is based on the number of cycles e..g 6,000
++ the total battery energy throughput. This is the Total Charged Energy + Total Discharged Energy (see battery details in the app) and is used to determine the level of battery wear in the warranty terms and conditions
 
-<i>The battery energy throughput is the Total Charged Energy + Total Discharged Energy (see battery details in the app). This is used to determine the level of battery wear in the warranty terms and conditions. Some people argue energy throughput should just be the amount charged but this is not correct. For example, if you drove to work each day, a distance of 10 miles, your car mileage goes up by 20 miles a day (not 10 miles). Battery wear occurs because a current is flowing, regardless of the direction.</i>
+Total Energy Throughput and Cycles are related as they measure the same thing. As a rough approximation: Total Energy Throughput = Battery rated capacity x 1.52 x Cycles.
+
+<i>Some people argue energy throughput should just be the amount charged but this is not how the BMS measures and reports it. To help understand this, imagine you drive to work each day and the distance is 10 miles: your mileage going to and from work each day is 20 miles (not 10 miles).</i>
 
 This integration uses this data to calculate these properties:
 
 + **Battery Life Remaining:** this is calculated using the date your system was installed and the BMS cycle count to estimate the number of years of battery life remaining. It looks at the number of cycles used since your system was installed and works out the number of days remaining until your cycle count will reach 6,000. This is displayed as the number of years of battery life remaining.
 + **Battery Warranty Remaining:** this is calculated using the Energy Throughput to date and the energy allowance given in the [Fox ESS Battery Warranty Policy](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Data-Sheets,-Manuals-and-Videos#batteries)
-+ **Battery Energy per Cycle:**: this is calculated using the total battery charge and discharge energy recorded by the inverter and the number of cycles consumed. The total energy is divided by the number of cycles to give an average battery energy per cycle. This is useful as it allows you to estimate the impact on battery life of recycling energy through your batteries using force charge / discharge.
-
-Energy Throughput and BMS cycles are related as they basically measure the same thing. As a rough approximation: Energy Throughput = Battery rated capacity x 1.52 x Cycles.
 
 ## Battery SoH
 
