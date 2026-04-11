@@ -149,11 +149,11 @@ Fox provides a battery performance warranty. This varies across products but typ
 
 Although calendar ageing implies a linear reduction in capacity over time, this is not the case. The capacity of a new battery falls in relation to Energy Throughput / Cycle count. Plotting the reduction in SoH against the number of cycles (or Energy Throughput) produces a curve like this:
 
-<img width="640" alt="soh reduction" src="https://github.com/user-attachments/assets/908763f2-7448-4a58-8bfb-7aa5d2ced302" />
+<img width="582" alt="image" src="https://github.com/user-attachments/assets/567a4f3f-a828-4b2c-8423-c19e3b778640" />
 
 The trend line indicates that the relationship between Energy Throughput / BMS Cycles and SoH is <i>probably</i> a logarithmic decay with the formula SoH = 138 - 7.3 x ln(Cycles). This formula predicts that the rate of degradation of the battery capacity <i>may</i> be as follows: 
 
-<img width="640" alt="image" src="https://github.com/user-attachments/assets/c905fe90-f126-4552-aa5f-dd9330d51f11" />
+<img width="584" alt="image" src="https://github.com/user-attachments/assets/8ac15f73-500f-4000-a636-0b2787a8b635" />
 
 
 ## Battery Temperature
