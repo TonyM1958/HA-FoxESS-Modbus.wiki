@@ -155,7 +155,7 @@ The trend line indicates that the relationship between Energy Throughput / BMS C
 
 <img width="584" alt="image" src="https://github.com/user-attachments/assets/8ac15f73-500f-4000-a636-0b2787a8b635" />
 
-The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the logarithmic decay function, if correct, suggests the long term effects are much less. As most batteries are new, only time will show how SoH actually changes over time and use.
+The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the logarithmic decay function, if correct, suggests the long term effects are much less. As most batteries are new, only time will show how SoH really changes with long term use.
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
