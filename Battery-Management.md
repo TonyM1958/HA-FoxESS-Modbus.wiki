@@ -149,11 +149,11 @@ Fox provides a battery performance warranty. This varies across products but typ
 
 Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput / Cycle count. Plotting the reduction in SoH against the number of cycles (or Energy Throughput) for my battery produces a curve like this:
 
-<img width="582" alt="image" src="https://github.com/user-attachments/assets/567a4f3f-a828-4b2c-8423-c19e3b778640" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/17af731e-2eeb-4b4e-8a65-2fa0fbbbe3f6" />
 
 Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 138 - 7.3 x ln(Cycles)). This formula predicts future SoH with increasing Cycles <i>might</i> look like this: 
 
-<img width="584" alt="image" src="https://github.com/user-attachments/assets/2f24a56d-1f2a-4d1c-8eee-e12a0d7ca9f3" />
+<img width="640" alt="image" src="https://github.com/user-attachments/assets/4b4af637-ce79-473e-9f81-165e9aa6454e" />
 
 The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the logarithmic decay function, if correct, suggests the long term effects are much less. As most batteries are new, only time will show how SoH really changes with long term use.
 
