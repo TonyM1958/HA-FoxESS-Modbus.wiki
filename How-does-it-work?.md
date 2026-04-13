@@ -59,6 +59,8 @@ This diagram shows this happening, with an import spike when a load switches on 
 <br><br>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/a29d97d1-1bf5-452c-babe-5b701fc599b9" />
 <br><br>
+The duration of the spikes look a lot longer in the app because they are being sampled and the value may be shown for up to 5 minutes (depending on the app refresh rate).
+
 You may be able to influence the static import and export (due to hysteresis) by adjusting the Meter Compensation on the inverter (if you have this setting) but you will not be able to trim out the leakage caused by your load switching. In fact, changing the meter compensation may increase your export leakage and not reduce your import leakage.
 
 ## Three Phase Grid Balance
