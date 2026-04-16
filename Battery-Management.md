@@ -48,7 +48,9 @@ Third party web sites (and AI) will often talk about LFP batteries using 'absolu
 <br><br>
 <img width="640" alt="SoC" src="https://github.com/user-attachments/assets/f2407af4-a329-432b-91da-541cab18a3ad" />
 <br><br>
-To monitor absolute instead of relative SoC, you need to look at the cell voltage range. Here, you see the range between 10% and 100% relative SoC with the cell voltage between 3.2v and 3.4v. Note how the BMS does not hold the cells at 100% Absolute SoC (3.6v) once they charge but bleeds off the charge, while still showing a Relative SoC of 100%:
+To monitor absolute instead of relative SoC, you need to look at the cell voltage range. Here, you see the range between 10% and 100% relative SoC with the cell voltage between 3.2v and 3.4v.
+
+Note how the BMS does not hold the cells at 100% Absolute SoC (3.6v) once they charge but bleeds off the charge, while still showing a Relative SoC of 100%:
 
 <img width="640" alt="cell volts" src="https://github.com/user-attachments/assets/a1d16182-58be-434d-8e32-71106b69f97c" />
 
