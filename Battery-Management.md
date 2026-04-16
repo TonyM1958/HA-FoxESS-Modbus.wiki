@@ -132,7 +132,7 @@ The BMS keeps track of the amount of charge and discharge energy passing through
 + how many Cycles have been used. Expected battery life is based on the number of cycles e..g 6,000
 + the total battery energy throughput. This is the Total Charged Energy + Total Discharged Energy (see battery details in the app) and is used to determine the level of battery wear in the warranty terms and conditions
 
-Total Energy Throughput and Cycles are related as they measure the same thing. As a rough approximation: Total Energy Throughput = Battery rated capacity x 1.52 x Cycles.
+Total Energy Throughput and Cycles are related as they measure the same thing. As a rough approximation: Total Energy Throughput = Battery capacity x 1.6 x Cycles (this is an approximation because each cycle relates to the current battery capacity and this reduces with energy throughput).
 
 <i>Some people argue energy throughput should just be the amount charged but this is not how the BMS measures and reports it. To help understand this, imagine you drive to work each day and the distance is 10 miles: your mileage going to and from work each day is 20 miles (not 10 miles).</i>
 
@@ -149,17 +149,17 @@ SoH = Residual Capacity in kWh / Battery Specification in kwH x 100
 
 Fox provides a battery performance warranty. This varies across products but typically the SoH is guaranteed to be 70% or more after 10 years, subject to a maximum Energy Throughput.
 
-Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput / Cycle count. Plotting the reduction in SoH against the number of cycles (or Energy Throughput) for my battery produces a curve like this:
+Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput. Plotting the reduction in SoH against Energy Throughput (or Cycles equivalent) for my battery produces a curve like this:
 <br><br>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/17af731e-2eeb-4b4e-8a65-2fa0fbbbe3f6" />
 <br><br>
-Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 138 - 7.3 x ln(Cycles)). This formula predicts future SoH with increasing Cycles <i>might</i> look like this: 
+Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 135 - 7 x ln(Cycles)). This formula predicts what future SoH with increasing Cycles <i>might</i> look like this: 
 <br><br>
 <img width="640" alt="image" src="https://github.com/user-attachments/assets/4b4af637-ce79-473e-9f81-165e9aa6454e" />
 <br><br>
 The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the logarithmic decay function, if correct, suggests the long term effects are much less. As most batteries are new, only time will show how SoH really changes with long term use.
 
-<i>Energy Throughput in my 10 year battery performance warranty is 63.7MWh with SoH >= 70% and the predicted SoH is 81% (10 years, 2,300 cycles). The predicted SoH at the end of the battery life time is 74% (24 years, 6,000 cycles).</i>
+<i>Energy Throughput for my 10 year battery performance warranty is 63.7MWh with SoH >= 70%. The predicted SoH is 80% (10 years, 2,700 cycles). The predicted SoH at the end of the battery life time is 74% (24 years, 6,000 cycles).</i>
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
