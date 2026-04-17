@@ -159,7 +159,7 @@ Fitting a trend line to the data indicates that the relationship between Energy 
 <br><br>
 The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the logarithmic decay function, if correct, suggests the long term effects are much less. As most batteries are new, only time will show how SoH really changes with long term use.
 
-<i>Energy Throughput for my 10 year battery performance warranty is 63.7MWh with SoH >= 70%. The predicted SoH is 80% (10 years, 2,700 cycles). The predicted SoH at the end of the battery life time is 74% (24 years, 6,000 cycles).</i>
+<i>Energy Throughput for my 10 year battery performance warranty is 63.7MWh with SoH >= 70%. The predicted SoH is 80% (10 years, 2,700 cycles). The predicted SoH at the end of the battery life time is 74% (24 years, 6,000 cycles). If I look at the point where my SoH will drop to 70%, the data suggests that might be around 10,000 cycles</i>
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
