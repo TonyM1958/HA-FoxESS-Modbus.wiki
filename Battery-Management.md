@@ -57,7 +57,7 @@ Note how the BMS does not hold the cells at 100% Absolute SoC (3.6v) once they c
 
 ## Minimum State of Charge (Min Soc)
 
-Also called 'Backup Min SoC' as this value is only used when you are operating off grid (in EPS Mode). This is normally set to the minimum value of 10% with 90% depth of discharge. If your system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
+Also called 'Backup Min SoC' or 'Backup Cutoff SoC' as this value is only used when you are operating off grid (in EPS Mode). This is normally set to the minimum value of 10% with 90% depth of discharge. If your system is operating normally, setting this higher than 10% is generally not recommended as it means the battery capacity you have paid for will not be available to use.
 
 Once the batteries get to Min Soc, the inverter will stop discharging the batteries and EPS power will not be available.
 
