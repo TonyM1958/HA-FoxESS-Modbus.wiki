@@ -82,7 +82,7 @@ If the inverter output is unbalanced, each phase will produce a power to match t
 + net imported / exported from the grid is 2kW + 0kW + 0kW)
 + the energy cost will be non-zero.
 
-Operating the inverter is unbalanced output mode is intended for us in regions that do not operate net metering and will be charged for all import. The inverter should be operated in balanced output mode where net metering is available so you can run unbalanced loads up to the power rating of the inverter.
+Operating the inverter is unbalanced output mode is intended for regions that do not operate net metering where you are charged for all import. The inverter should be operated in balanced output mode where net metering is available so you can run unbalanced loads up to the power rating of the inverter.
 
 <i>The inverter uses unbalanced outputs in EPS mode to match the load on each phase as it cannot import or export from the grid. In the example above with a 12kW inverter, the load per phase is limited to 4kW. Exceeding 4kW on any phase will produce an overload fault.</i>
 
