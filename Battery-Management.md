@@ -134,7 +134,7 @@ The BMS keeps track of the amount of charge and discharge energy passing through
 
 Energy Throughput and Cycles are related as they measure the same thing.
 <br><br>
-<img width="640" alt="Throughput versus cycles" src="https://github.com/user-attachments/assets/1bd82ef3-d23c-4cc8-938b-1c272e4f76f3" />
+<img width="590" alt="Throughput versus cycles" src="https://github.com/user-attachments/assets/1bd82ef3-d23c-4cc8-938b-1c272e4f76f3" />
 <br><br>
 This integration uses this data to calculate these properties:
 
@@ -151,15 +151,15 @@ Fox provides a battery performance warranty. This varies across products but typ
 
 Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput. Plotting the reduction in SoH against Energy Throughput for my battery produces a curve like this:
 <br><br>
-<img width="640" alt="soh" src="https://github.com/user-attachments/assets/17af731e-2eeb-4b4e-8a65-2fa0fbbbe3f6" />
+<img width="590" alt="image" src="https://github.com/user-attachments/assets/109d57e2-d863-4f46-bd76-2da85ce30a61" />
 <br><br>
-Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 135 - 7 x ln(Cycles)). This formula predicts what future SoH with increasing Cycles <i>might</i> look like this: 
+Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 145 - 8.3 x ln(Cycles)). This formula predicts what future SoH with increasing Cycles <i>might</i> look like this: 
 <br><br>
 <img width="640" alt="soh prediction" src="https://github.com/user-attachments/assets/7f7700ca-b9d4-4662-ab33-a59035cbf912" />
 <br><br>
-The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the logarithmic decay function, if correct, suggests the long term effects are much less. As most batteries are new, only time will show how SoH really changes with long term use.
+The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use.
 
-<i>Energy Throughput for my 10 year battery performance warranty is 63.7MWh with SoH >= 70%. The predicted SoH is 80% (10 years, 2,700 cycles). The predicted SoH at the end of the battery life time is 74% (24 years, 6,000 cycles). If I look at the point where my SoH will drop to 70%, the data suggests that might be around 10,000 cycles</i>
+<i>Energy Throughput for my 10 year battery performance warranty is 63.7MWh with SoH >= 70%. The predicted SoH is 79% (10 years, 2,700 cycles).</i>
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
