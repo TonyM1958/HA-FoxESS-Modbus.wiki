@@ -153,13 +153,7 @@ Some people refer to this as calendar ageing, which implies a linear reduction i
 <br><br>
 <img width="590" alt="image" src="https://github.com/user-attachments/assets/109d57e2-d863-4f46-bd76-2da85ce30a61" />
 <br><br>
-Fitting a trend line to the data indicates that the relationship between Energy Throughput / Cycles and SoH <i>might</i> be modelled simplistically using a <b>logarithmic decay</b> (with the formula SoH = 145 - 8.3 x ln(Cycles)). This formula predicts what future SoH with increasing Cycles <i>might</i> look like this: 
-<br><br>
-<img width="640" alt="soh prediction" src="https://github.com/user-attachments/assets/7f7700ca-b9d4-4662-ab33-a59035cbf912" />
-<br><br>
 The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use.
-
-<i>Energy Throughput for my 10 year battery performance warranty is 63.7MWh with SoH >= 70%. The predicted SoH is 79% (10 years, 2,700 cycles).</i>
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
