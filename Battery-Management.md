@@ -132,8 +132,10 @@ The BMS keeps track of the amount of charge and discharge energy passing through
 + how many Cycles have been used. Expected battery life is based on the number of cycles e..g 6,000
 + the total battery energy throughput. This is the Total Charged Energy + Total Discharged Energy (see battery details in the app) and is used to determine the level of battery wear in the warranty terms and conditions
 
-Total Energy Throughput and Cycles are related as they measure the same thing. As a rough approximation: Total Energy Throughput = Battery capacity x 1.6 x Cycles (this is an approximation because each cycle relates to the current battery capacity and this reduces with energy throughput).
-
+Total Energy Throughput and Cycles are related as they measure the same thing.
+<br><br>
+<img width="594" alt="Throughput versus cycles" src="https://github.com/user-attachments/assets/1bd82ef3-d23c-4cc8-938b-1c272e4f76f3" />
+<br><br>
 <i>Some people argue energy throughput should just be the amount charged but this is not how the BMS measures and reports it. To help understand this, imagine you drive to work each day and the distance is 10 miles: your mileage going to and from work each day is 20 miles (not 10 miles).</i>
 
 This integration uses this data to calculate these properties:
@@ -149,7 +151,7 @@ SoH = Residual Capacity in kWh / Battery Specification in kwH x 100
 
 Fox provides a battery performance warranty. This varies across products but typically the SoH is guaranteed to be 70% or more after 10 years, subject to a maximum Energy Throughput.
 
-Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput. Plotting the reduction in SoH against Energy Throughput (or Cycles equivalent) for my battery produces a curve like this:
+Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput. Plotting the reduction in SoH against Energy Throughput for my battery produces a curve like this:
 <br><br>
 <img width="640" alt="soh" src="https://github.com/user-attachments/assets/17af731e-2eeb-4b4e-8a65-2fa0fbbbe3f6" />
 <br><br>
