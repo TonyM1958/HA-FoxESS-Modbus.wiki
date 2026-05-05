@@ -134,7 +134,7 @@ The BMS keeps track of the amount of charge and discharge energy passing through
 
 Total Energy Throughput and Cycles are related as they measure the same thing.
 <br><br>
-<img width="594" alt="Throughput versus cycles" src="https://github.com/user-attachments/assets/1bd82ef3-d23c-4cc8-938b-1c272e4f76f3" />
+<img width="640" alt="Throughput versus cycles" src="https://github.com/user-attachments/assets/1bd82ef3-d23c-4cc8-938b-1c272e4f76f3" />
 <br><br>
 <i>Some people argue energy throughput should just be the amount charged but this is not how the BMS measures and reports it. To help understand this, imagine you drive to work each day and the distance is 10 miles: your mileage going to and from work each day is 20 miles (not 10 miles).</i>
 
