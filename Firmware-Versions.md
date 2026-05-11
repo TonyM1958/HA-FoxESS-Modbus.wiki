@@ -22,7 +22,7 @@ Slave:   1.02
 ## HV2600 v2:
 
 ```
-Master: M00.02.011
+Master: M00.02.015
 Slave:  Snn.00.01.15
 ```
 
@@ -38,6 +38,11 @@ A common problem, following an inverter firmware upgrade, is that the inverter C
 
 
 Another issue you may see are changes in the inverter total energy counters - especially Load Energy Total but others may be affected to. For example, following a firmware update, you may find Load Energy jumps by 1-2GWh. I've also seen changes in PV Energy Total, Output Energy Total, Charge and Discharge Energy Total by between 350kWh and 700kWh. There are no known fixes for these changes.
+
+If you use the Energy Stats app, you can adjust the data ceiling to see if this helps to show the correct data (Settings, Data):
+
+<img width="588" alt="data ceiling" src="https://github.com/user-attachments/assets/5a059501-ae59-48d2-93f1-e153725988a0" />
+
 
 There is a work around for Load Energy Total included in this integration by setting the input number Load Correction.
 
