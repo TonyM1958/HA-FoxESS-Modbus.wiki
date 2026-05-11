@@ -39,7 +39,7 @@ A common problem, following an inverter firmware upgrade, is that the inverter C
 
 Another issue you may see are changes in the inverter total energy counters - especially Load Energy Total but others may be affected to. For example, following a firmware update, you may find Load Energy jumps by 1-2GWh. I've also seen changes in PV Energy Total, Output Energy Total, Charge and Discharge Energy Total by between 350kWh and 700kWh. There are no known fixes for these changes.
 
-If you use the Energy Stats app, you can try adjusting the data ceiling (Settings, Data) to see if this helps to show the correct data by clipping the values show when they are abnormally large:
+If you use the Energy Stats app, you can try adjusting the data ceiling (Settings, Data) to see if this helps to show the correct data by clipping the values when they are abnormally large:
 <br><br>
 <img width="591" alt="image" src="https://github.com/user-attachments/assets/e141cd08-ebfc-4e95-9f8d-544f19922533" />
 <br><br>
