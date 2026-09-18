@@ -42,7 +42,7 @@ You will need to be able to view files and edit them in HA. Various add-ons are 
   * If you have connected via an RS485 to LAN adapter, use 'modbusXX_RS485_LAN.yaml' for the integration (already selected in the template)
   * If you have connected via an RS485 to USB adapter, comment out the line containing 'modbusXX_RS485_LAN.yaml' and uncomment the line containing 'modbusXX_RS485.yaml'
   * **Change XX to match your inverter**. Set XX to 'H1G1' for H1, AC1 or AIO, 'H1G2' for H1 gen 2, 'KH' for K series or 'H3' for H3.
-  * If you have H1G2, comment out the H1G1 template line and uncomment the H1G2 template line
+* If you have H1G2, comment out the H1G1 template line and uncomment the H1G2 template line
 * Save your file (ctl-s saves the file but Studio Code Server also autosaves)
 
 * Open 'template_secrets.yaml' and copy the lines with settings to the clipboard (ctl-c)
