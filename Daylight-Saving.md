@@ -44,4 +44,8 @@ After the clocks changed, your time periods will run normally at local time (onc
 
 The inverter clock does not change immediately when the clocks change but does usually update a few hours later (possibly related to what schedule or time periods it is processing?). Some people look at the inverter early in the morning after the clocks change and conclude that the time is wrong so they manually change it. However, if you do nothing, the clock generally does update itself sometime between 2am and 11am.
 
-<i>The recent addition of the remaining time period covering 00:00-23:59 in the app may throw a spanner in the works as it covers the whole day. We will only know what affect this has after the day light saving change happens.</i>
+For example, this plot shows the inverter Hour changing around 03:45 BST, when it goes back to 02:45 GMT:
+
+<img width="621" height="364" alt="image" src="https://github.com/user-attachments/assets/5196b965-6887-4904-aa6e-3212730c9d51" />
+
+<br><i>The recent addition of the remaining time period covering 00:00-23:59 in the app may throw a spanner in the works as it covers the whole day. We will only know what affect this has after the day light saving change happens.</i>
