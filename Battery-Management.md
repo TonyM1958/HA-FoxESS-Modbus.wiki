@@ -149,13 +149,11 @@ SoH = Residual Capacity in kWh / Battery Specification in kwH x 100
 
 Fox provides a battery performance warranty. This varies across products but typically the SoH is guaranteed to be 70% or more after 10 years, subject to a maximum Energy Throughput.
 
-Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput. Plotting the reduction in SoH against Energy Throughput for my battery produces a curve like this:
+Some people refer to this as calendar ageing, which implies a linear reduction in capacity over time. This is not the case. The capacity of a new battery falls in relation to Energy Throughput / BMS cycles. Plotting the reduction in SoH against BMS cycles for my battery produces a curve like this:
 <br><br>
 <img width="695" height="362" alt="image" src="https://github.com/user-attachments/assets/aa107169-41f9-4087-9b99-05c92f5a1138" />
 <br><br>
-The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use.
-
-Using the data to date, shows a reasonable correlation (R=0.9988) with an exponential decay. Applying this equation to predict future battery SoH yields this:
+The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use. Using the data to date, shows a reasonable correlation (R=0.9988) to an exponential decay relationship between BMS cycles and SoH. Applying this to predict future battery SoH yields this:
 <br><br>
 <img width="698" height="341" alt="image" src="https://github.com/user-attachments/assets/c6d8a3e9-c226-490b-8385-050ea519cd77" />
 <br><br>
