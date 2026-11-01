@@ -157,7 +157,7 @@ The initial drops in SoH can be quite alarming because we naturally assume this 
 <br><br>
 <img width="698" height="341" alt="image" src="https://github.com/user-attachments/assets/c6d8a3e9-c226-490b-8385-050ea519cd77" />
 <br><br>
-Suggesting the battery will hit 70% SoH around 2,300 cycles with SoH around 40% at 6,000 cycles?
+This suggests the battery will hit 70% SoH around 2,300 cycles with SoH falling to just under 40% at 6,000 cycles...
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
