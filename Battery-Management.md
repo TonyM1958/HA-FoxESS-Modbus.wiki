@@ -155,7 +155,7 @@ Some people refer to this as calendar ageing, which implies a linear reduction i
 <br><br>
 The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use. Using the data to date, shows a reasonable correlation (R=0.9988) to an exponential decay relationship between BMS cycles and SoH. Applying this to predict future battery SoH yields this:
 <br><br>
-<img width="698" height="341" alt="image" src="https://github.com/user-attachments/assets/c6d8a3e9-c226-490b-8385-050ea519cd77" />
+<img width="699" height="342" alt="image" src="https://github.com/user-attachments/assets/fedfbe4e-70cd-4f72-b377-5dfb4279d931" />
 <br><br>
 This suggests the battery will hit 70% SoH around 2,300 cycles with SoH falling to just under 40% at 6,000 cycles...
 
