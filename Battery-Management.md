@@ -100,6 +100,8 @@ Switching 'Enable Charge from Grid' on in the battery settings causes the invert
 
 If 'Enable Charge from Grid' is off in the battery settings, and you set a time window, the inverter will not charge or discharge the batteries and the house load will be met from the grid. This is useful if, for example, you have a cheap rate tariff that you wish to use to run appliances or charge an EV but do not wish to charge (or discharge) the batteries, such as during summer when all charging might be done during the day from PV.
 
+To remove any charge times altogether, set all of the start and end times to 00:00.
+
 ## Force Charge / Force Discharge Work Modes
 With newer inverter firmware (H1 v1.70 and later, for example), there are options to schedule work modes that provide another way to charge and discharge your batteries. See [Inverter Work Modes](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes) for more information.
 
