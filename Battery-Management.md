@@ -86,7 +86,7 @@ This leads to an important point about setting Min SoC: if you set your Min SoC 
 
 ## Grid Charge Times
 
-Battery charge times are available in the Fox Cloud from Quick Settings. The charge times allow you to set up to 2 time periods when the battery will be charged from the grid or where discharge is disabled (Force Charge). These are explained below.
+Battery charge times are now only available via Settings, Battery, Charge Schedule in the Energy Stats app or via the inverter front panel. The charge times allow you to set up to 2 time periods when the battery will be charged from the grid or where discharge is disabled (Force Charge). These are explained below.
 
 As an alternative, you can use [schedules](https://github.com/TonyM1958/HA-FoxESS-Modbus/wiki/Inverter-Work-Modes#schedules) to set up to multiple time periods, including Force Charge and Force Discharge Work modes.
 
