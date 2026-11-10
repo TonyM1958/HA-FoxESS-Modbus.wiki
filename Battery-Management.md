@@ -155,11 +155,13 @@ Some people refer to this as calendar ageing, which implies a linear reduction i
 <br><br>
 <img width="695" height="362" alt="image" src="https://github.com/user-attachments/assets/aa107169-41f9-4087-9b99-05c92f5a1138" />
 <br><br>
-The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use. Using the data to date, shows a reasonable correlation (R=0.9988) to an exponential decay relationship between BMS cycles and SoH. Applying this to predict future battery SoH yields this:
+The initial drops in SoH can be quite alarming because we naturally assume this is a linear function. However, the data suggests the long term effects are less. As most batteries are new, only time will show how SoH really changes with long term use.
+
+Using the data to date, shows a reasonable correlation (R=0.9988) to an exponential decay relationship between BMS cycles and SoH. Applying this to predict future battery SoH yields this:
 <br><br>
 <img width="697" height="342" alt="image" src="https://github.com/user-attachments/assets/a709e064-ffe7-4e36-9f6c-0c44cba4cd4e" />
 <br><br>
-This suggests the battery will hit 70% SoH around 2,300 cycles with SoH falling to just under 40% at 6,000 cycles...
+This suggests the battery may hit 70% SoH around 2,300 cycles with SoH falling to just under 40% at 6,000 cycles.
 
 ## Battery Temperature
 Cell temperature is critical to battery performance and capacity. The BMS monitors the temperature of each cell and shows this in the app as an icon that appears on the home page when the battery is cold. The lowest cell temperature is shown under the battery details:
